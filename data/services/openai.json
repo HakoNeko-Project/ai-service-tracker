@@ -17,6 +17,13 @@
       "category": "コーディング",
       "summary": "ChatGPT の契約で使える、コード作業用の AI エージェント。",
       "url": "https://openai.com/codex/"
+    },
+    {
+      "id": "dots",
+      "name": "dots",
+      "category": "エージェント",
+      "summary": "ChatGPT の契約で使える、自分から動くエージェント。Plus、Pro、Business Premium の利用者に出ている。",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
     }
   ],
   "billing": {
@@ -25,10 +32,10 @@
     "note": "個人は Go・Plus・Pro の月額。法人は Business（席ごと）と Enterprise。Codex は Plus 以上の契約に含まれ、ChatGPT と利用の上限を共有する。",
     "pricing_url": "https://chatgpt.com/ja-JP/pricing"
   },
-  "tracking": "ChatGPT と Codex のモデル、機能、プラン、提供の終了。API だけの変更は載せない。",
+  "tracking": "ChatGPT、Codex、dots のモデル、機能、プラン、提供の終了。API だけの変更は載せない。",
   "checked": {
     "date": "2026-12-11",
-    "scope": "日本語の料金ページ、Codex の製品ページ",
-    "note": ""
+    "scope": "日本語の料金ページ、Codex の製品ページ、ChatGPT のリリースノート",
+    "note": "dots は、リリースノートの項目（2026-09-29、2026-12-02）で確かめた。専用の製品ページは未確認。"
   }
 }

@@ -22,8 +22,9 @@
   {
     "date": "2025-12-09",
     "topic": "mcp",
+    "category": "industry",
     "product": "Linux Foundation",
-    "kind": "other",
+    "kind": "agreement",
     "summary": "Agentic AI Foundation（AAIF）の設立を発表した。Anthropic が寄贈した MCP、Block の goose、OpenAI の AGENTS.md が最初のプロジェクトになった。",
     "source_url": "https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation",
     "source_type": "official",

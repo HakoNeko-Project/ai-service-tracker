@@ -20,6 +20,46 @@
     "note": "対象のプランの細かい範囲は記載がない。"
   },
   {
+    "date": "2026-12-10",
+    "service": "anthropic",
+    "product": "Claude Duet",
+    "kind": "spec",
+    "summary": "Claude Duet の研究プレビューを終え、順番待ちをなくした。150 を超える国で、Pro、Max、Ultra、Team のプランから使える。iOS、Android、Mac、Web に対応する。EEA、英国、スイスはまだ対象外。",
+    "source_url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+    "source_type": "official",
+    "note": ""
+  },
+  {
+    "date": "2026-12-08",
+    "service": "google",
+    "product": "Gemini（Nano Banana 3）",
+    "kind": "model",
+    "summary": "画像を作って編集するモデル Nano Banana 3 を公開した。無料の利用者を含め、Gemini アプリで使える。",
+    "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+    "source_type": "official",
+    "note": ""
+  },
+  {
+    "date": "2026-12-02",
+    "service": "openai",
+    "product": "ChatGPT（dots）",
+    "kind": "spec",
+    "summary": "dots を、対応している地域の 18 歳以上の Plus の利用者にも使えるようにした。Pro の利用者は、EEA、英国、スイスでも使えるようになった。",
+    "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "source_type": "official",
+    "note": ""
+  },
+  {
+    "date": "2026-12-02",
+    "service": "google",
+    "product": "Gemini（Gemini 4 Live）",
+    "kind": "model",
+    "summary": "リアルタイムの音声のモデル Gemini 4 Live を公開した。Gemini アプリでは、すべての利用者に出す。",
+    "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+    "source_type": "official",
+    "note": ""
+  },
+  {
     "date": "2026-12-01",
     "service": "microsoft",
     "product": "Microsoft Copilot",
@@ -40,6 +80,47 @@
     "note": "改名は cursor.com の掲示で確認。日付は第三者の記事による。"
   },
   {
+    "date": "2026-11-26",
+    "service": "anthropic",
+    "product": "Claude Duet",
+    "kind": "spec",
+    "summary": "Claude Duet の研究プレビューが、日本、インド、ブラジル、インドネシアに広がった。順番待ちに登録していた Pro、Max、Ultra の利用者に招待が届き始めた。",
+    "source_url": "https://www.itmedia.co.jp/aiplus/article/2611/26/2000003483/",
+    "source_type": "secondary",
+    "note": "公式のページには国の名前がなく、ITmedia の記事による。"
+  },
+  {
+    "date": "2026-11-24",
+    "service": "anthropic",
+    "product": "Claude（Install as app）",
+    "kind": "feature",
+    "summary": "アーティファクトを Mac と Windows のアプリとして入れられる Install as app を、すべてのプランにベータで出し始めた。",
+    "source_url": "https://claude.com/resources/articles/install-as-app",
+    "source_type": "official",
+    "note": ""
+  },
+  {
+    "date": "2026-11-24",
+    "service": "anthropic",
+    "product": "Claude、Claude Code（MCP）",
+    "kind": "feature",
+    "summary": "MCP の Tasks と Elicitation を、Pro、Max、Ultra に正式に提供した。スキルを MCP で配る Skills over MCP は公開ベータで始めた。",
+    "source_url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
+    "source_type": "official",
+    "note": ""
+  },
+  {
+    "date": "2026-11-24",
+    "topic": "mcp",
+    "product": "Google（Workspace）",
+    "kind": "adoption",
+    "summary": "Gmail、Drive、Docs、Calendar などの Workspace の MCP サーバーを一般提供にした。AI エージェントからの利用は、MCP サーバーを通す形に寄せる。",
+    "source_url": "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html",
+    "source_type": "official",
+    "effective_date": "2027-02-01",
+    "note": ""
+  },
+  {
     "date": "2026-11-23",
     "service": "openai",
     "product": "ChatGPT",
@@ -50,6 +131,26 @@
     "note": "Codex には 11 月 20 日に入った。"
   },
   {
+    "date": "2026-11-19",
+    "service": "google",
+    "product": "Gemini（Mac の操作）",
+    "kind": "feature",
+    "summary": "Mac 向けの Gemini アプリが、Mac を代わりに操作する computer use に対応した。米国の英語版から、Google AI Plus、Pro、Ultra の 18 歳以上の利用者に出す。",
+    "source_url": "https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/",
+    "source_type": "official",
+    "note": ""
+  },
+  {
+    "date": "2026-11-18",
+    "service": "google",
+    "product": "Gemini（Gemini 4 Neon）",
+    "kind": "model",
+    "summary": "モデル Gemini 4 Neon を公開した。Gemini アプリでは、Google AI Pro と Ultra の契約者が選んで使える。",
+    "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+    "source_type": "official",
+    "note": ""
+  },
+  {
     "date": "2026-11-17",
     "service": "google",
     "product": "Gemini",
@@ -58,6 +159,46 @@
     "source_url": "https://gemini.google/release-notes/",
     "source_type": "official",
     "note": "買い物や電話の代行などの機能は、主に米国と英語が対象。"
+  },
+  {
+    "date": "2026-11-17",
+    "service": "openai",
+    "product": "ChatGPT、Codex（GPT-6.2）",
+    "kind": "model",
+    "summary": "GPT-6.2 Astra と GPT-6.2 Sol を、ChatGPT Work と Codex で選べるようにした（プレビュー）。Plus と Pro の利用者が対象。通常のチャットのモデルは変えなかった。",
+    "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "source_type": "official",
+    "note": ""
+  },
+  {
+    "date": "2026-11-13",
+    "service": "openai",
+    "product": "ChatGPT Wallet",
+    "kind": "feature",
+    "summary": "エージェントの dots に買い物の支払いを任せる ChatGPT Wallet を、米国の 18 歳以上の Pro の利用者に出し始めた。2026-12-02 に米国の Plus にも広げた。",
+    "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "source_type": "official",
+    "note": ""
+  },
+  {
+    "date": "2026-11-13",
+    "service": "google",
+    "product": "Gemini（Google Wallet）",
+    "kind": "feature",
+    "summary": "Gemini に Google Wallet をつなぎ、支出のグラフや定期の支払いの確認ができるようにした。米国の Gemini アプリの利用者が対象。",
+    "source_url": "https://blog.google/innovation-and-ai/products/gemini-app/google-wallet-gemini-app/",
+    "source_type": "official",
+    "note": ""
+  },
+  {
+    "date": "2026-11-12",
+    "service": "google",
+    "product": "Gemini（Gemini 4 Hydrogen）",
+    "kind": "model",
+    "summary": "速さを重んじたふだん使いのモデル Gemini 4 Hydrogen を公開した。Gemini アプリでは、無料の利用者も使える。",
+    "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
+    "source_type": "official",
+    "note": ""
   },
   {
     "date": "2026-11-10",
@@ -71,6 +212,36 @@
     "note": "実際に終了したかは未確認。"
   },
   {
+    "date": "2026-11-10",
+    "service": "google",
+    "product": "Gemini（Gemini 4 Carbon）",
+    "kind": "model",
+    "summary": "最上位のモデル Gemini 4 Carbon を一般に公開した。Gemini アプリでは、Google AI Ultra の契約者に順に出す。",
+    "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/",
+    "source_type": "official",
+    "note": ""
+  },
+  {
+    "date": "2026-11-09",
+    "service": "anthropic",
+    "product": "Claude（Fable 5.2）",
+    "kind": "model",
+    "summary": "Claude Fable 5.2 を公開した。同じ土台の Claude Mythos 5.2 は、審査を通った組織だけが使える。Pro と標準の Team では、Fable は週の利用の上限の半分まで使える。",
+    "source_url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+    "source_type": "official",
+    "note": "無料のプランで使えるかは、ページに書かれていない。"
+  },
+  {
+    "date": "2026-11-05",
+    "service": "anthropic",
+    "product": "Claude（Personal Finance）",
+    "kind": "feature",
+    "summary": "つないだ銀行やカードの口座をもとに、自分のお金について Claude に聞ける Personal Finance のベータを、米国の Pro、Max、Ultra で始めた。読み取りだけで、送金や運用はできない。",
+    "source_url": "https://claude.com/blog/introducing-personal-finance-in-claude",
+    "source_type": "official",
+    "note": ""
+  },
+  {
     "date": "2026-10-30",
     "service": "anthropic",
     "product": "Claude",
@@ -81,14 +252,117 @@
     "note": "金額は発表の時点のドル建て。"
   },
   {
+    "date": "2026-10-29",
+    "service": "openai",
+    "product": "ChatGPT Pro",
+    "kind": "spec",
+    "summary": "Pro 100 と Pro 500 に含まれる Work と Codex の利用枠を 2 倍にした。Pro 200 の利用枠を減らす予定は取りやめた。",
+    "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "source_type": "official",
+    "note": "Business Premium の枠も増やすとあるが、倍率は確かめられていない。"
+  },
+  {
+    "date": "2026-10-29",
+    "service": "google",
+    "product": "Gemini（ファイルの編集）",
+    "kind": "feature",
+    "summary": "チャットの中で、文書、PDF、スライド、表計算などを作り、その場で直接編集できるようにした。すべての利用者が対象。PDF 以外の編集は Web だけ。",
+    "source_url": "https://blog.google/innovation-and-ai/products/gemini-app/edit-files-directly/",
+    "source_type": "official",
+    "note": ""
+  },
+  {
+    "date": "2026-10-27",
+    "topic": "mcp",
+    "product": "Apple",
+    "kind": "adoption",
+    "summary": "Keynote、Pages、Numbers が MCP に対応すると発表した。外部の AI エージェントが、アプリの中身を読み、編集できるようになる。",
+    "source_url": "https://www.apple.com/newsroom/2026/10/apple-creator-studio-adds-powerful-new-ai-features-and-even-more-creative-tools/",
+    "source_type": "official",
+    "effective_date": "2026-11",
+    "note": ""
+  },
+  {
+    "date": "2026-10-26",
+    "service": "openai",
+    "product": "ChatGPT、Codex（GPT-6.1 Terra）",
+    "kind": "model",
+    "summary": "中型のモデル GPT-6.1 Terra を、Plus、Pro、Business、Enterprise、Edu の ChatGPT Work と Codex で使えるようにした。プランの利用の上限は変えていない。",
+    "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "source_type": "official",
+    "note": ""
+  },
+  {
     "date": "2026-10-22",
     "topic": "agent-skills",
+    "category": "industry",
     "product": "Anthropic",
-    "kind": "other",
+    "kind": "agreement",
     "summary": "Agent Skills の標準を、名前や公式サイトとあわせて Agentic AI Foundation（AAIF）へ寄贈した。70 を超えるエージェント製品が対応していると述べた。",
     "source_url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
     "source_type": "official",
     "note": "対応の数は Anthropic の発表による。"
+  },
+  {
+    "date": "2026-10-21",
+    "service": "anthropic",
+    "product": "Claude Duet",
+    "kind": "feature",
+    "summary": "自分から動くエージェントのアプリ Claude Duet を、研究プレビューとして始めた。気にかけるべきことを知らせ、頼まれた作業を進め、代わりに何かをする前には確認を取る。利用の上限は Claude と共有する。",
+    "source_url": "https://claude.com/resources/articles/claude-duet",
+    "source_type": "official",
+    "note": "このページは 2026-12-10 に冒頭が更新されている。"
+  },
+  {
+    "date": "2026-10-20",
+    "service": "google",
+    "product": "Gemini（小規模事業者向け）",
+    "kind": "feature",
+    "summary": "Gemini アプリに、小規模の事業者向けのページを加えた。ブランドに合う画像づくり、表やレシートからの財務のグラフづくり、Shopify などとの連携ができる。すべての利用者に順に出す。",
+    "source_url": "https://blog.google/innovation-and-ai/products/gemini-app/new-tools-small-business-owners",
+    "source_type": "official",
+    "note": ""
+  },
+  {
+    "date": "2026-10-16",
+    "service": "openai",
+    "product": "ChatGPT（GPT-6 Pro）",
+    "kind": "feature",
+    "summary": "GPT-6 Pro で、1 つの作業の別々の部分を、複数のエージェントが並行して進められるようにした。対象は Pro の利用者。",
+    "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "source_type": "official",
+    "note": ""
+  },
+  {
+    "date": "2026-10-16",
+    "service": "openai",
+    "product": "ChatGPT Slides",
+    "kind": "feature",
+    "summary": "スライドを作って共同で編集し、発表できる ChatGPT Slides を出した。対象は、Space を使える Pro、Business、Enterprise の一部の利用者。",
+    "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "source_type": "official",
+    "note": ""
+  },
+  {
+    "date": "2026-10-15",
+    "service": "anthropic",
+    "product": "Claude（Haiku 4.5）",
+    "kind": "end",
+    "summary": "Haiku 4.5 をモデルの選択から外し、選んでいた人を Haiku 5.5 に切り替えると案内した。対象は Free、Pro、Max。Claude Code、Team、Enterprise は変えない。",
+    "source_url": "https://support.claude.com/en/articles/17444146-claude-haiku-4-5-is-leaving-the-model-selector",
+    "source_type": "official",
+    "effective_date": "2026-10-29",
+    "note": ""
+  },
+  {
+    "date": "2026-10-15",
+    "service": "openai",
+    "product": "ChatGPT（音声）",
+    "kind": "model",
+    "summary": "音声の会話に GPT-Live-1.1 を出し始めた。日本語、韓国語、フランス語、ドイツ語などの声を加えた。",
+    "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "source_type": "official",
+    "note": "対象のプランと地域は書かれていない。"
   },
   {
     "date": "2026-10-13",
@@ -98,6 +372,17 @@
     "summary": "Gemini 4 Argon を、Google AI Pro と Ultra の契約者向けに提供した。",
     "source_url": "https://gemini.google/release-notes/",
     "source_type": "official",
+    "note": ""
+  },
+  {
+    "date": "2026-10-08",
+    "service": "anthropic",
+    "product": "Claude Design",
+    "kind": "end",
+    "summary": "Claude Design を Claude の中に移し、単体の claude.ai/design は 2026-12-14 まで使えると案内した。Docs、Slides、Design は、無料を含むすべてのプランでベータを終えた。",
+    "source_url": "https://claude.com/changelog/docs-slides-design-out-of-beta",
+    "source_type": "official",
+    "effective_date": "2026-12-14",
     "note": ""
   },
   {
@@ -129,6 +414,16 @@
     "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
     "source_type": "official",
     "note": ""
+  },
+  {
+    "date": "2026-09-29",
+    "service": "openai",
+    "product": "ChatGPT（dots）",
+    "kind": "feature",
+    "summary": "自分から動くエージェント dots を、18 歳以上の Pro と Business Premium の利用者に出し始めた。Pro では EEA、スイス、英国が対象外だった。",
+    "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "source_type": "official",
+    "note": "リリースノートの 2026-09-29 の項目による。これより前の案内があるかは未確認。"
   },
   {
     "date": "2026-09-25",
@@ -179,6 +474,17 @@
     "source_url": "https://claude.com/resources/articles/cowork-is-now-claude",
     "source_type": "official",
     "note": ""
+  },
+  {
+    "date": "2026-09-11",
+    "service": "openai",
+    "product": "ChatGPT（カスタム GPT）",
+    "kind": "end",
+    "summary": "カスタム GPT をすべてのプランで終了し、プラグインへ移す道を用意すると予告した。終了の予定は 2026-12-11。",
+    "source_url": "https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq",
+    "source_type": "official",
+    "effective_date": "2026-12-11",
+    "note": "予告の日は ChatGPT のリリースノートによる。延期が認められた Enterprise などは 2027-02-28。"
   },
   {
     "date": "2026-09-10",

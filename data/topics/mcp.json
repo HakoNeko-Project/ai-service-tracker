@@ -1,7 +1,7 @@
 {
   "id": "mcp",
   "name": "MCP（Model Context Protocol）",
-  "type": "standard",
+  "category": "standard",
   "order": 1,
   "summary": "AI のアプリと、外部の道具やデータをつなぐための共通の規格です。道具やデータを出す側が一度この規格に対応すれば、対応している AI アプリのどれからも同じ形でつなげることを目指しています。",
   "status": "2024 年 11 月に Anthropic が公開し、2025 年 12 月に Linux Foundation の Agentic AI Foundation（AAIF）へ寄贈されました。今の版は 2026-07-28 です。",

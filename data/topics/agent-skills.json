@@ -1,7 +1,7 @@
 {
   "id": "agent-skills",
   "name": "エージェントのスキル（Agent Skills）",
-  "type": "standard",
+  "category": "standard",
   "order": 2,
   "summary": "仕事の手順や知識をフォルダにまとめて、AI エージェントに持たせる仕組みです。フォルダの中心は SKILL.md というファイルで、名前、説明、手順を書きます。エージェントはふだん名前と説明だけを読み、仕事に合うときだけ本文を読み込みます。",
   "status": "Anthropic が 2025 年 10 月に発表し、同年 12 月にほかの製品でも使える標準として公開しました。2026 年 10 月に Linux Foundation の Agentic AI Foundation（AAIF）へ寄贈されました。仕様の版の番号は、まだ付いていません。",

@@ -1,53 +1,349 @@
 {
-  "note": "更新の候補を探すときに見る、公式のページの一覧。fetch が browser のページは、自動の取得では開けないので、ブラウザで開く。when が weekly のページは、週に 1 回だけ見る。それ以外は毎日見る。",
+  "note": "更新の候補を探すときに見る、公式のページの一覧。services はサービスの更新、movements は仕組み・考え方の動き（分類ごと）、topics は題材ごと。fetch が browser のページは、自動の取得では開けないので、ブラウザで開く。when が weekly のページは、週に 1 回だけ見る。それ以外は毎日見る。movements のページは、AI の話題だけが並ぶとは限らない。分類に当たる項目だけを拾う。",
   "services": {
     "openai": [
-      { "name": "ChatGPT のリリースノート", "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes" },
-      { "name": "Codex の変更履歴", "url": "https://learn.chatgpt.com/docs/changelog" },
-      { "name": "廃止の予定", "url": "https://developers.openai.com/api/docs/deprecations" },
-      { "name": "料金（日本語）", "url": "https://chatgpt.com/ja-JP/pricing", "when": "weekly" }
+      {
+        "name": "ChatGPT のリリースノート",
+        "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+      },
+      {
+        "name": "Codex の変更履歴",
+        "url": "https://learn.chatgpt.com/docs/changelog"
+      },
+      {
+        "name": "廃止の予定",
+        "url": "https://developers.openai.com/api/docs/deprecations"
+      },
+      {
+        "name": "OpenAI の発表",
+        "url": "https://openai.com/news/"
+      },
+      {
+        "name": "料金（日本語）",
+        "url": "https://chatgpt.com/ja-JP/pricing",
+        "when": "weekly"
+      }
     ],
     "anthropic": [
-      { "name": "発表", "url": "https://www.anthropic.com/news" },
-      { "name": "Claude の変更履歴", "url": "https://claude.com/changelog" },
-      { "name": "Claude Code の変更履歴", "url": "https://code.claude.com/docs/en/changelog" },
-      { "name": "Claude Code の週ごとのまとめ", "url": "https://code.claude.com/docs/en/whats-new" },
-      { "name": "料金（日本語）", "url": "https://claude.com/ja-jp/pricing", "when": "weekly" }
+      {
+        "name": "発表",
+        "url": "https://www.anthropic.com/news"
+      },
+      {
+        "name": "Claude の変更履歴",
+        "url": "https://claude.com/changelog"
+      },
+      {
+        "name": "Claude Code の変更履歴",
+        "url": "https://code.claude.com/docs/en/changelog"
+      },
+      {
+        "name": "Claude Code の週ごとのまとめ",
+        "url": "https://code.claude.com/docs/en/whats-new"
+      },
+      {
+        "name": "Claude の記事（新しい製品や機能の案内）",
+        "url": "https://claude.com/resources/articles"
+      },
+      {
+        "name": "料金（日本語）",
+        "url": "https://claude.com/ja-jp/pricing",
+        "when": "weekly"
+      }
     ],
     "google": [
-      { "name": "Gemini アプリのリリースノート", "url": "https://gemini.google/release-notes/" },
-      { "name": "Google の日本向けのブログ", "url": "https://blog.google/intl/ja-jp/" },
-      { "name": "プラン（日本向け）", "url": "https://gemini.google/jp/subscriptions/?hl=ja-JP", "when": "weekly" }
+      {
+        "name": "Gemini アプリのリリースノート",
+        "url": "https://gemini.google/release-notes/"
+      },
+      {
+        "name": "Google の日本向けのブログ",
+        "url": "https://blog.google/intl/ja-jp/"
+      },
+      {
+        "name": "Google のブログ（Gemini アプリ）",
+        "url": "https://blog.google/innovation-and-ai/products/gemini-app/",
+        "fetch": "browser"
+      },
+      {
+        "name": "Google のブログ（Gemini のモデル）",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/",
+        "fetch": "browser"
+      },
+      {
+        "name": "プラン（日本向け）",
+        "url": "https://gemini.google/jp/subscriptions/?hl=ja-JP",
+        "when": "weekly"
+      }
     ],
     "microsoft": [
-      { "name": "Microsoft の公式ブログ", "url": "https://blogs.microsoft.com/" },
-      { "name": "個人向けのプランと AI の利用の上限", "url": "https://support.microsoft.com/microsoft-365-copilot/ai-credits-and-limits-for-microsoft-365-subscriptions" },
-      { "name": "料金（個人向け、日本語）", "url": "https://www.microsoft.com/ja-jp/microsoft-365-copilot/pricing/individuals", "when": "weekly" }
+      {
+        "name": "Microsoft の公式ブログ",
+        "url": "https://blogs.microsoft.com/"
+      },
+      {
+        "name": "個人向けのプランと AI の利用の上限",
+        "url": "https://support.microsoft.com/microsoft-365-copilot/ai-credits-and-limits-for-microsoft-365-subscriptions"
+      },
+      {
+        "name": "料金（個人向け、日本語）",
+        "url": "https://www.microsoft.com/ja-jp/microsoft-365-copilot/pricing/individuals",
+        "when": "weekly"
+      }
     ],
     "xai": [
-      { "name": "発表", "url": "https://spacexsi.com/news", "fetch": "browser" },
-      { "name": "料金", "url": "https://grok.com/pricing", "fetch": "browser", "when": "weekly" },
-      { "name": "Grok Build（旧 Cursor）", "url": "https://cursor.com/" }
+      {
+        "name": "発表",
+        "url": "https://spacexsi.com/news",
+        "fetch": "browser"
+      },
+      {
+        "name": "料金",
+        "url": "https://grok.com/pricing",
+        "fetch": "browser",
+        "when": "weekly"
+      },
+      {
+        "name": "Grok Build（旧 Cursor）",
+        "url": "https://cursor.com/"
+      }
     ],
     "whisper": [
-      { "name": "公開版のリリース", "url": "https://github.com/openai/whisper/releases" },
-      { "name": "API 版の廃止の予定", "url": "https://developers.openai.com/api/docs/deprecations" }
+      {
+        "name": "公開版のリリース",
+        "url": "https://github.com/openai/whisper/releases"
+      },
+      {
+        "name": "API 版の廃止の予定",
+        "url": "https://developers.openai.com/api/docs/deprecations"
+      }
     ],
     "davinci-resolve": [
-      { "name": "Blackmagic Design の発表", "url": "https://www.blackmagicdesign.com/jp/media" },
-      { "name": "製品ページ", "url": "https://www.blackmagicdesign.com/jp/products/davinciresolve", "when": "weekly" }
+      {
+        "name": "Blackmagic Design の発表",
+        "url": "https://www.blackmagicdesign.com/jp/media"
+      },
+      {
+        "name": "製品ページ",
+        "url": "https://www.blackmagicdesign.com/jp/products/davinciresolve",
+        "when": "weekly"
+      }
+    ]
+  },
+  "movements": {
+    "standard": [
+      {
+        "name": "A2A の公式サイト（ブログ）",
+        "url": "https://a2a-protocol.org/latest/",
+        "when": "weekly"
+      },
+      {
+        "name": "C2PA のニュース（コンテンツの出どころ表示）",
+        "url": "https://c2pa.org/news/",
+        "when": "weekly"
+      },
+      {
+        "name": "W3C のニュース",
+        "url": "https://www.w3.org/news/",
+        "when": "weekly"
+      }
+    ],
+    "regulation": [
+      {
+        "name": "EU: AI の規制の枠組み（AI Act）",
+        "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+      },
+      {
+        "name": "EU: AI Office",
+        "url": "https://digital-strategy.ec.europa.eu/en/policies/ai-office",
+        "when": "weekly"
+      },
+      {
+        "name": "EU: 欧州データ保護会議（EDPB）のニュース",
+        "url": "https://www.edpb.europa.eu/news/news_en",
+        "when": "weekly"
+      },
+      {
+        "name": "フランス: CNIL のニュース",
+        "url": "https://www.cnil.fr/en/news",
+        "when": "weekly"
+      },
+      {
+        "name": "日本: 内閣府の人工知能政策（AI 戦略本部）",
+        "url": "https://www8.cao.go.jp/cstp/ai/"
+      },
+      {
+        "name": "日本: 文化庁の AI と著作権",
+        "url": "https://www.bunka.go.jp/seisaku/chosakuken/aiandcopyright.html",
+        "when": "weekly"
+      },
+      {
+        "name": "英国: 政府の発表（AI で検索、新しい順）",
+        "url": "https://www.gov.uk/search/news-and-communications?keywords=artificial+intelligence&order=updated-newest",
+        "when": "weekly"
+      },
+      {
+        "name": "米国: 著作権局の AI のページ",
+        "url": "https://www.copyright.gov/ai/",
+        "when": "weekly"
+      },
+      {
+        "name": "米国: FTC の AI のページ",
+        "url": "https://www.ftc.gov/industry/technology/artificial-intelligence",
+        "when": "weekly"
+      },
+      {
+        "name": "米国: 商務省 BIS の発表（輸出の管理）",
+        "url": "https://www.bis.gov/news-updates",
+        "when": "weekly"
+      }
+    ],
+    "safety": [
+      {
+        "name": "英国: AI Security Institute のブログ",
+        "url": "https://www.aisi.gov.uk/blog"
+      },
+      {
+        "name": "米国: NIST CAISI",
+        "url": "https://www.nist.gov/caisi",
+        "when": "weekly"
+      },
+      {
+        "name": "米国: NIST の AI のページ",
+        "url": "https://www.nist.gov/artificial-intelligence",
+        "when": "weekly"
+      },
+      {
+        "name": "日本: AI セーフティ・インスティテュートの活動",
+        "url": "https://aisi.go.jp/activity/",
+        "when": "weekly"
+      },
+      {
+        "name": "OpenAI の発表（安全）",
+        "url": "https://openai.com/news/safety-alignment/"
+      },
+      {
+        "name": "Anthropic の透明性のページ",
+        "url": "https://www.anthropic.com/transparency",
+        "when": "weekly"
+      },
+      {
+        "name": "Anthropic の Alignment Science のブログ",
+        "url": "https://alignment.anthropic.com/",
+        "when": "weekly"
+      },
+      {
+        "name": "Microsoft の On the Issues",
+        "url": "https://blogs.microsoft.com/on-the-issues/",
+        "when": "weekly"
+      },
+      {
+        "name": "METR のブログ（第三者の評価）",
+        "url": "https://metr.org/blog/",
+        "when": "weekly"
+      },
+      {
+        "name": "Partnership on AI の資料",
+        "url": "https://partnershiponai.org/resource/",
+        "when": "weekly"
+      },
+      {
+        "name": "OECD.AI の政策ブログ",
+        "url": "https://oecd.ai/en/wonk",
+        "when": "weekly"
+      }
+    ],
+    "industry": [
+      {
+        "name": "Linux Foundation の発表（Agentic AI Foundation を含む）",
+        "url": "https://www.linuxfoundation.org/press",
+        "when": "weekly"
+      }
+    ],
+    "llm": [
+      {
+        "name": "Anthropic の研究",
+        "url": "https://www.anthropic.com/research"
+      },
+      {
+        "name": "Anthropic の解釈可能性の研究（Transformer Circuits）",
+        "url": "https://transformer-circuits.pub/",
+        "when": "weekly"
+      },
+      {
+        "name": "OpenAI の研究",
+        "url": "https://openai.com/news/research/",
+        "when": "weekly"
+      },
+      {
+        "name": "Google DeepMind のブログ",
+        "url": "https://deepmind.google/discover/blog/",
+        "when": "weekly"
+      },
+      {
+        "name": "Google Research のブログ",
+        "url": "https://research.google/blog/",
+        "when": "weekly"
+      },
+      {
+        "name": "Microsoft Research のブログ",
+        "url": "https://www.microsoft.com/en-us/research/blog/",
+        "when": "weekly"
+      },
+      {
+        "name": "Meta の AI のブログ",
+        "url": "https://ai.meta.com/blog/",
+        "when": "weekly"
+      },
+      {
+        "name": "Mistral AI の発表",
+        "url": "https://mistral.ai/news",
+        "when": "weekly"
+      }
+    ],
+    "practice": [
+      {
+        "name": "OpenAI の開発者向けのブログ",
+        "url": "https://developers.openai.com/blog",
+        "when": "weekly"
+      },
+      {
+        "name": "OpenAI の Cookbook",
+        "url": "https://developers.openai.com/cookbook",
+        "when": "weekly"
+      },
+      {
+        "name": "Google の開発者向けのブログ",
+        "url": "https://developers.googleblog.com/",
+        "when": "weekly"
+      }
     ]
   },
   "topics": {
     "mcp": [
-      { "name": "MCP の公式ブログ", "url": "https://blog.modelcontextprotocol.io/" },
-      { "name": "版の一覧", "url": "https://modelcontextprotocol.io/specification/versioning", "when": "weekly" }
+      {
+        "name": "MCP の公式ブログ",
+        "url": "https://blog.modelcontextprotocol.io/"
+      },
+      {
+        "name": "版の一覧",
+        "url": "https://modelcontextprotocol.io/specification/versioning",
+        "when": "weekly"
+      }
     ],
     "agent-skills": [
-      { "name": "公式サイト", "url": "https://agentskills.io", "when": "weekly" }
+      {
+        "name": "公式サイト",
+        "url": "https://agentskills.io",
+        "when": "weekly"
+      }
     ],
     "context-engineering": [
-      { "name": "Anthropic の技術ブログ", "url": "https://www.anthropic.com/engineering", "when": "weekly" }
+      {
+        "name": "Anthropic の技術ブログ",
+        "url": "https://www.anthropic.com/engineering",
+        "when": "weekly"
+      }
     ]
   }
 }

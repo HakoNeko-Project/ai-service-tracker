@@ -17,6 +17,13 @@
       "category": "コーディング",
       "summary": "端末、IDE、Web で動く、コード作業用の AI エージェント。",
       "url": "https://claude.com/product/claude-code"
+    },
+    {
+      "id": "claude-duet",
+      "name": "Claude Duet",
+      "category": "エージェント",
+      "summary": "気にかけるべきことを知らせ、頼まれた作業を進める、自分から動くエージェントのアプリ。Pro、Max、Ultra、Team のプランで使える。",
+      "url": "https://claude.com/resources/articles/claude-duet"
     }
   ],
   "billing": {
@@ -25,10 +32,10 @@
     "note": "個人は Pro・Max・Ultra の月額。法人は Team（席ごと）と Enterprise。Claude Code は無料プランでは使えず、Pro 以上に含まれる。",
     "pricing_url": "https://claude.com/ja-jp/pricing"
   },
-  "tracking": "Claude と Claude Code のモデル、機能、プラン、提供の終了。API だけの変更は載せない。",
+  "tracking": "Claude、Claude Code、Claude Duet のモデル、機能、プラン、提供の終了。API だけの変更は載せない。",
   "checked": {
     "date": "2026-12-11",
-    "scope": "日本語の料金ページ、Claude Code の製品ページ",
-    "note": ""
+    "scope": "日本語の料金ページ、Claude Code の製品ページ、Claude Duet の案内の記事",
+    "note": "Claude Duet は、EEA、英国、スイスではまだ使えない（2026-12-10 の案内）。日本で使えることは、報道（ITmedia）による。"
   }
 }

@@ -6,7 +6,7 @@
 import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { checkEvent, eventKey, sortKey } from "./validate.mjs";
+import { anchorOf, checkEvent, eventKey, sortKey } from "./validate.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const args = process.argv.slice(2);
@@ -59,7 +59,7 @@ for (const c of candidates) {
     skipped.push(`${c.date} ${c.product}（${c.kind}）: 同じ記録がもうあります`);
     continue;
   }
-  const near = existing.find((e) => e.service === c.service && e.topic === c.topic && e.source_url === c.source_url && e.date === c.date);
+  const near = existing.find((e) => anchorOf(e) === anchorOf(c) && e.source_url === c.source_url && e.date === c.date);
   if (near) warnings.push(`${c.date} ${c.product}: 同じ日・同じ出どころの記録があります（${near.product}、${near.kind}）。重なっていないか見てください`);
   toAdd.push(c);
 }

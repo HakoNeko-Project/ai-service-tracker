@@ -3,7 +3,7 @@
 import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { KINDS, checkEvent, sortKey } from "./validate.mjs";
+import { CATEGORIES, KINDS, checkEvent, sortKey } from "./validate.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 
@@ -56,16 +56,15 @@ for (const s of services) {
   for (const p of s.products) need(p, ["id", "name", "category", "summary", "url"], `${s.id} の製品`);
 }
 // 仕組み・考え方の題材（data/topics/）。フォルダがなければ、題材なしとして扱う。
-const TOPIC_TYPES = { standard: "仕組み（規格）", concept: "考え方" };
 const ADOPTION = { adopted: "採用", not_adopted: "未採用", unknown: "未確認" };
 const topicsDir = join(root, "data", "topics");
 const topics = existsSync(topicsDir) ? readJsonDir(topicsDir) : [];
 const topicIds = new Set();
 for (const t of topics) {
-  need(t, ["id", "name", "type", "summary", "status", "links", "checked"], `題材 ${t.id ?? "?"}`);
+  need(t, ["id", "name", "category", "summary", "status", "links", "checked"], `題材 ${t.id ?? "?"}`);
   if (topicIds.has(t.id) || ids.has(t.id)) throw new Error(`id が重なっています: ${t.id}`);
   topicIds.add(t.id);
-  if (!TOPIC_TYPES[t.type]) throw new Error(`${t.id}: type が違います: ${t.type}`);
+  if (!CATEGORIES[t.category]) throw new Error(`${t.id}: category が違います: ${t.category}`);
   need(t.checked, ["date", "scope"], `${t.id} の checked`);
   for (const l of t.links) need(l, ["name", "url"], `${t.id} の links`);
   for (const a of t.adoption ?? []) {
@@ -75,7 +74,11 @@ for (const t of topics) {
   }
 }
 topics.sort((a, b) => (a.order ?? 99) - (b.order ?? 99));
-const nameOf = (e) => (e.topic ? topics.find((t) => t.id === e.topic).name : services.find((s) => s.id === e.service).name);
+const topicOf = (e) => (e.topic ? topics.find((t) => t.id === e.topic) : undefined);
+// 一覧の「項目」の欄に出す名前。サービス、題材、分類の順に探す。
+const nameOf = (e) => (e.service ? services.find((s) => s.id === e.service).name : e.topic ? topicOf(e).name : CATEGORIES[e.category].name);
+// 仕組み・考え方の動きとしての分類。category がなければ、題材の分類を使う。
+const categoryOf = (e) => e.category ?? topicOf(e)?.category;
 
 const eventErrors = events.flatMap((e) => checkEvent(e, ids, topicIds));
 if (eventErrors.length) throw new Error(eventErrors.join("\n"));
@@ -114,13 +117,23 @@ for (const [key, title] of SECTIONS) {
   out.push("");
 }
 
+out.push("### 仕組み・考え方の動き", "");
+out.push("1 つのサービスに収まらない、業界の仕組みや考え方の動きです。6 つの分類で記録しています。", "");
+out.push("| 分類 | 入るもの | 題材 | 記録 |", "|---|---|---|---|");
+for (const [key, c] of Object.entries(CATEGORIES)) {
+  const own = topics.filter((t) => t.category === key).map((t) => `[${cell(t.name.replace(/（.*）$/, ""))}](#${t.id})`);
+  const count = events.filter((e) => categoryOf(e) === key).length;
+  out.push(`| [${c.name}](#category-${key}) | ${c.scope} | ${own.length ? own.join("、") : "—"} | ${count ? `${count} 件` : "まだありません"} |`);
+}
+out.push("");
+
 if (topics.length) {
-  out.push("### 仕組み・考え方", "");
-  out.push("1 つのサービスに収まらない、規格や考え方の動きです。", "");
-  out.push("| 題材 | 種類 | 採り入れている主要 AI | 確かめた日 |", "|---|---|---|---|");
+  out.push("### 仕組み・考え方の題材", "");
+  out.push("動きが続くものは、題材として 1 つのページにまとめています。", "");
+  out.push("| 題材 | 分類 | 採り入れている主要 AI | 確かめた日 |", "|---|---|---|---|");
   for (const t of topics) {
     const adopted = (t.adoption ?? []).filter((a) => a.state === "adopted").map((a) => services.find((s) => s.id === a.service).name.replace(/（.*）$/, ""));
-    out.push(`| [${cell(t.name)}](#${t.id}) | ${TOPIC_TYPES[t.type]} | ${adopted.length ? adopted.join("、") : "—"} | ${t.checked.date} |`);
+    out.push(`| [${cell(t.name)}](#${t.id}) | ${CATEGORIES[t.category].name} | ${adopted.length ? adopted.join("、") : "—"} | ${t.checked.date} |`);
   }
   out.push("");
 }
@@ -129,6 +142,22 @@ out.push("## 最近の更新", "");
 out.push("| 日付 | 項目 | 製品・だれの動きか | 種類 | 内容 | 出どころ |", "|---|---|---|---|---|---|");
 for (const e of events.slice(0, 20)) out.push(eventRow(e, true));
 out.push("");
+
+// これからの予定。適用の日（effective_date）が、一覧を作った日より後の記録を、近い順に並べる。
+const today = new Intl.DateTimeFormat("sv-SE", { timeZone: "Asia/Tokyo" }).format(new Date());
+const upcoming = events
+  .filter((e) => e.effective_date && sortKey(e.effective_date) >= today)
+  .sort((a, b) => sortKey(a.effective_date).localeCompare(sortKey(b.effective_date)));
+if (upcoming.length) {
+  out.push("## これからの予定", "");
+  out.push(`予告された終了、切り替え、施行のうち、${today} 以降のものです。`, "");
+  out.push("| 予定の日 | 項目 | 製品・だれの動きか | 内容 | 出どころ |", "|---|---|---|---|---|");
+  for (const e of upcoming) {
+    const src = e.source_type === "official" ? "公式" : "報道";
+    out.push(`| ${e.effective_date} | ${cell(nameOf(e))} | ${cell(e.product)} | ${cell(e.summary)}（発表は ${e.date}） | [${src}](${e.source_url}) |`);
+  }
+  out.push("");
+}
 
 // snapshots/ にある日付付きの全体一覧（YYYY-MM-DD.md）を、新しい順に並べる。
 const snapDir = join(root, "snapshots");
@@ -165,12 +194,31 @@ for (const [key] of SECTIONS) {
   }
 }
 
+out.push("## 仕組み・考え方の動き", "");
+out.push("分類ごとの記録です。題材に付く記録は、下の「題材ごとの詳しい内容」にも出ます。サービスの更新のうち、仕組みや考え方にも当たるものは、ここにも出ます。", "");
+for (const [key, c] of Object.entries(CATEGORIES)) {
+  out.push(`<a id="category-${key}"></a>`, "", `### ${c.name}`, "");
+  out.push(`${c.scope}。`, "");
+  const own = events.filter((e) => categoryOf(e) === key);
+  if (own.length) {
+    out.push("| 日付 | だれの動きか | 題材 | 種類 | 内容 | 出どころ |", "|---|---|---|---|---|---|");
+    for (const e of own) {
+      const t = topicOf(e);
+      const about = t ? `[${cell(t.name.replace(/（.*）$/, ""))}](#${t.id})` : e.service ? cell(services.find((s) => s.id === e.service).name.replace(/（.*）$/, "")) : "—";
+      out.push(eventRow(e, false).replace(` | ${KINDS[e.kind]} | `, () => ` | ${about} | ${KINDS[e.kind]} | `));
+    }
+  } else {
+    out.push("記録は、まだありません。");
+  }
+  out.push("");
+}
+
 if (topics.length) {
-  out.push("## 仕組み・考え方の詳しい内容", "");
+  out.push("## 題材ごとの詳しい内容", "");
   for (const t of topics) {
     out.push(`<a id="${t.id}"></a>`, "", `### ${t.name}`, "");
     out.push(t.summary, "");
-    out.push(`- 種類: ${TOPIC_TYPES[t.type]}`);
+    out.push(`- 分類: [${CATEGORIES[t.category].name}](#category-${t.category})`);
     out.push(`- 今の状況: ${t.status}`);
     out.push(`- 公式の資料: ${t.links.map((l) => `[${l.name}](${l.url})`).join("、")}`);
     out.push(`- 確かめた日と範囲: ${t.checked.date}、${t.checked.scope}`);
