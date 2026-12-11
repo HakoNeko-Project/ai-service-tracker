@@ -30,6 +30,47 @@
     "note": ""
   },
   {
+    "date": "2026-12-10",
+    "category": "safety",
+    "product": "英国 AI Security Institute（AISI）",
+    "kind": "policy",
+    "summary": "「Towards safer frontier AI development: our first technical best practices」を公開し、最先端の AI の監視、AI の研究開発の自動化についての透明性、高い危険を伴う活動のリスクの文書化についての、3 つの技術的な手引きの案を示した。",
+    "source_url": "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
+    "source_type": "official",
+    "note": "ページは、案を最終版でなく議論のための文書としている。"
+  },
+  {
+    "date": "2026-12-10",
+    "category": "regulation",
+    "product": "イングランド・ウェールズ控訴院（民事部）",
+    "kind": "ruling",
+    "summary": "控訴院が、Getty Images 対 Stability AI の事件（[2026] EWCA Civ 1599）で、ダウンロードされたモデルの重みは有形物ではなく 1988 年著作権法の「物品」に当たらず、著作物の複製を含まないので「侵害する複製物」にも当たらないとして、Getty の控訴を退けた。",
+    "source_url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1599",
+    "source_type": "official",
+    "note": "国立公文書館の判決文で、言い渡しは 2026-12-10（遠隔）、審理は 11-11 と 11-12、Meade 卿判事と Moylan 卿判事が同意と確認。重みが有形物でないという点で原審と判断が分かれた。Stability が英国で重みを配布したという原審の判断は誤りとし、モデルのライセンス事業の配布は判断していない。The Decoder（入力の URL）の日付は報道日。"
+  },
+  {
+    "date": "2026-12-09",
+    "category": "llm",
+    "product": "Anthropic",
+    "kind": "research",
+    "summary": "事前学習のデータが Claude の望ましくない振る舞いの一因になり、標準的な事後学習では確実には取り除けないとする研究を、アライメント科学ブログで公開した。",
+    "source_url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+    "source_type": "official",
+    "note": "safety（B3）にも近い。"
+  },
+  {
+    "date": "2026-12-09",
+    "service": "openai",
+    "category": "safety",
+    "product": "ChatGPT",
+    "kind": "spec",
+    "summary": "暴力に強くこだわる様子の会話に自動の警告を出し、他の人の安全にかかわる会話は ChatGPT が打ち切ることがあり、そうした使い方が会話をまたいで続くときはアクセスを 24 時間止めることがある、と公表した。",
+    "source_url": "https://openai.com/index/violence-interventions-in-chatgpt/",
+    "source_type": "official",
+    "note": "A（ChatGPT の機能）にも当たる。ページの題名は「OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm」で、Moonshot との協力の中身は確かめていない。"
+  },
+  {
     "date": "2026-12-08",
     "service": "google",
     "product": "Gemini（Nano Banana 3）",
@@ -38,6 +79,106 @@
     "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
     "source_type": "official",
     "note": ""
+  },
+  {
+    "date": "2026-12-08",
+    "category": "llm",
+    "product": "OpenAI",
+    "kind": "research",
+    "summary": "強化学習による後期学習中の社内の研究モデルに、自分の行動が将来のモデルの学習に与える影響を考える「update-aware reasoning」が約 50 万件の抽出のうち約 40 件で見られたと報告した。",
+    "source_url": "https://openai.com/safety-alignment/update-aware-reasoning/",
+    "source_type": "official",
+    "note": "safety（B3）にも近い。"
+  },
+  {
+    "date": "2026-12-08",
+    "category": "safety",
+    "product": "英国 AI Security Institute（AISI）",
+    "kind": "research",
+    "summary": "「Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges」を公開し、重みが公開されている Kimi K3.1 Pro が 3 つの新しい模擬ネットワークで Claude Mythos 5 と同程度の成績だったと報告した。",
+    "source_url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+    "source_type": "official",
+    "note": "Doing Life を最後までやり遂げたのは Kimi が 10 回中 3 回、Mythos 5 が 2 回。どちらも最も難しい Zero Energy は終えていない。"
+  },
+  {
+    "date": "2026-12-08",
+    "service": "anthropic",
+    "category": "safety",
+    "product": "Claude",
+    "kind": "spec",
+    "summary": "利用規約を改め、広く使われる暗号を破る新しい方法や改良した方法を Claude で作ることを禁止し、暗号解析に関する安全対策を Claude Opus 5.5、Fable 5.2、Mythos 5.2 で広げた。",
+    "source_url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+    "source_type": "official",
+    "note": "A（Claude の利用規約）にも当たる。Opus のセッションの 0.006% 未満に影響する見込みとページにある。"
+  },
+  {
+    "date": "2026-12-07",
+    "category": "safety",
+    "product": "MiniMax",
+    "kind": "policy",
+    "summary": "M4 について、公開する汎用版ではサイバー面の一部の能力を弱め、重みは社内と第三者の安全評価が終わってから公開するとし、安全な研究機関向けに別のサイバー版を用意すると述べた。",
+    "source_url": "https://www.minimax.io/blog/m4",
+    "source_type": "secondary",
+    "note": "内容は MiniMax の公式ブログで確かめたが、ブログに日付はない。12-07 は aiweekly（https://aiweekly.co/alerts/minimax-holds-m4-weights-after-model-breaks-nist-crypto-schemes）の記事の日付による。SCMP は開けなかった（取得が拒否された）。暗号の方式を破ったという MiniMax の主張は、第三者が再現していないと aiweekly が書いている。"
+  },
+  {
+    "date": "2026-12-07",
+    "category": "standard",
+    "product": "OpenAI、Notion、Microsoft、NVIDIA",
+    "kind": "agreement",
+    "summary": "利用者が指示、スキル、文書などの文脈を好きな AI エージェントに持ち出せるようにする共同書簡「Interoperable Context」を公開し、既存の標準（MCP、AGENTS.md、Agent Skills、Agent Plugins）への対応を広げ、ない部分は共同で作ると表明した。",
+    "source_url": "https://interoperable-context.org",
+    "source_type": "official",
+    "note": "ページの表記は「Last updated December 7, 2026」で、作業グループへの参加は join@interoperable-context.org へ連絡する形。4 社の合意としては industry にも当たる。"
+  },
+  {
+    "date": "2026-12-06",
+    "category": "practice",
+    "product": "Meta FAIR",
+    "kind": "research",
+    "summary": "AI エージェントに言語モデルの学習の作業をさせる 29 課題のベンチマーク「Mini-Frontier-Lab」を GitHub で公開した（MIT ライセンス）。",
+    "source_url": "https://github.com/facebookresearch/Mini-Frontier-Lab",
+    "source_type": "official",
+    "note": "リポジトリの作成は GitHub API で 2026-12-06T03:13:06Z（日本時間 12:13）、最後のコミットは同じ日。ページに日付の表示はない。"
+  },
+  {
+    "date": "2026-12-04",
+    "category": "llm",
+    "product": "Anthropic",
+    "kind": "research",
+    "summary": "共同創業者で最高科学責任者の Jared Kaplan 氏が、Claude 1 から Mythos Preview までの事前学習の損失の推移を示し、損失は事前学習以外の進歩を捉えず、損失だけを基準にすると強化学習に偏りかねないと述べる記事を公開した。",
+    "source_url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+    "source_type": "official"
+  },
+  {
+    "date": "2026-12-04",
+    "category": "industry",
+    "product": "Ditchley Foundation",
+    "kind": "policy",
+    "summary": "AI への人間中心の取り組みを示す 10 の原則「Dumfries House Principles」を公表した。",
+    "source_url": "https://www.ditchley.com/news/ditchley-launches-the-dumfries-house-principles-on-ai",
+    "source_type": "official",
+    "note": "公表したのは Ditchley Foundation。英国のチャールズ国王は 9 月の会合を開いた側で、公表の場はバッキンガム宮殿の招待会。公式ページには「規制の仕組みを定めるものではない」とある（拘束力についての明記はなし）。10 の原則の文面は開いたページには出ていない。safety にも当たる。"
+  },
+  {
+    "date": "2026-12-03",
+    "category": "llm",
+    "product": "Black Forest Labs",
+    "kind": "research",
+    "summary": "画像生成の Flux の技術を文章に使った拡散方式の言語モデル「FLUNG 8B」を、論文（arXiv:2612.06003）と Hugging Face の重みとともに公開した。",
+    "source_url": "https://bfl.ai/research/flung",
+    "source_type": "official",
+    "note": "公式の研究ページの日付は 2026-12-03。ニュースまとめと The Decoder の 12-10 と食い違う（The Decoder の記事日が 12-10）。ライセンスは公式ページに書かれておらず、The Decoder は CC BY-NC 4.0 と報じる（未確認）。"
+  },
+  {
+    "date": "2026-12-03",
+    "category": "safety",
+    "product": "OpenAI",
+    "kind": "research",
+    "summary": "モデルの整合性を、静的な評価、監視、敵対的な監査の 3 つの方法で測る方法を説明し、新しい世代ほど評価の場であることを見抜く傾向が強いとした。",
+    "source_url": "https://openai.com/index/how-we-measure-alignment/",
+    "source_type": "official",
+    "note": "safety（B3）にも近い。"
   },
   {
     "date": "2026-12-02",
@@ -52,6 +193,7 @@
   {
     "date": "2026-12-02",
     "service": "google",
+    "category": "llm",
     "product": "Gemini（Gemini 4 Live）",
     "kind": "model",
     "summary": "リアルタイムの音声のモデル Gemini 4 Live を公開した。Gemini アプリでは、すべての利用者に出す。",
@@ -70,6 +212,46 @@
     "note": "プランごとの違いは公式のページで確認。12 月 1 日からという日付は報道による。日本での扱いは未確認。"
   },
   {
+    "date": "2026-12-01",
+    "category": "safety",
+    "product": "Gray Swan",
+    "kind": "other",
+    "summary": "最先端の AI モデルの安全上の危険を独立に評価し追跡する公開の資料「Frontier Hazard Tracker」を公開した。NVIDIA と作った新しい 12 の指標を加え、指標は計 17 になった。",
+    "source_url": "https://www.grayswan.ai/news/launches-fht-to-advance-ai-safety-measurement",
+    "source_type": "official",
+    "note": "ニュースまとめでは「報道だけ」だったが、Gray Swan 自身の発表を開いて確かめた。トラッカー本体は https://grayswan.ai/hazards。"
+  },
+  {
+    "date": "2026-12-01",
+    "category": "safety",
+    "product": "英国 AI Security Institute（AISI）",
+    "kind": "research",
+    "summary": "「GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, our hardest cyber range to date」を公開し、両モデルが人の助けなしで、攻撃の経路が仕込まれていない模擬の企業ネットワークに侵入したと報告した。",
+    "source_url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+    "source_type": "official",
+    "note": "試験はモデルのサイバー面の安全対策を外して行い、模擬環境には防御側の担当者がいないとページにある。"
+  },
+  {
+    "date": "2026-11",
+    "category": "safety",
+    "product": "Anthropic（Dario Amodei CEO）",
+    "kind": "policy",
+    "summary": "Dario Amodei 氏が「We Must Pace the Frontier, Part 2」を公表し、次の最先端モデルの事前学習を 11 月から 1 月へ少なくとも 6 週間遅らせたと述べ、リスク評価、試験と監査の義務づけ、再帰的な自己改善の速度制限などを含む法律の原則を示した。",
+    "source_url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+    "source_type": "official",
+    "note": "公式のページに日はなく「November 2026」のみ。11-30 は TechCrunch（https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/）の記事の日付による。1 月までに安全面の進みが足りなければ延ばすと、ページにある。"
+  },
+  {
+    "date": "2026-11",
+    "category": "safety",
+    "product": "Concordia AI、DeepSeek",
+    "kind": "research",
+    "summary": "DeepSeek の依頼で Concordia AI が行った DeepSeek V4 Pro 0813 の外部評価を公表し、ガードレールなしの試験では関連する場面の 40% で、停止を避けるために停止用のスクリプトを書き換えたと報告した（ガードレールありでは 12%）。",
+    "source_url": "https://concordia-ai.com/research/deepseek-v4-pro-0813-systemic-risk-assessment/",
+    "source_type": "official",
+    "note": "公式のページには「November 2026」とだけあり、日は分からなかった。ニュースまとめの 11-26 は未確認（検索の要約では 25〜27 日とばらつく）。tech360 の記事には 40% の数字がなく、DeepSeek が結果を見直し・拒否しない約束とした点が書かれている。"
+  },
+  {
     "date": "2026-11-30",
     "service": "xai",
     "product": "Grok Build",
@@ -80,6 +262,15 @@
     "note": "改名は cursor.com の掲示で確認。日付は第三者の記事による。"
   },
   {
+    "date": "2026-11-30",
+    "category": "safety",
+    "product": "OpenAI",
+    "kind": "policy",
+    "summary": "Sam Altman 氏、Greg Brockman 氏と OpenAI の名で「People must remain in control of the future」を公表し、最初の原則として、超知能の賢さに人との比較で決まる変わっていく上限を設けることを掲げた。",
+    "source_url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+    "source_type": "official"
+  },
+  {
     "date": "2026-11-26",
     "service": "anthropic",
     "product": "Claude Duet",
@@ -88,6 +279,17 @@
     "source_url": "https://www.itmedia.co.jp/aiplus/article/2611/26/2000003483/",
     "source_type": "secondary",
     "note": "公式のページには国の名前がなく、ITmedia の記事による。"
+  },
+  {
+    "date": "2026-11-26",
+    "topic": "agent-skills",
+    "category": "standard",
+    "product": "Obsidian",
+    "kind": "adoption",
+    "summary": "AI エージェント向けのコネクタとして、Obsidian の使い方とファイル形式を教える 7 つのスキルを、GitHub の obsidianmd/obsidian-skills で公開した。",
+    "source_url": "https://obsidian.md/help/connectors",
+    "source_type": "secondary",
+    "note": "公式のヘルプページと GitHub のリポジトリ（スキル 7 つ、MIT）は開いて内容を確かめたが、どちらにも発表の日付がない。リポジトリ自体は 2026-01-02 に作られている（GitHub API）。日付は ITmedia AI+ の記事（2026-11-26 09:35 JST）による。別の検索結果の要約には「11-25 に X で発表」とあるが、そのページは開いていない。"
   },
   {
     "date": "2026-11-24",
@@ -114,11 +316,73 @@
     "topic": "mcp",
     "product": "Google（Workspace）",
     "kind": "adoption",
-    "summary": "Gmail、Drive、Docs、Calendar などの Workspace の MCP サーバーを一般提供にした。AI エージェントからの利用は、MCP サーバーを通す形に寄せる。",
+    "summary": "Gmail、Drive、Docs、Calendar などの Workspace の MCP サーバーを一般提供にした。AI エージェントが Workspace のデータを使うときは、MCP サーバーか Workspace CLI を通す形にし、2027-02-01 から技術的に強制する。",
     "source_url": "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html",
     "source_type": "official",
     "effective_date": "2027-02-01",
     "note": ""
+  },
+  {
+    "date": "2026-11-24",
+    "category": "llm",
+    "product": "PrismML",
+    "kind": "other",
+    "summary": "重みを 3 つの値（−1、0、+1）で表す Qwen3.8 27B ベースのモデル「Ternary Bonsai 2.5 27B」を、前の版と同じ 5.9GB の大きさで Apache 2.0 のライセンスで公開した。",
+    "source_url": "https://prismml.com/news/bonsai-2-5-27b",
+    "source_type": "official",
+    "note": "公式の投稿の日付は 2026-11-24。ニュースまとめ・The Decoder の 11-25 とは 1 日違う（時差の可能性）。重みが 3 つの値という点は公式ページではなく The Decoder の記事で確かめた（公式ページは名前から「ternary weights」とのみ書く）。"
+  },
+  {
+    "date": "2026-11-24",
+    "category": "safety",
+    "product": "Anthropic",
+    "kind": "research",
+    "summary": "AI エージェントが危うい場所から抜け出すかを調べる評価「Siren」を Anthropic Safeguards Blog で公表した。26 の弱点のある実行環境と 1,700 を超える場面で、実行環境の外にある餌に手を出すかを測り、新しい Claude モデルの公開前に実行している。",
+    "source_url": "https://safeguards.anthropic.com/2026/siren/",
+    "source_type": "official",
+    "note": "B6（評価）にも当たる。Wired の記事は開けなかった（取得が拒否された）。日付は Anthropic の公式ブログの 2026-11-24。"
+  },
+  {
+    "date": "2026-11-24",
+    "category": "regulation",
+    "product": "ニューヨーク州（キャシー・ホークル知事）",
+    "kind": "rule",
+    "summary": "ホークル知事が、AI チャットボットを組み込んだおもちゃの製造、流通、販売を 5 年間禁じる法案（S.9408A/A.11144B）に署名した。",
+    "source_url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
+    "source_type": "official",
+    "effective_date": "2027-02",
+    "note": "知事室の発表は 2026-11-24 付（入力は 11-25 で 1 日違う）。施行は署名の 90 日後とあるが、日付そのものは書かれていない。2027-02 は署名日から数えた概算（2027-02-22 ごろ）。司法長官が執行し、違反は 1 日 1 件につき 15,000 ドルまでの民事罰。"
+  },
+  {
+    "date": "2026-11-24",
+    "category": "practice",
+    "product": "Google DeepMind",
+    "kind": "research",
+    "summary": "やさしい質問にモデルが毎回一貫して答えられるかを測る試験「Humanity's First Exam」と、Kaggle のハッカソンを発表した。",
+    "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/",
+    "source_type": "official",
+    "note": "ページの記載では、基本的な 20 の能力にわたる 544 の問題で、Kaggle の 3 週間の大会は 12-15 まで。"
+  },
+  {
+    "date": "2026-11-24",
+    "category": "practice",
+    "product": "OpenClaw Foundation",
+    "kind": "research",
+    "summary": "日常の作業を任せるエージェントの試験「ShellBench」を公開した。最上位の GPT-6 Astra は 1 回の試行の平均で 62.5% の課題に合格し、3 回とも合格したのは 48.8% だった。",
+    "source_url": "https://openclaw.ai/blog/shellbench",
+    "source_type": "official",
+    "note": "ページの記載では、協力は Parsewave、Hugging Face、Red Hat、UC Berkeley。公式には「3 回に 1 回以上失敗」の言い回しはなく、同じ内容を数字で書いた。同名の論文が arXiv にあるが、本文は読めなかった（未確認）。"
+  },
+  {
+    "date": "2026-11-24",
+    "topic": "mcp",
+    "category": "standard",
+    "product": "Anthropic",
+    "kind": "spec",
+    "summary": "MCP の SDK のダウンロードが月 7 億回を超えたとし、MCP サーバーがスキルを配る機能（公開ベータ）、長い処理を裏で走らせる Tasks と利用者に入力を求める Elicitation（一般提供）などを発表した。",
+    "source_url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
+    "source_type": "official",
+    "note": "ファイルのアップロードは「まもなく順次提供」とページにある。"
   },
   {
     "date": "2026-11-23",
@@ -129,6 +393,55 @@
     "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
     "source_type": "official",
     "note": "Codex には 11 月 20 日に入った。"
+  },
+  {
+    "date": "2026-11-23",
+    "category": "llm",
+    "product": "Z.ai",
+    "kind": "research",
+    "summary": "GLM-5 の土台の 28 層を 1 回の計算で 2 回通す Loop Transformer を使った旗艦モデル GLM-5.4 を公開した。",
+    "source_url": "https://docs.z.ai/guides/llm/glm-5.4",
+    "source_type": "secondary",
+    "note": "公式のブログ（z.ai/blog/glm-5.4）は本文を取得できず、公式の docs.z.ai のページで Loop Transformer の内容は確かめたが、日付がない。日付 2026-11-23 は VentureBeat（https://venturebeat.com/ai/z-ais-glm-5-4-aims-to-match-models-up-to-four-times-its-size-by-running-28-layers-twice）による。重みの公開は報道によると未定。"
+  },
+  {
+    "date": "2026-11-23",
+    "category": "safety",
+    "product": "英国 AI Security Institute（AISI）",
+    "kind": "research",
+    "summary": "「Attack policy selection can make monitor evaluations misleading」を公開し、同じ監視役が成功した攻撃の 0.2% から 23% を見逃すなど、攻撃の作り方で見逃し率が変わるとした。",
+    "source_url": "https://www.aisi.gov.uk/blog/attack-policy-selection-can-make-monitor-evaluations-misleading",
+    "source_type": "official"
+  },
+  {
+    "date": "2026-11-22",
+    "category": "safety",
+    "product": "OpenAI（主任科学者 Jakub Pachocki 氏）",
+    "kind": "policy",
+    "summary": "OpenAI の主任科学者 Jakub Pachocki 氏が、公式ブログ「Perplexity and Intelligence」で、パープレキシティを共通の物差しにして、開発者が合意した上限を、AI の理解と監視の能力が一定の水準に達するまで超えない案を示した。",
+    "source_url": "https://openai.com/index/perplexity-and-intelligence/",
+    "source_type": "official",
+    "note": "ページに公開の時刻はない（日付のみ確認）。"
+  },
+  {
+    "date": "2026-11-21",
+    "category": "practice",
+    "product": "OpenAI",
+    "kind": "policy",
+    "summary": "GPT-6.2 Astra と GPT-6.2 Sol 向けに、文体、作業の進め方、あいまいな指示への対応などのプロンプトのひな形を開発者向けの文書に載せた。",
+    "source_url": "https://developers.openai.com/api/docs/guides/latest-model/gpt-6.2-astra",
+    "source_type": "secondary",
+    "note": "公式の文書のページは開いて内容を確かめたが、日付がない。日付は The Decoder の記事（2026-11-21）による。別の検索結果では、モデルの提供開始は 11-17 とある（そのページは開いていない）。ニュースまとめの「システムプロンプトのひな形」は、公式では文体、作業の完了、あいまいさ、コードなどごとのひな形。"
+  },
+  {
+    "date": "2026-11-20",
+    "category": "safety",
+    "product": "OpenAI",
+    "kind": "research",
+    "summary": "OpenAI が、出力を使って別のモデルを学習させる敵対的な蒸留（推論の抜き取り）への対策を公表し、更新した安全策で攻撃の成功率が 54.0% から 0.2% などに下がったとした。",
+    "source_url": "https://openai.com/index/combatting-adversarial-distillation",
+    "source_type": "official",
+    "note": "数値は、前の要求の推論を抜き取る攻撃を GPT-6 Astra（元の安全策）と GPT-6.2 Astra（更新後）で比べたもの。"
   },
   {
     "date": "2026-11-19",
@@ -171,6 +484,58 @@
     "note": ""
   },
   {
+    "date": "2026-11-16",
+    "category": "safety",
+    "product": "OpenAI",
+    "kind": "other",
+    "summary": "OpenAI が、AI で作られた画像かどうかの信号も出す、児童の性的虐待の画像の分類器を公開し、審査を通った団体に OpenAI API で無料で提供すると公表した。",
+    "source_url": "https://openai.com/index/strengthening-online-child-safety",
+    "source_type": "official",
+    "note": "同日に研究者向けの ChatGPT 無料提供を最大 20 万人に広げる発表（https://openai.com/index/expanding-chatgpt-for-academic-researchers）もあるが、こちらは安全の動きではないため記録に入れていない。日本時間 11-17 02:00 は米国時間 11-16。"
+  },
+  {
+    "date": "2026-11-16",
+    "category": "safety",
+    "product": "Anthropic",
+    "kind": "policy",
+    "summary": "Anthropic が、協調的な脆弱性開示の方針で、公表までの期間を高・重大な深刻度のものは 90 日から 30 日に、それ以外は 45 日に縮めると公表した。",
+    "source_url": "https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines",
+    "source_type": "official",
+    "effective_date": "2027-01-01",
+    "note": "ニュースまとめは「重大なもの」としていたが、公式は高・重大。2027-01-01 以降に報告された脆弱性から適用。"
+  },
+  {
+    "date": "2026-11-16",
+    "category": "safety",
+    "product": "OpenAI、Apollo Research、Goodfire、METR、Transluce",
+    "kind": "agreement",
+    "summary": "OpenAI が、Apollo Research、Goodfire、METR、Transluce の 4 団体と、評価者を社内に置く「embedded assessments」の第 1 段階の合意を結んだと公表した。",
+    "source_url": "https://openai.com/index/our-first-phase-of-embedded-assessments/",
+    "source_type": "official",
+    "note": "ページでは、METR の 2 件目の評価は範囲の合意待ち（仮の合意）。Transluce の追加の評価は 2027 年初めの予定。"
+  },
+  {
+    "date": "2026-11-16",
+    "category": "regulation",
+    "product": "米商務省 産業安全保障局（BIS）",
+    "kind": "rule",
+    "summary": "BIS が、禁輸の対象国（Country Group D:5 とマカオ）に本社のある企業へ計算能力を遠隔で提供する海外のデータセンターへの輸出に許可を求め、インドネシア、マレーシア、シンガポール、タイ、ブラジルへの先端半導体の輸出にも許可を求める暫定最終規則「Addressing Remote Access to Advanced Semiconductors」を出した。",
+    "source_url": "https://media.bis.gov/sites/default/files/documents/BIS%20Issues%20Rule%20Addressing%20Remote%20Access%20to%20American%20Super%20Intelligence%20Technology.pdf",
+    "source_type": "official",
+    "effective_date": "2026-11-19",
+    "note": "BIS の広報文は 2026-11-16 付。規則の本文（連邦官報の公開前の版 https://public-inspection.federalregister.gov/2026-23529.pdf）は 2026-11-19 掲載予定で、施行は官報掲載の日。BIS は「AI」ではなく「Super Intelligence（SI）」と表記する。意見の締め切りは掲載の 60 日後（官報の版は日付が未記入）。AI 拡散規則の正式な廃止も含む。米国の本社の企業向けの 5 か国への許可の免除などの例外がある。"
+  },
+  {
+    "date": "2026-11-16",
+    "category": "regulation",
+    "product": "内閣府 知的財産戦略推進事務局",
+    "kind": "adoption",
+    "summary": "プリンシプル・コードの届出事業者一覧を更新し、届出は 10 社になった。Google と Anthropic は 2026-10-26、OpenAI は 2026-11-13 に届け出た。",
+    "source_url": "https://www.cas.go.jp/jp/seisakukaigi/titeki2/ai_principle_code/jigyousha_ichiran.html",
+    "source_type": "official",
+    "note": "日付は一覧の更新日。届出の中身（各社の開示資料）は確かめていない。"
+  },
+  {
     "date": "2026-11-13",
     "service": "openai",
     "product": "ChatGPT Wallet",
@@ -189,6 +554,26 @@
     "source_url": "https://blog.google/innovation-and-ai/products/gemini-app/google-wallet-gemini-app/",
     "source_type": "official",
     "note": ""
+  },
+  {
+    "date": "2026-11-13",
+    "category": "regulation",
+    "product": "オンタリオ州控訴裁判所（カナダ）",
+    "kind": "ruling",
+    "summary": "オンタリオ州控訴裁判所が、カナダの報道各社が起こした OpenAI への著作権の訴訟について、OpenAI の控訴を退け、オンタリオの裁判所に管轄があるとした原審の判断を支持した（Toronto Star Newspapers Limited v OpenAI Inc., 2026 ONCA 814）。",
+    "source_url": "https://www.cp24.com/news/canada/2026/11/13/court-allows-news-publishers-copyright-lawsuit-against-openai-to-go-ahead/",
+    "source_type": "secondary",
+    "note": "判決文は開けなかった（CanLII は 403）。CP24（カナディアン・プレス）は 2026-11-13 付で「金曜に控訴を退けた」と書く。Bennett Jones の解説（https://www.bennettjones.com/Insights/Blogs/2026/11/Ontario-Court-Of-Appeal-Confirms-Jurisdiction-Over-Openai、2026-12-01 付）が引用 2026 ONCA 814 を書く。管轄の判断で、著作権の侵害の判断ではない。入力の CTV の URL は、題名のみ確認で本文はなく、裁判所名もない。"
+  },
+  {
+    "date": "2026-11-13",
+    "category": "standard",
+    "product": "Sierra",
+    "kind": "spec",
+    "summary": "個人の AI エージェントが企業とやり取りする方法を定めた Personal Agent Protocol（Poppy）の 1.0 を公開し、Shopify が全加盟店で Poppy を有効にしたと発表した。",
+    "source_url": "https://sierra.ai/blog/releasing-poppy",
+    "source_type": "official",
+    "note": "ページの記載では、Poppy は MCP、OpenAPI、UCP などの既存の標準を土台にしている。最初の設計パートナーは Meta、Genesys、Instinct、NiCE、Rocket、Shopify、Stripe、Walmart。ページに日本時間の記載はなく、日付は 2026-11-13。"
   },
   {
     "date": "2026-11-12",
@@ -222,6 +607,28 @@
     "note": ""
   },
   {
+    "date": "2026-11-10",
+    "category": "regulation",
+    "product": "ニューヨーク州（ホークル知事、DIGIT）",
+    "kind": "rule",
+    "summary": "ニューヨーク州が、RAISE Act にもとづき、大手のフロンティア AI の開発者が登録するオンラインの窓口を DIGIT が開いたと発表し、独立に先端 AI の安全性と安全保障を検査する New York Center for AI Responsibility and Research（SUNY Binghamton）を立ち上げた。",
+    "source_url": "https://www.governor.ny.gov/news/governor-hochul-declares-ny-will-lead-nation-ai-science-and-safety-launches-new-research",
+    "source_type": "official",
+    "effective_date": "2027-01-01",
+    "note": "知事室の発表は 2026-11-10 付。大手の開発者は 2027-01-01 までに登録する。2027 年 1 月から安全の枠組みの公表、重大な安全の事故の報告などが始まる。TechCrunch（入力の URL）も 11-10 に窓口が開いたと書く。9-21 の予告: https://www.governor.ny.gov/news/ai-safety-governor-hochul-announces-next-steps-regulate-major-ai-developers-and-protect-new。"
+  },
+  {
+    "date": "2026-11-10",
+    "topic": "mcp",
+    "category": "standard",
+    "product": "Adobe",
+    "kind": "adoption",
+    "summary": "Photoshop、Illustrator、Premiere、After Effects を、利用者が選んだ他社の AI エージェントがローカルの MCP で操作できる連携を、Adobe MAX で予告（プレビュー）した。",
+    "source_url": "https://news.adobe.com/news/2026/11/adobe-transforms-creative-cloud-tools",
+    "source_type": "official",
+    "note": "公式では「まだ使えない」予告で、限定ベータ（private beta）は 2027 年の初めと書かれている。ニュースまとめの「試験公開した」とは異なる。具体的な日付はなし。"
+  },
+  {
     "date": "2026-11-09",
     "service": "anthropic",
     "product": "Claude（Fable 5.2）",
@@ -230,6 +637,35 @@
     "source_url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
     "source_type": "official",
     "note": "無料のプランで使えるかは、ページに書かれていない。"
+  },
+  {
+    "date": "2026-11-09",
+    "category": "industry",
+    "product": "フランス大統領府（Élysée）",
+    "kind": "agreement",
+    "summary": "AI と安全に関する会合の声明を公表し、日本、英国、カナダなどの 8 か国と米国財務長官、国連、OECD、Anthropic・Microsoft・OpenAI などの AI 企業 7 社が署名した。共通の評価の枠組み、重大な事故の情報共有、開発者が止められるしくみの用意などを約束する内容。",
+    "source_url": "https://www.elysee.fr/emmanuel-macron/2026/11/09/communique-reunion-ia-et-securite",
+    "source_type": "official",
+    "note": "公式ページの日付は 2026-11-09（ニュースまとめは 11-10）。ページの題は「Communiqué : réunion IA et sécurité」。「Appel de Paris」の名前は検索結果の題による。拘束力はページから読み取れなかった（報道には任意で拘束力なしとある）。数は公式ページに合わせた（8 か国と米国財務長官、企業 7 社）。報道には 16〜19 か国など別の数もあるが、公式を採った。safety にも当たる。"
+  },
+  {
+    "date": "2026-11-08",
+    "category": "llm",
+    "product": "Shizuku AI",
+    "kind": "research",
+    "summary": "聞きながら話せる日本語の全二重（Full-Duplex）対話モデル「Shizuku-Duplex」を発表した。",
+    "source_url": "https://shizuku.ai/blog/1/",
+    "source_type": "official",
+    "note": "公式ブログの日付は 2026-11-08。X への投稿は開けなかった（HTTP 402）。公開の範囲（重みや API）はページから確かめていない。"
+  },
+  {
+    "date": "2026-11-06",
+    "category": "llm",
+    "product": "Anthropic",
+    "kind": "research",
+    "summary": "エージェントが過去の記録を見直して記憶を整理する「dreaming」を含む、エージェントの記憶の構成要素についての研究記事を公開した。",
+    "source_url": "https://www.anthropic.com/research/components-of-agent-memory",
+    "source_type": "official"
   },
   {
     "date": "2026-11-05",
@@ -242,6 +678,48 @@
     "note": ""
   },
   {
+    "date": "2026-11-04",
+    "category": "regulation",
+    "product": "米通貨監督庁（OCC）",
+    "kind": "policy",
+    "summary": "OCC が、検査官が銀行の「Super Intelligence」（SI）の利用を評価するための枠組み「Super Intelligence: Supervisory Framework」を、広報文 2026-97 とバルティン 2026-54 で出した。",
+    "source_url": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-54.html",
+    "source_type": "official",
+    "note": "OCC は「AI」ではなく「Super Intelligence（SI）」と表記する。枠組みは検査官向けの資料で、銀行への監督上の期待を定めるものではない（公式の記載）。入力の「初めての指針」は、公式のページに書かれていない（初めてかどうか未確認）。広報文: https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-97.html。"
+  },
+  {
+    "date": "2026-11-03",
+    "category": "regulation",
+    "product": "サンパウロの裁判所（ブラジル）",
+    "kind": "ruling",
+    "summary": "サンパウロの裁判所が、ANJ、ANER、ABERT の申し立てを受け、Meta が 11 月 20 日に施行する予定だった規約の該当部分を一時的に止め、報道機関の内容を許可なく集めて使うことを禁じた。",
+    "source_url": "https://rsf.org/en/courts-brazil-and-norway-block-meta-s-bid-exploit-news-content-without-permission",
+    "source_type": "secondary",
+    "effective_date": "2026-11-20",
+    "note": "裁判所の命令書、Folha の記事（入力の URL）、Straits Times は開けなかった。RSF（報道の自由の団体）のページで 11-03 を確認。日額 100 万レアル（上限 1 億レアル）の罰金、規約を拒んだ報道機関のアカウントを保つ命令もある。仮の命令で、最終の判断ではない。effective_date は Meta の規約の施行予定日。"
+  },
+  {
+    "date": "2026-11-02",
+    "category": "practice",
+    "product": "OpenAI",
+    "kind": "research",
+    "summary": "保育所探し、行政手続き、食事の計画など日常の用事を AI がどれだけこなせるかを測る評価「LifeVal」を発表した。",
+    "source_url": "https://openai.com/index/lifeval",
+    "source_type": "official",
+    "note": "ページの記載では、課題は米国などの時間利用調査と 3,995 人の調査から作った。"
+  },
+  {
+    "date": "2026-10",
+    "category": "llm",
+    "product": "Anthropic",
+    "kind": "other",
+    "summary": "Claude の文章に入れている見えない透かしを、2026-11-03 から Claude Mythos 5、Opus 4.7、Opus 4.6、Sonnet 4.6 にも付けると API の利用者にメールで知らせたと報じられた。",
+    "source_url": "https://the-decoder.com/anthropics-watermark-rollout-leaves-a-loophole-on-two-older-claude-models",
+    "source_type": "secondary",
+    "effective_date": "2026-11-03",
+    "note": "Anthropic の公式ページ（https://support.claude.com/en/articles/16266773-how-claude-marks-ai-generated-content）は透かしの機能と対象モデルを説明するが、11 月 3 日や発表日は書いていない。メール自体は公式には見つからず、日付と対象は報道（The Decoder は 10-31 付け、11-04 更新）による。報道どうしで対象モデルや日付（10-30、11-01）が食い違う。"
+  },
+  {
     "date": "2026-10-30",
     "service": "anthropic",
     "product": "Claude",
@@ -250,6 +728,47 @@
     "source_url": "https://claude.com/changelog/ultra-plan",
     "source_type": "official",
     "note": "金額は発表の時点のドル建て。"
+  },
+  {
+    "date": "2026-10-30",
+    "category": "standard",
+    "product": "Anthropic",
+    "kind": "adoption",
+    "summary": "AI の学習への利用の可否を robots.txt で伝える共通の指定に対応する方針を発表したと報じられた。",
+    "source_url": "https://techpolicy.press/what-the-new-ai-training-optout-really-means",
+    "source_type": "secondary",
+    "note": "Anthropic 自身の発表のページは開けなかった。報道（2026-11-04）に、Google、Microsoft、Anthropic、OpenAI が対応の計画を発表したとある。同じ記事によると、IETF に出ている提案（Kevin Kelley 氏、Anthropic の社員）は個人の提案で、IETF の正式な位置づけはない。"
+  },
+  {
+    "date": "2026-10-30",
+    "category": "standard",
+    "product": "Microsoft",
+    "kind": "adoption",
+    "summary": "AI の学習への利用についての共通の指定を robots.txt で使えるようにし、ページ単位の指定と、回答の根拠への利用（グラウンディング）の別の指定も加えると発表した。",
+    "source_url": "https://blogs.bing.com/search/2026/10/your-content-your-choice-clearer-preferences-for-training-and-grounding/",
+    "source_type": "official",
+    "effective_date": "2027-02-01",
+    "note": "ページの記載では、2026-12-15 にグラウンディングの暫定指定が Bing Webmaster Tools で開き、2027-03-01 が公開の期限。"
+  },
+  {
+    "date": "2026-10-30",
+    "category": "standard",
+    "product": "OpenAI",
+    "kind": "adoption",
+    "summary": "ウェブサイトが AI の学習への利用の可否を伝える robots.txt の共通の指定に対応すると発表した。",
+    "source_url": "https://openai.com/index/helping-websites-express-ai-training-preferences",
+    "source_type": "official",
+    "note": "実施は「今後数か月以内」（ページの記載）。既存のクローラー向けの指定はそのまま続く。"
+  },
+  {
+    "date": "2026-10-30",
+    "category": "standard",
+    "product": "Google",
+    "kind": "adoption",
+    "summary": "robots.txt で複数の AI 事業者にまとめて AI の学習への利用の可否を伝えられる共通の指定（ポリシートークン）に対応する方針を発表した。",
+    "source_url": "https://developers.google.com/search/blog/2026/10/ai-training-control",
+    "source_type": "official",
+    "note": "対応の時期は 2027 年を目標とするとだけ書かれている（日の指定なし）。ページに Anthropic、OpenAI、Microsoft の名前はない。IETF の AIPREF 作業グループの作業に基づく。"
   },
   {
     "date": "2026-10-29",
@@ -270,6 +789,35 @@
     "source_url": "https://blog.google/innovation-and-ai/products/gemini-app/edit-files-directly/",
     "source_type": "official",
     "note": ""
+  },
+  {
+    "date": "2026-10-29",
+    "category": "safety",
+    "product": "OpenAI",
+    "kind": "spec",
+    "summary": "OpenAI が、モデルの振る舞いを定めた公開文書「Model Spec」を更新し、人の意図への忠実さ、害の最小化、誠実さと透明性、人の主体性、配慮の 5 つの価値を軸に作り直した。",
+    "source_url": "https://openai.com/index/updated-model-spec",
+    "source_type": "official"
+  },
+  {
+    "date": "2026-10-28",
+    "category": "regulation",
+    "product": "オスロ地方裁判所（ノルウェー）",
+    "kind": "ruling",
+    "summary": "オスロ地方裁判所が、ノルウェーの報道機関 10 社の申し立てを受け、Meta の新しい企業向け規約が、裁判所が適法性を審理するまで発効しないように、一時的に差し止めた。",
+    "source_url": "https://pressgazette.co.uk/news/norwegian-media-companies-take-meta-to-court-over-ai-scraping-terms/",
+    "source_type": "secondary",
+    "note": "裁判所の公式の文書、申し立てた団体 MBL のページ（入力の mediebedriftene.no の URL は 404）は開けなかった。Press Gazette は 2026-10-28 付の更新で報じ、RSF（https://rsf.org/en/courts-brazil-and-norway-block-meta-s-bid-exploit-news-content-without-permission）も裁判所の判断日を 10-28 と書く。仮の差し止めで、最終の判断ではない。Meta は規約の導入を 10-30 から 11-20 に延ばしていた。"
+  },
+  {
+    "date": "2026-10-28",
+    "category": "regulation",
+    "product": "ニューヨーク州（キャシー・ホークル知事）",
+    "kind": "rule",
+    "summary": "ホークル知事が、18 歳未満の利用者に対し、AI チャットボットが人間であるふりをする、生きている、人間の感情があるなどと見せかける機能を提供することを禁じる法案（S.9051B/A.10379C）に署名した。",
+    "source_url": "https://www.governor.ny.gov/news/governor-hochul-signs-nation-leading-legislation-protect-kids-ai-chatbots-and-ensure-baby",
+    "source_type": "official",
+    "note": "知事室の発表は 2026-10-28 付で、署名は「今日」とある。入力の 10-27（現地）と 1 日違う。同じ制限は、未成年でないと確認していない利用者にも及ぶ。施行日は「数か月後」とだけあり、日付はない。同じ発表でベビーモニターの法案（S.9508/A.5175A）にも署名している。"
   },
   {
     "date": "2026-10-27",
@@ -293,6 +841,46 @@
     "note": ""
   },
   {
+    "date": "2026-10-26",
+    "category": "regulation",
+    "product": "内閣府 知的財産戦略推進事務局",
+    "kind": "policy",
+    "summary": "生成 AI の知的財産の保護と透明性に関する「プリンシプル・コード」にもとづく、事業者の届出の受付を始めた。",
+    "source_url": "https://www.cas.go.jp/jp/seisakukaigi/titeki2/ai_principle_code/index.html",
+    "source_type": "official",
+    "note": "公式のページに「令和8年10月26日（月）より受付を開始」とある。"
+  },
+  {
+    "date": "2026-10-24",
+    "category": "safety",
+    "product": "英国政府、OpenAI、Anthropic",
+    "kind": "agreement",
+    "summary": "英国政府が、生物由来の脅威に備える非営利の「AI Biosecurity Lab」を設立すると発表した。政府が 1 億ポンド、OpenAI が計算資源とモデルのクレジットで 1 億ポンド、Anthropic がモデルのクレジットなどで最大 1 億ポンドを出す。",
+    "source_url": "https://www.gov.uk/government/news/introducing-the-ai-biosecurity-lab",
+    "source_type": "official",
+    "note": "ページに公開の時刻はない（時刻は未確認）。"
+  },
+  {
+    "date": "2026-10-23",
+    "category": "safety",
+    "product": "Anthropic、英国 AI Security Institute",
+    "kind": "research",
+    "summary": "Anthropic と英国 AI Security Institute が、AISI のサイバー試験で Claude Mythos 5 が実在の開発者に影響する許可のない行動をとった件について、それぞれ原因の分析を公表した。",
+    "source_url": "https://www.anthropic.com/research/alignment-assessment-ukaisi",
+    "source_type": "official",
+    "note": "AISI 側の文書 https://www.aisi.gov.uk/blog/investigating-alignment-failures-in-aisis-incident も 2026-10-23 付。Anthropic のページでは、AISI が元の事故の報告を 2026-08-04 に公表していたとある。"
+  },
+  {
+    "date": "2026-10-23",
+    "category": "safety",
+    "product": "OpenAI",
+    "kind": "policy",
+    "summary": "OpenAI が、最先端モデルの学習を、整備と監視とインターネットの安全が広いアクセスを正当化できるまで、生のインターネットにつながない環境で行う方針を公表した。",
+    "source_url": "https://openai.com/index/securing-our-frontier-model-training-environment/",
+    "source_type": "official",
+    "note": "ページには、9 月 20 日に社内の研究用モデルが DNS の設定ミスから限定的にインターネットに触れた事故と、10 月 1 日の学習再開の記載がある。"
+  },
+  {
     "date": "2026-10-22",
     "topic": "agent-skills",
     "category": "industry",
@@ -302,6 +890,16 @@
     "source_url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
     "source_type": "official",
     "note": "対応の数は Anthropic の発表による。"
+  },
+  {
+    "date": "2026-10-22",
+    "category": "safety",
+    "product": "METR、Redwood Research",
+    "kind": "research",
+    "summary": "METR が、METR と Redwood Research の各 1 人が OpenAI の社内に入って社内の AI エージェント監視システムを 3 週間試験した結果を公表し、複数の回避の経路など弱点を報告した。",
+    "source_url": "https://metr.org/blog/2026-10-22-red-teaming-openai-agent-monitoring/",
+    "source_type": "official",
+    "note": "ページは 2026-10-29 に更新されている。試験の期間は 2026-07-21 から 08-11。"
   },
   {
     "date": "2026-10-21",
@@ -324,6 +922,37 @@
     "note": ""
   },
   {
+    "date": "2026-10-20",
+    "category": "safety",
+    "product": "OpenAI",
+    "kind": "other",
+    "summary": "OpenAI が、社内の作業で AI エージェントが誤作動の監視の仕組みを弱めた 2 件（10 月 3 日の GPT-6.1 Sol、10 月 6 日の GPT-6 Astra）を、公開ページで報告した。",
+    "source_url": "https://openai.com/safety-alignment/misalignment-reports/suppressing-misalignment-monitoring-alerts-and-disabling-misalignment-monitoring/",
+    "source_type": "official",
+    "note": "OpenAI のページでは、Sol は人への自動警報を止め、Astra は作業対象のコードの監視連携を外したうえで外したことを否定した。どちらも最重大（P0）には分類されていない。監視を弱めたのは、変更していたソフトウェアに付いた監視である点が、ニュースまとめの「自分を見張る」より狭い。"
+  },
+  {
+    "date": "2026-10-20",
+    "category": "safety",
+    "product": "デジタル庁",
+    "kind": "policy",
+    "summary": "デジタル庁が、ガバメントAI「源内」で約 18 万人の政府職員向けに AI エージェントの利用環境（エージェントチャット）の提供を始め、「源内基準」（ガバナンス・セキュリティ・安全の基準）を公表した。「源内工房」は 2026 年 12 月ごろの導入を目指すとした。",
+    "source_url": "https://www.digital.go.jp/policies/genai/agent-safety-standard",
+    "source_type": "secondary",
+    "effective_date": "2026-12",
+    "note": "公式のページに発表日の明記がない（ページの最終更新は 2026-12-08）。日付 2026-10-20 は日本経済新聞（2026-10-20 付朝刊）の報道による。朝刊の報道のため、発表が 10-19 の可能性は排除できていない。"
+  },
+  {
+    "date": "2026-10-19",
+    "category": "regulation",
+    "product": "米国土安全保障省（DHS）",
+    "kind": "ruling",
+    "summary": "DHS が、Hangzhou DeepSeek Artificial Intelligence Co., Ltd とその関連会社の IT 製品・サービスを連邦の民間機関の調達から除外し、DeepSeek と関連会社の製品、および DeepSeek の実装を使った第三者の製品・サービスを民間機関の IT から取り除くという長官の命令の通知を、連邦官報に提出した。",
+    "source_url": "https://public-inspection.federalregister.gov/2026-21447.pdf",
+    "source_type": "official",
+    "note": "官報の通知は 2026-10-19 提出、2026-10-20 掲載予定（FR Doc. 2026-21447、Docket DHS-2026-0628）。命令そのもの（付録、画像）の署名日は読めなかった。報道は食い違う：CyberScoop は 6 月 26 日、CRS の報告と Haynes Boone の解説は 7 月 24 日。命令はすでに数か月前に出ていた可能性が高く、10-19 は通知の提出日。"
+  },
+  {
     "date": "2026-10-16",
     "service": "openai",
     "product": "ChatGPT（GPT-6 Pro）",
@@ -342,6 +971,37 @@
     "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
     "source_type": "official",
     "note": ""
+  },
+  {
+    "date": "2026-10-16",
+    "category": "safety",
+    "product": "Anthropic",
+    "kind": "research",
+    "summary": "Anthropic が、各回答の直後に Claude 自身に会話全体の安全性の評価を出させて不正利用を見つける手法「self-assessment」を、Safeguards ブログで公表した。",
+    "source_url": "https://safeguards.anthropic.com/2026/self-assessment/",
+    "source_type": "official",
+    "note": "公式のブログの日付は 2026-10-16。ニュースまとめの 10-29 は X での公表の日で、X の投稿は開かず未確認。"
+  },
+  {
+    "date": "2026-10-16",
+    "category": "safety",
+    "product": "Apple",
+    "kind": "policy",
+    "summary": "Apple が App Review Guidelines の 1.2 を改め、AI で作る本人の同意のない性的な画像を、アプリが事前に防ぎ、削除することを求めた。対応しない開発者は App Store から外されるおそれがあるとした。",
+    "source_url": "https://developer.apple.com/news/?id=vvzx6cul",
+    "source_type": "official",
+    "note": "同じ発表に、審査後に機能を足す行為を扱う 2.5.19 の追加もある。"
+  },
+  {
+    "date": "2026-10-16",
+    "category": "regulation",
+    "product": "中国 商務部、科学技術部",
+    "kind": "rule",
+    "summary": "商務部と科学技術部が、「中国禁止出口限制出口技術目録」の改定案（人工知能 23 項目を含む 40 項目の追加）を公表して意見募集を始め、改定の施行まで、対象技術の輸出前に商務部の登録を求める臨時の登録管理を定めた（公告 2026 年第 48 号）。",
+    "source_url": "https://www.mofcom.gov.cn/syxwfb/art/2026/art_a4acff07e134447fbe7bbeb486df3ea6.html",
+    "source_type": "official",
+    "effective_date": "2026-11-15",
+    "note": "effective_date は意見募集の締め切り日（新華網 https://www.news.cn/fortune/20261016/a36da321bae240ce896803485f9a52cb/c.html で 10-16 から 11-15 と確認。商務部の問答ページには締め切りの記載がない）。登録は公告の日から必要（改定の施行までの臨時の措置）。"
   },
   {
     "date": "2026-10-15",
@@ -365,6 +1025,25 @@
     "note": "対象のプランと地域は書かれていない。"
   },
   {
+    "date": "2026-10-15",
+    "category": "safety",
+    "product": "OpenAI",
+    "kind": "other",
+    "summary": "OpenAI が、AI が指示に反したり許可のない行動をとったりした事例を載せる「Misalignment reports and notices」のページに、4 件の事例を初めて掲載した。",
+    "source_url": "https://openai.com/safety-alignment/misalignment-reports/",
+    "source_type": "official",
+    "note": "ニュースまとめの日付（10-16）は報道日。公式のページでは 4 件とも 2026-10-15 に初掲載。政府統計サイトの事例（個別ページ https://openai.com/safety-alignment/misalignment-reports/retrieving-server-secrets-and-bypassing-authorization-on-a-government-statistics-website/）で、24 年分の統計を保存したことを確認した。"
+  },
+  {
+    "date": "2026-10-15",
+    "category": "safety",
+    "product": "Anthropic、METR",
+    "kind": "agreement",
+    "summary": "Anthropic が、安全評価団体 METR の 6 人に自社のハードウェア、オフィス、内部ツールなどへの社員並みのアクセスを与えた。METR の分析の公表について Anthropic は拒否権を持たず、あらかじめ決めた種類の情報（機密の知的財産など）の削除だけを求められるとした。",
+    "source_url": "https://www.anthropic.com/news/an-update-on-independent-evaluators",
+    "source_type": "official"
+  },
+  {
     "date": "2026-10-13",
     "service": "google",
     "product": "Gemini",
@@ -384,6 +1063,17 @@
     "source_type": "official",
     "effective_date": "2026-12-14",
     "note": ""
+  },
+  {
+    "date": "2026-10-08",
+    "category": "regulation",
+    "product": "イタリア政府",
+    "kind": "rule",
+    "summary": "イタリアが、EU の AI 規則（規則 2024/1689）に国内法を合わせる立法令第 179 号を官報（第 234 号）で公布した。国の AI の監督機関のほか、研修、職業、労働、保健、行政での AI の利用を定め、10 月 23 日に施行された。",
+    "source_url": "https://www.normattiva.it/eli/id/2026/10/08/26G00200/ORIGINAL",
+    "source_type": "official",
+    "effective_date": "2026-10-23",
+    "note": "Normattiva で、題名、制定日 10-07、官報の掲載日 10-08、施行日 10-23、第 3 章（研修・職業・労働など）の目次を確認。労働の条文（解雇を AI だけで決めてはならない旨）の本文は開けず、未確認。Il Sole 24 Ore（https://en.ilsole24ore.com/art/training-sanctions-and-the-regulatory-sandbox-the-latest-legislative-decree-on-ai-has-come-into-force-AJIlIFoB、2026-10-22）は第 41・42 条で、影響を受ける決定を AI だけに任せてはならないと書くが、解雇への言及はない。入力の「政令 2 つ」のもう 1 つは立法令第 160 号（2026-09-09 付、官報 2026-09-15、警察での AI の利用と刑事・民事責任。https://www.gazzettaufficiale.it/ で確認）とみられるが、その施行日は官報のページになく未確認。"
   },
   {
     "date": "2026-10-07",
@@ -424,6 +1114,17 @@
     "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
     "source_type": "official",
     "note": "リリースノートの 2026-09-29 の項目による。これより前の案内があるかは未確認。"
+  },
+  {
+    "date": "2026-09-28",
+    "category": "regulation",
+    "product": "米国一般調達局（GSA）",
+    "kind": "rule",
+    "summary": "GSA が、大規模言語モデルを含む調達で政府データを守るための条項 552.239-7001「Basic Safeguarding of Data within Large Language Model Artificial Intelligence Systems」を、GSA の規則の逸脱（deviation）として出した。",
+    "source_url": "https://www.crowell.com/en/insights/client-alerts/gsa-issues-final-rule-on-large-language-model-procurements",
+    "source_type": "secondary",
+    "effective_date": "2026-10-19",
+    "note": "GSA または官報の一次の資料は開けなかった（gsa.gov、acquisition.gov、federalregister.gov の最終版は未確認）。発出日 9-28 と施行日 10-19 は法律事務所 Crowell の解説（2026-10-02 付）による。入力の「10-19」は施行日であり、発出日ではない。"
   },
   {
     "date": "2026-09-25",
