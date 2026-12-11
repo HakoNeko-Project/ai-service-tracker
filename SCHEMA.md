@@ -6,7 +6,16 @@
 
 - data/services/: サービスのデータ。1 項目 1 ファイル。
 - data/events/: 更新の記録。年ごとに 1 ファイル（例: 2026.json）。
+- data/sources.json: 更新の候補を探すときに見る、公式のページの一覧。
+- snapshots/: 日付付きの全体一覧。その日の時点の内容で、あとから更新しません。
 - scripts/build.mjs: README.md を作るスクリプト。`node scripts/build.mjs` で動かします。追加の部品は要りません。
+- scripts/add-events.mjs: 更新の候補を記録に足すスクリプト。`node scripts/add-events.mjs <候補.json> --check` で点検だけ行い、`--check` を外すと記録に足します。
+
+## 更新の流れ
+
+1. 週に 1 回、ニュースと公式のページから、更新の候補を拾います。
+2. 候補の 1 件ごとに、公式のページで日付と内容を確かめます。
+3. 運営者が候補を見て、承認したものだけを記録に足します。
 
 ## サービス（data/services/*.json）
 

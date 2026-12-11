@@ -3,6 +3,7 @@
 import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { KINDS, checkEvent, sortKey } from "./validate.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 
@@ -16,15 +17,6 @@ const BILLING = {
   both: "月額と従量",
   one_time: "買い切り",
   free: "無料",
-};
-const KINDS = {
-  model: "モデル",
-  feature: "機能",
-  spec: "仕様",
-  pricing: "料金",
-  end: "提供の終了",
-  rename: "改名・統合",
-  other: "その他",
 };
 
 function readJsonDir(dir) {
@@ -63,15 +55,10 @@ for (const s of services) {
   need(s.checked, ["date", "scope"], `${s.id} の checked`);
   for (const p of s.products) need(p, ["id", "name", "category", "summary", "url"], `${s.id} の製品`);
 }
-for (const e of events) {
-  need(e, ["date", "service", "product", "kind", "summary", "source_url", "source_type"], `更新 ${e.date ?? "?"}`);
-  if (!ids.has(e.service)) throw new Error(`更新 ${e.date}: サービスがありません: ${e.service}`);
-  if (!KINDS[e.kind]) throw new Error(`更新 ${e.date}: kind が違います: ${e.kind}`);
-  if (!/^\d{4}-\d{2}(-\d{2})?$/.test(e.date)) throw new Error(`更新の日付の形が違います: ${e.date}`);
-}
+const eventErrors = events.flatMap((e) => checkEvent(e, ids));
+if (eventErrors.length) throw new Error(eventErrors.join("\n"));
 
-// 新しい順。日のない記録（YYYY-MM）は、その月の終わりとして並べる。
-const sortKey = (d) => (d.length === 7 ? `${d}-99` : d);
+// 新しい順に並べる。
 events.sort((a, b) => sortKey(b.date).localeCompare(sortKey(a.date)));
 
 const eventRow = (e, withService) => {
