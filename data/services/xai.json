@@ -1,6 +1,6 @@
 {
   "id": "xai",
-  "name": "xAI",
+  "name": "xAI（現 SpaceX Super Intelligence）",
   "section": "major",
   "order": 5,
   "products": [
@@ -28,7 +28,7 @@
   "tracking": "Grok と Grok Build のモデル、機能、プラン、提供の終了。",
   "checked": {
     "date": "2026-12-11",
-    "scope": "料金ページ（英語、ドル建て）、cursor.com の掲示",
-    "note": "料金ページは、自動の取得では開けず、ブラウザで開いて確かめた。発表のページ（x.ai）は未確認。"
+    "scope": "料金ページ（英語、ドル建て）、cursor.com の掲示、発表の一覧のページ",
+    "note": "料金ページは、自動の取得では開けず、ブラウザで開いて確かめた。発表のページ（x.ai）は spacexsi.com に転送され、運営の名義は SpaceX Super Intelligence になっている。名義が変わった日は未確認。"
   }
 }

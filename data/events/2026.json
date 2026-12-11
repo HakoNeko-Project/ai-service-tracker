@@ -5,9 +5,29 @@
     "product": "Codex",
     "kind": "spec",
     "summary": "ChatGPT と Codex で、利用の上限を共有する形になった。",
-    "source_url": "https://openai.com/api/pricing/",
+    "source_url": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage",
     "source_type": "official",
-    "note": "日付は「12 月から」という記載のみ。"
+    "note": "対象は Plus、Pro、Business。開始は「12 月」という記載のみで、日付は未確認。"
+  },
+  {
+    "date": "2026-12-10",
+    "service": "anthropic",
+    "product": "Claude Code",
+    "kind": "pricing",
+    "summary": "契約者が Claude Code の高速モードを使った分は、利用クレジットから引かれるようになった。",
+    "source_url": "https://code.claude.com/docs/en/changelog",
+    "source_type": "official",
+    "note": "対象のプランの細かい範囲は記載がない。"
+  },
+  {
+    "date": "2026-12-01",
+    "service": "microsoft",
+    "product": "Microsoft Copilot",
+    "kind": "spec",
+    "summary": "米国とカナダの Microsoft 365 Premium と Pro で、Copilot の Cowork と Code に週ごとの利用の上限が付いた。Personal と Family では、この 2 つは使えない。",
+    "source_url": "https://support.microsoft.com/microsoft-365-copilot/ai-credits-and-limits-for-microsoft-365-subscriptions",
+    "source_type": "secondary",
+    "note": "プランごとの違いは公式のページで確認。12 月 1 日からという日付は報道による。日本での扱いは未確認。"
   },
   {
     "date": "2026-11-30",
@@ -20,12 +40,143 @@
     "note": "改名は cursor.com の掲示で確認。日付は第三者の記事による。"
   },
   {
+    "date": "2026-11-23",
+    "service": "openai",
+    "product": "ChatGPT",
+    "kind": "model",
+    "summary": "GPT-6.2 を、Plus、Pro、Business、Enterprise に提供した。",
+    "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "source_type": "official",
+    "note": "Codex には 11 月 20 日に入った。"
+  },
+  {
+    "date": "2026-11-17",
+    "service": "google",
+    "product": "Gemini",
+    "kind": "model",
+    "summary": "新しいモデル Gemini 4 Hydrogen で動く Gemini Task を、日本を含む 6 か国で無料で提供した。",
+    "source_url": "https://gemini.google/release-notes/",
+    "source_type": "official",
+    "note": "買い物や電話の代行などの機能は、主に米国と英語が対象。"
+  },
+  {
+    "date": "2026-11-10",
+    "service": "openai",
+    "product": "ChatGPT",
+    "kind": "end",
+    "summary": "音声の会話の機能（Advanced voice と Standard voice）を終了すると予告した。",
+    "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "source_type": "official",
+    "effective_date": "2026-12-11",
+    "note": "実際に終了したかは未確認。"
+  },
+  {
+    "date": "2026-10-30",
+    "service": "anthropic",
+    "product": "Claude",
+    "kind": "rename",
+    "summary": "個人向けの月額 200 ドルのプラン Max 20x の名前が Ultra に変わった。料金は変わらず、契約中の人は自動で移った。月額 100 ドルのプランは Max の名前で続く。",
+    "source_url": "https://claude.com/changelog/ultra-plan",
+    "source_type": "official",
+    "note": "金額は発表の時点のドル建て。"
+  },
+  {
+    "date": "2026-10-13",
+    "service": "google",
+    "product": "Gemini",
+    "kind": "model",
+    "summary": "Gemini 4 Argon を、Google AI Pro と Ultra の契約者向けに提供した。",
+    "source_url": "https://gemini.google/release-notes/",
+    "source_type": "official",
+    "note": ""
+  },
+  {
+    "date": "2026-10-07",
+    "service": "openai",
+    "product": "ChatGPT",
+    "kind": "model",
+    "summary": "GPT-6 を公開した。Free と Go は GPT-6 Luna、Plus 以上は GPT-6 Sol を使う。",
+    "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "source_type": "official",
+    "note": "Free と Go への提供は 10 月 8 日から。"
+  },
+  {
+    "date": "2026-09-30",
+    "service": "google",
+    "product": "Gemini",
+    "kind": "feature",
+    "summary": "チャットの「スキル」の提供を世界で順に始めた。これまでの Gems はスキルに置き換わる予定で、廃止のときに自動で移される。",
+    "source_url": "https://gemini.google/release-notes/",
+    "source_type": "official",
+    "note": "Gems を廃止する日は未確認。"
+  },
+  {
+    "date": "2026-09-29",
+    "service": "openai",
+    "product": "ChatGPT",
+    "kind": "pricing",
+    "summary": "月額 500 ドルの Pro のプランを新しく作った。月額 200 ドルの Pro は、利用の枠を変えて続く。同じ日に Codex Cloud も公開した。",
+    "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "source_type": "official",
+    "note": ""
+  },
+  {
+    "date": "2026-09-25",
+    "service": "microsoft",
+    "product": "Microsoft Copilot",
+    "kind": "feature",
+    "summary": "新しい Copilot のアプリを発表した。チャットをまとめる Home、文章でアプリや自動化を作る Code、先回りして動く Autopilot が加わった。Code は、年内に個人向けの Microsoft 365 Premium と Pro にもプレビューとして提供する予定とされた。",
+    "source_url": "https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/",
+    "source_type": "official",
+    "note": "発表は主に法人向けで、提供は一部の利用者から始まる。"
+  },
+  {
     "date": "2026-09-24",
     "service": "openai",
     "product": "Sora",
     "kind": "end",
     "summary": "動画生成の Sora の API が終了した。Web とアプリは 2026-04-26 に終了済み。",
     "source_url": "https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation",
+    "source_type": "official",
+    "note": ""
+  },
+  {
+    "date": "2026-09-22",
+    "service": "anthropic",
+    "product": "Claude",
+    "kind": "model",
+    "summary": "モデルの Claude Opus 5.5 を公開した。Pro、Max、Team の 5 時間ごとの利用の上限も引き上げた。",
+    "source_url": "https://www.anthropic.com/claude-opus-5-5",
+    "source_type": "official",
+    "note": ""
+  },
+  {
+    "date": "2026-09-21",
+    "service": "xai",
+    "product": "Grok",
+    "kind": "model",
+    "summary": "モデルの Grok 4.7 が発表された。",
+    "source_url": "https://spacexsi.com/news/grok-4-7",
+    "source_type": "official",
+    "note": "日付と題名は発表の一覧のページで確認。"
+  },
+  {
+    "date": "2026-09-16",
+    "service": "anthropic",
+    "product": "Claude",
+    "kind": "feature",
+    "summary": "チャットと Cowork（作業を任せる機能）を 1 つにまとめた。文書とスライドを作る機能（ベータ）も加わり、有料の個人向けのプランから順に提供を始めた。",
+    "source_url": "https://claude.com/resources/articles/cowork-is-now-claude",
+    "source_type": "official",
+    "note": ""
+  },
+  {
+    "date": "2026-09-10",
+    "service": "google",
+    "product": "Gemini",
+    "kind": "feature",
+    "summary": "Windows 向けの Gemini のデスクトップアプリを公開した。",
+    "source_url": "https://gemini.google/release-notes/",
     "source_type": "official",
     "note": ""
   },
@@ -38,6 +189,26 @@
     "source_url": "https://openai.com/index/introducing-chatgpt-images-2-5/",
     "source_type": "official",
     "note": ""
+  },
+  {
+    "date": "2026-09-08",
+    "service": "davinci-resolve",
+    "product": "DaVinci Resolve Studio",
+    "kind": "feature",
+    "summary": "DaVinci Resolve 21.1 が公開された。Claude や Codex などの AI アシスタントとつないで、会話でプロジェクトの分析、素材の整理、設定の調整、書き出しを頼めるようになった。",
+    "source_url": "https://www.blackmagicdesign.com/media/partial/release/20260908-03",
+    "source_type": "official",
+    "note": "Studio 限定かどうかは、発表の文には記載がない。"
+  },
+  {
+    "date": "2026-08",
+    "service": "microsoft",
+    "product": "Microsoft Copilot",
+    "kind": "rename",
+    "summary": "Microsoft 365 のアプリの名前が「Microsoft Copilot」に変わった。個人のアカウントと仕事用のアカウントを、1 つのアプリで切り替えて使う形になった。",
+    "source_url": "https://support.microsoft.com/article/22eac811-08d6-4df3-92dd-77f193e354a5",
+    "source_type": "secondary",
+    "note": "新しい名前は公式のサポートのページで確認。改名の時期は公式のページに記載がなく、8 月中旬から順に切り替わったという第三者の記事による。"
   },
   {
     "date": "2026-08-26",
@@ -61,6 +232,16 @@
     "note": ""
   },
   {
+    "date": "2026-08-12",
+    "service": "xai",
+    "product": "Grok",
+    "kind": "model",
+    "summary": "モデルの Grok 4.6 が発表された。",
+    "source_url": "https://spacexsi.com/news/grok-4-6",
+    "source_type": "official",
+    "note": "日付と題名は発表の一覧のページで確認。"
+  },
+  {
     "date": "2026-08-09",
     "service": "openai",
     "product": "ChatGPT Atlas",
@@ -81,12 +262,112 @@
     "note": ""
   },
   {
+    "date": "2026-07-24",
+    "service": "anthropic",
+    "product": "Claude",
+    "kind": "model",
+    "summary": "モデルの Claude Opus 5 を公開した。Max の標準のモデルになり、Pro でも使える。",
+    "source_url": "https://www.anthropic.com/news/claude-opus-5",
+    "source_type": "official",
+    "note": ""
+  },
+  {
+    "date": "2026-07-21",
+    "service": "google",
+    "product": "Gemini",
+    "kind": "model",
+    "summary": "Gemini 3.6 Flash を、すべての利用者がモデルの選択から使えるようにした。",
+    "source_url": "https://gemini.google/release-notes/",
+    "source_type": "official",
+    "note": ""
+  },
+  {
+    "date": "2026-07-16",
+    "service": "xai",
+    "product": "Grok",
+    "kind": "model",
+    "summary": "モデルの Grok 4.5 が発表された。",
+    "source_url": "https://spacexsi.com/news/grok-4-5",
+    "source_type": "official",
+    "note": "日付と題名は発表の一覧のページで確認。"
+  },
+  {
+    "date": "2026-07-09",
+    "service": "openai",
+    "product": "ChatGPT",
+    "kind": "feature",
+    "summary": "作業を任せられるエージェントの機能 ChatGPT Work を公開した。まず Pro、Enterprise、Edu などに提供し、Plus と Business はあとで足す。",
+    "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "source_type": "official",
+    "note": ""
+  },
+  {
+    "date": "2026-06-30",
+    "service": "anthropic",
+    "product": "Claude",
+    "kind": "model",
+    "summary": "モデルの Claude Sonnet 5 を公開した。無料プランと Pro の標準のモデルになった。",
+    "source_url": "https://www.anthropic.com/news/claude-sonnet-5",
+    "source_type": "official",
+    "note": ""
+  },
+  {
     "date": "2026-06-18",
     "service": "google",
     "product": "Gemini CLI",
     "kind": "end",
     "summary": "Gemini CLI の個人向けの提供が終了し、Antigravity CLI に移行した。企業向けは続く。",
     "source_url": "https://developers.googleblog.com/an-important-update-transitioning-gemini-cli-to-antigravity-cli/",
+    "source_type": "official",
+    "note": ""
+  },
+  {
+    "date": "2026-06-09",
+    "service": "anthropic",
+    "product": "Claude",
+    "kind": "model",
+    "summary": "モデルの Claude Fable 5 を公開した。Pro、Max、Team では、6 月 22 日まで追加の料金なしで使え、そのあとは利用クレジットが要ると案内した。",
+    "source_url": "https://www.anthropic.com/news/claude-fable-5-mythos-5",
+    "source_type": "official",
+    "note": "6 月 12 日に提供を止め、7 月 1 日に再開した。利用クレジットへの切り替えが実際にどうなったかは未確認。"
+  },
+  {
+    "date": "2026-06-02",
+    "service": "davinci-resolve",
+    "product": "DaVinci Resolve Studio",
+    "kind": "feature",
+    "summary": "DaVinci Resolve 21 の正式版が公開された。21 で開いたプロジェクトは、前の版（20.3.2）では開けなくなる。",
+    "source_url": "https://www.newsshooter.com/2026/06/02/davinci-resolve-21-final-release/",
+    "source_type": "secondary",
+    "note": "公式の発表のページは見つかっておらず、日付は報道による。"
+  },
+  {
+    "date": "2026-05-28",
+    "service": "anthropic",
+    "product": "Claude Code",
+    "kind": "model",
+    "summary": "モデルの Claude Opus 4.8 を公開した。Claude Code では、Max と Team Premium などの標準のモデルになった。",
+    "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+    "source_type": "official",
+    "note": ""
+  },
+  {
+    "date": "2026-05-19",
+    "service": "google",
+    "product": "Gemini",
+    "kind": "pricing",
+    "summary": "月額 100 ドルの Google AI Ultra のプランを新しく作った。最上位の Ultra は月額 250 ドルから 200 ドルに下がった。",
+    "source_url": "https://blog.google/products-and-platforms/products/google-one/google-ai-subscriptions/",
+    "source_type": "official",
+    "note": "金額は米国での発表のもの。200 ドルへの値下げが適用された日は未確認。"
+  },
+  {
+    "date": "2026-05-19",
+    "service": "google",
+    "product": "Gemini",
+    "kind": "model",
+    "summary": "Gemini 3.5 Flash をすべての利用者に公開した。動画の生成と編集ができる Gemini Omni を、有料の契約者向けに公開した。",
+    "source_url": "https://gemini.google/release-notes/",
     "source_type": "official",
     "note": ""
   },
@@ -107,6 +388,146 @@
     "kind": "end",
     "summary": "動画生成の Sora の Web とアプリが終了した。",
     "source_url": "https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation",
+    "source_type": "official",
+    "note": ""
+  },
+  {
+    "date": "2026-04-21",
+    "service": "openai",
+    "product": "ChatGPT",
+    "kind": "model",
+    "summary": "画像生成の ChatGPT Images 2.0 を、すべてのプランに公開した。",
+    "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "source_type": "official",
+    "note": ""
+  },
+  {
+    "date": "2026-04-16",
+    "service": "anthropic",
+    "product": "Claude Code",
+    "kind": "model",
+    "summary": "モデルの Claude Opus 4.7 を公開した。Claude Code では、Max と Team Premium の標準のモデルになった。",
+    "source_url": "https://code.claude.com/docs/en/whats-new",
+    "source_type": "official",
+    "note": ""
+  },
+  {
+    "date": "2026-04-15",
+    "service": "google",
+    "product": "Gemini",
+    "kind": "feature",
+    "summary": "Mac 向けの Gemini のデスクトップアプリを無料で公開した。",
+    "source_url": "https://gemini.google/release-notes/",
+    "source_type": "official",
+    "note": ""
+  },
+  {
+    "date": "2026-04-13",
+    "service": "davinci-resolve",
+    "product": "DaVinci Resolve Studio",
+    "kind": "feature",
+    "summary": "DaVinci Resolve 21 を発表し、公開ベータを始めた。AI の機能として、素材を探す IntelliSearch、ピントを変える CineFocus、音声を作る Speech Generator などが加わった。",
+    "source_url": "https://www.blackmagicdesign.com/media/partial/release/20260414-01",
+    "source_type": "official",
+    "note": "どの機能が Studio 限定かは、発表の文には記載がない。"
+  },
+  {
+    "date": "2026-04-09",
+    "service": "openai",
+    "product": "ChatGPT",
+    "kind": "pricing",
+    "summary": "月額 100 ドルの Pro のプランを新しく作った。",
+    "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "source_type": "official",
+    "note": "同じ日に Plus の利用量も調整された。調整の中身は未確認。"
+  },
+  {
+    "date": "2026-03-26",
+    "service": "google",
+    "product": "Gemini",
+    "kind": "feature",
+    "summary": "ほかの AI アプリからメモリとチャットの履歴を取り込む道具を足し、「過去のチャット」を「メモリ」に改名した。",
+    "source_url": "https://gemini.google/release-notes/",
+    "source_type": "official",
+    "note": "提供は数週間かけて順に行う。"
+  },
+  {
+    "date": "2026-03-05",
+    "service": "openai",
+    "product": "ChatGPT",
+    "kind": "model",
+    "summary": "GPT-5.4 Thinking を公開した。",
+    "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "source_type": "official",
+    "note": ""
+  },
+  {
+    "date": "2026-02-19",
+    "service": "google",
+    "product": "Gemini",
+    "kind": "model",
+    "summary": "Gemini 3.1 Pro の提供を世界で順に始め、Google AI Pro と Ultra の利用の上限を上げた。",
+    "source_url": "https://gemini.google/release-notes/",
+    "source_type": "official",
+    "note": ""
+  },
+  {
+    "date": "2026-02-17",
+    "service": "anthropic",
+    "product": "Claude",
+    "kind": "model",
+    "summary": "モデルの Claude Sonnet 4.6 を公開した。無料プランと Pro の標準のモデルになり、無料プランでもファイルの作成、コネクタ、スキルが使えるようになった。",
+    "source_url": "https://www.anthropic.com/news/claude-sonnet-4-6",
+    "source_type": "official",
+    "note": ""
+  },
+  {
+    "date": "2026-02-13",
+    "service": "openai",
+    "product": "ChatGPT",
+    "kind": "end",
+    "summary": "GPT-4o、GPT-4.1、GPT-4.1 mini、o4-mini、GPT-5 を ChatGPT で使えなくした。",
+    "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "source_type": "official",
+    "note": "1 月 29 日に予告していた。"
+  },
+  {
+    "date": "2026-02-12",
+    "service": "google",
+    "product": "Gemini",
+    "kind": "model",
+    "summary": "Gemini 3 Deep Think を大きく強化し、Google AI Ultra の契約者向けに提供した。",
+    "source_url": "https://gemini.google/release-notes/",
+    "source_type": "official",
+    "note": ""
+  },
+  {
+    "date": "2026-02-05",
+    "service": "anthropic",
+    "product": "Claude",
+    "kind": "model",
+    "summary": "モデルの Claude Opus 4.6 を公開した。Claude Code には、複数のエージェントで作業を進める機能（研究プレビュー）が加わった。",
+    "source_url": "https://www.anthropic.com/news/claude-opus-4-6",
+    "source_type": "official",
+    "note": ""
+  },
+  {
+    "date": "2026-02-02",
+    "service": "xai",
+    "product": "Grok",
+    "kind": "other",
+    "summary": "xAI が SpaceX に加わった。",
+    "source_url": "https://spacexsi.com/news/xai-joins-spacex",
+    "source_type": "official",
+    "note": "日付と題名は発表の一覧のページで確認。"
+  },
+  {
+    "date": "2026-02-02",
+    "service": "openai",
+    "product": "Codex",
+    "kind": "feature",
+    "summary": "複数のコーディングエージェントを並べて管理できる、Codex の Mac 向けアプリを公開した。",
+    "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
     "source_type": "official",
     "note": ""
   }

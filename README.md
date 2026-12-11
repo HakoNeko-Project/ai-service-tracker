@@ -16,7 +16,7 @@
 | [Anthropic](#anthropic) | Claude、Claude Code | 汎用の対話、コーディング | あり | 月額・年額 | 2026-12-11 |
 | [Google](#google) | Gemini | 汎用の対話 | あり | 月額・年額 | 2026-12-11 |
 | [Microsoft](#microsoft) | Microsoft Copilot | 汎用の対話 | あり | 月額・年額 | 2026-12-11 |
-| [xAI](#xai) | Grok、Grok Build（旧 Cursor） | 汎用の対話、コーディング | あり | 月額・年額 | 2026-12-11 |
+| [xAI（現 SpaceX Super Intelligence）](#xai) | Grok、Grok Build（旧 Cursor） | 汎用の対話、コーディング | あり | 月額・年額 | 2026-12-11 |
 
 ### 使っている道具
 
@@ -29,17 +29,26 @@
 
 | 日付 | 項目 | 製品 | 種類 | 内容 | 出どころ |
 |---|---|---|---|---|---|
-| 2026-12 | OpenAI | Codex | 仕様 | ChatGPT と Codex で、利用の上限を共有する形になった。 ※日付は「12 月から」という記載のみ。 | [公式](https://openai.com/api/pricing/) |
-| 2026-11-30 | xAI | Grok Build | 改名・統合 | Cursor が Grok Build に改名した。料金は Grok の契約に統合された。 ※改名は cursor.com の掲示で確認。日付は第三者の記事による。 | [公式](https://cursor.com/) |
+| 2026-12 | OpenAI | Codex | 仕様 | ChatGPT と Codex で、利用の上限を共有する形になった。 ※対象は Plus、Pro、Business。開始は「12 月」という記載のみで、日付は未確認。 | [公式](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage) |
+| 2026-12-10 | Anthropic | Claude Code | 料金 | 契約者が Claude Code の高速モードを使った分は、利用クレジットから引かれるようになった。 ※対象のプランの細かい範囲は記載がない。 | [公式](https://code.claude.com/docs/en/changelog) |
+| 2026-12-01 | Microsoft | Microsoft Copilot | 仕様 | 米国とカナダの Microsoft 365 Premium と Pro で、Copilot の Cowork と Code に週ごとの利用の上限が付いた。Personal と Family では、この 2 つは使えない。 ※プランごとの違いは公式のページで確認。12 月 1 日からという日付は報道による。日本での扱いは未確認。 | [報道](https://support.microsoft.com/microsoft-365-copilot/ai-credits-and-limits-for-microsoft-365-subscriptions) |
+| 2026-11-30 | xAI（現 SpaceX Super Intelligence） | Grok Build | 改名・統合 | Cursor が Grok Build に改名した。料金は Grok の契約に統合された。 ※改名は cursor.com の掲示で確認。日付は第三者の記事による。 | [公式](https://cursor.com/) |
+| 2026-11-23 | OpenAI | ChatGPT | モデル | GPT-6.2 を、Plus、Pro、Business、Enterprise に提供した。 ※Codex には 11 月 20 日に入った。 | [公式](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) |
+| 2026-11-17 | Google | Gemini | モデル | 新しいモデル Gemini 4 Hydrogen で動く Gemini Task を、日本を含む 6 か国で無料で提供した。 ※買い物や電話の代行などの機能は、主に米国と英語が対象。 | [公式](https://gemini.google/release-notes/) |
+| 2026-11-10 | OpenAI | ChatGPT | 提供の終了 | 音声の会話の機能（Advanced voice と Standard voice）を終了すると予告した。（適用は 2026-12-11） ※実際に終了したかは未確認。 | [公式](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) |
+| 2026-10-30 | Anthropic | Claude | 改名・統合 | 個人向けの月額 200 ドルのプラン Max 20x の名前が Ultra に変わった。料金は変わらず、契約中の人は自動で移った。月額 100 ドルのプランは Max の名前で続く。 ※金額は発表の時点のドル建て。 | [公式](https://claude.com/changelog/ultra-plan) |
+| 2026-10-13 | Google | Gemini | モデル | Gemini 4 Argon を、Google AI Pro と Ultra の契約者向けに提供した。 | [公式](https://gemini.google/release-notes/) |
+| 2026-10-07 | OpenAI | ChatGPT | モデル | GPT-6 を公開した。Free と Go は GPT-6 Luna、Plus 以上は GPT-6 Sol を使う。 ※Free と Go への提供は 10 月 8 日から。 | [公式](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) |
+| 2026-09-30 | Google | Gemini | 機能 | チャットの「スキル」の提供を世界で順に始めた。これまでの Gems はスキルに置き換わる予定で、廃止のときに自動で移される。 ※Gems を廃止する日は未確認。 | [公式](https://gemini.google/release-notes/) |
+| 2026-09-29 | OpenAI | ChatGPT | 料金 | 月額 500 ドルの Pro のプランを新しく作った。月額 200 ドルの Pro は、利用の枠を変えて続く。同じ日に Codex Cloud も公開した。 | [公式](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) |
+| 2026-09-25 | Microsoft | Microsoft Copilot | 機能 | 新しい Copilot のアプリを発表した。チャットをまとめる Home、文章でアプリや自動化を作る Code、先回りして動く Autopilot が加わった。Code は、年内に個人向けの Microsoft 365 Premium と Pro にもプレビューとして提供する予定とされた。 ※発表は主に法人向けで、提供は一部の利用者から始まる。 | [公式](https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/) |
 | 2026-09-24 | OpenAI | Sora | 提供の終了 | 動画生成の Sora の API が終了した。Web とアプリは 2026-04-26 に終了済み。 | [公式](https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation) |
+| 2026-09-22 | Anthropic | Claude | モデル | モデルの Claude Opus 5.5 を公開した。Pro、Max、Team の 5 時間ごとの利用の上限も引き上げた。 | [公式](https://www.anthropic.com/claude-opus-5-5) |
+| 2026-09-21 | xAI（現 SpaceX Super Intelligence） | Grok | モデル | モデルの Grok 4.7 が発表された。 ※日付と題名は発表の一覧のページで確認。 | [公式](https://spacexsi.com/news/grok-4-7) |
+| 2026-09-16 | Anthropic | Claude | 機能 | チャットと Cowork（作業を任せる機能）を 1 つにまとめた。文書とスライドを作る機能（ベータ）も加わり、有料の個人向けのプランから順に提供を始めた。 | [公式](https://claude.com/resources/articles/cowork-is-now-claude) |
+| 2026-09-10 | Google | Gemini | 機能 | Windows 向けの Gemini のデスクトップアプリを公開した。 | [公式](https://gemini.google/release-notes/) |
 | 2026-09-08 | OpenAI | ChatGPT | 機能 | 画像生成の ChatGPT Images 2.5 が公開された。 | [公式](https://openai.com/index/introducing-chatgpt-images-2-5/) |
-| 2026-08-26 | Whisper | Whisper（API 版） | 提供の終了 | API 版（whisper-1）の廃止が通知された。公開版は続く。（適用は 2027-02-26） | [公式](https://developers.openai.com/api/docs/deprecations) |
-| 2026-08-14 | xAI | Grok Build | その他 | Cursor が SpaceX の傘下に入った。 | [公式](https://cursor.com/) |
-| 2026-08-09 | OpenAI | ChatGPT Atlas | 提供の終了 | AI ブラウザの ChatGPT Atlas が終了した。機能は ChatGPT と Codex に引き継がれる。 ※終了は公式ヘルプで確認。日付は報道による。 | [公式](https://help.openai.com/en/articles/20001371-evolving-atlas-into-chatgpt-for-browser-based-agentic-work) |
-| 2026-07 | Google | Gemini Notebook | 改名・統合 | NotebookLM が Gemini Notebook に改名した。 | [公式](https://notebook.google/) |
-| 2026-06-18 | Google | Gemini CLI | 提供の終了 | Gemini CLI の個人向けの提供が終了し、Antigravity CLI に移行した。企業向けは続く。 | [公式](https://developers.googleblog.com/an-important-update-transitioning-gemini-cli-to-antigravity-cli/) |
-| 2026-05-12 | OpenAI | ChatGPT | 提供の終了 | 画像生成の DALL-E 2 と 3 の API が終了した。 | [公式](https://developers.openai.com/api/docs/deprecations) |
-| 2026-04-26 | OpenAI | Sora | 提供の終了 | 動画生成の Sora の Web とアプリが終了した。 | [公式](https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation) |
+| 2026-09-08 | DaVinci Resolve Studio | DaVinci Resolve Studio | 機能 | DaVinci Resolve 21.1 が公開された。Claude や Codex などの AI アシスタントとつないで、会話でプロジェクトの分析、素材の整理、設定の調整、書き出しを頼めるようになった。 ※Studio 限定かどうかは、発表の文には記載がない。 | [公式](https://www.blackmagicdesign.com/media/partial/release/20260908-03) |
 
 ## 全体一覧（日付付き）
 
@@ -62,12 +71,22 @@
 
 | 日付 | 製品 | 種類 | 内容 | 出どころ |
 |---|---|---|---|---|
-| 2026-12 | Codex | 仕様 | ChatGPT と Codex で、利用の上限を共有する形になった。 ※日付は「12 月から」という記載のみ。 | [公式](https://openai.com/api/pricing/) |
+| 2026-12 | Codex | 仕様 | ChatGPT と Codex で、利用の上限を共有する形になった。 ※対象は Plus、Pro、Business。開始は「12 月」という記載のみで、日付は未確認。 | [公式](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage) |
+| 2026-11-23 | ChatGPT | モデル | GPT-6.2 を、Plus、Pro、Business、Enterprise に提供した。 ※Codex には 11 月 20 日に入った。 | [公式](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) |
+| 2026-11-10 | ChatGPT | 提供の終了 | 音声の会話の機能（Advanced voice と Standard voice）を終了すると予告した。（適用は 2026-12-11） ※実際に終了したかは未確認。 | [公式](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) |
+| 2026-10-07 | ChatGPT | モデル | GPT-6 を公開した。Free と Go は GPT-6 Luna、Plus 以上は GPT-6 Sol を使う。 ※Free と Go への提供は 10 月 8 日から。 | [公式](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) |
+| 2026-09-29 | ChatGPT | 料金 | 月額 500 ドルの Pro のプランを新しく作った。月額 200 ドルの Pro は、利用の枠を変えて続く。同じ日に Codex Cloud も公開した。 | [公式](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) |
 | 2026-09-24 | Sora | 提供の終了 | 動画生成の Sora の API が終了した。Web とアプリは 2026-04-26 に終了済み。 | [公式](https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation) |
 | 2026-09-08 | ChatGPT | 機能 | 画像生成の ChatGPT Images 2.5 が公開された。 | [公式](https://openai.com/index/introducing-chatgpt-images-2-5/) |
 | 2026-08-09 | ChatGPT Atlas | 提供の終了 | AI ブラウザの ChatGPT Atlas が終了した。機能は ChatGPT と Codex に引き継がれる。 ※終了は公式ヘルプで確認。日付は報道による。 | [公式](https://help.openai.com/en/articles/20001371-evolving-atlas-into-chatgpt-for-browser-based-agentic-work) |
+| 2026-07-09 | ChatGPT | 機能 | 作業を任せられるエージェントの機能 ChatGPT Work を公開した。まず Pro、Enterprise、Edu などに提供し、Plus と Business はあとで足す。 | [公式](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) |
 | 2026-05-12 | ChatGPT | 提供の終了 | 画像生成の DALL-E 2 と 3 の API が終了した。 | [公式](https://developers.openai.com/api/docs/deprecations) |
 | 2026-04-26 | Sora | 提供の終了 | 動画生成の Sora の Web とアプリが終了した。 | [公式](https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation) |
+| 2026-04-21 | ChatGPT | モデル | 画像生成の ChatGPT Images 2.0 を、すべてのプランに公開した。 | [公式](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) |
+| 2026-04-09 | ChatGPT | 料金 | 月額 100 ドルの Pro のプランを新しく作った。 ※同じ日に Plus の利用量も調整された。調整の中身は未確認。 | [公式](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) |
+| 2026-03-05 | ChatGPT | モデル | GPT-5.4 Thinking を公開した。 | [公式](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) |
+| 2026-02-13 | ChatGPT | 提供の終了 | GPT-4o、GPT-4.1、GPT-4.1 mini、o4-mini、GPT-5 を ChatGPT で使えなくした。 ※1 月 29 日に予告していた。 | [公式](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) |
+| 2026-02-02 | Codex | 機能 | 複数のコーディングエージェントを並べて管理できる、Codex の Mac 向けアプリを公開した。 | [公式](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) |
 
 <a id="anthropic"></a>
 
@@ -80,7 +99,19 @@
 - 追う範囲: Claude と Claude Code のモデル、機能、プラン、提供の終了。API だけの変更は載せない。
 - 確かめた日と範囲: 2026-12-11、日本語の料金ページ、Claude Code の製品ページ
 
-更新の記録は、まだありません。
+| 日付 | 製品 | 種類 | 内容 | 出どころ |
+|---|---|---|---|---|
+| 2026-12-10 | Claude Code | 料金 | 契約者が Claude Code の高速モードを使った分は、利用クレジットから引かれるようになった。 ※対象のプランの細かい範囲は記載がない。 | [公式](https://code.claude.com/docs/en/changelog) |
+| 2026-10-30 | Claude | 改名・統合 | 個人向けの月額 200 ドルのプラン Max 20x の名前が Ultra に変わった。料金は変わらず、契約中の人は自動で移った。月額 100 ドルのプランは Max の名前で続く。 ※金額は発表の時点のドル建て。 | [公式](https://claude.com/changelog/ultra-plan) |
+| 2026-09-22 | Claude | モデル | モデルの Claude Opus 5.5 を公開した。Pro、Max、Team の 5 時間ごとの利用の上限も引き上げた。 | [公式](https://www.anthropic.com/claude-opus-5-5) |
+| 2026-09-16 | Claude | 機能 | チャットと Cowork（作業を任せる機能）を 1 つにまとめた。文書とスライドを作る機能（ベータ）も加わり、有料の個人向けのプランから順に提供を始めた。 | [公式](https://claude.com/resources/articles/cowork-is-now-claude) |
+| 2026-07-24 | Claude | モデル | モデルの Claude Opus 5 を公開した。Max の標準のモデルになり、Pro でも使える。 | [公式](https://www.anthropic.com/news/claude-opus-5) |
+| 2026-06-30 | Claude | モデル | モデルの Claude Sonnet 5 を公開した。無料プランと Pro の標準のモデルになった。 | [公式](https://www.anthropic.com/news/claude-sonnet-5) |
+| 2026-06-09 | Claude | モデル | モデルの Claude Fable 5 を公開した。Pro、Max、Team では、6 月 22 日まで追加の料金なしで使え、そのあとは利用クレジットが要ると案内した。 ※6 月 12 日に提供を止め、7 月 1 日に再開した。利用クレジットへの切り替えが実際にどうなったかは未確認。 | [公式](https://www.anthropic.com/news/claude-fable-5-mythos-5) |
+| 2026-05-28 | Claude Code | モデル | モデルの Claude Opus 4.8 を公開した。Claude Code では、Max と Team Premium などの標準のモデルになった。 | [公式](https://platform.claude.com/docs/en/release-notes/overview) |
+| 2026-04-16 | Claude Code | モデル | モデルの Claude Opus 4.7 を公開した。Claude Code では、Max と Team Premium の標準のモデルになった。 | [公式](https://code.claude.com/docs/en/whats-new) |
+| 2026-02-17 | Claude | モデル | モデルの Claude Sonnet 4.6 を公開した。無料プランと Pro の標準のモデルになり、無料プランでもファイルの作成、コネクタ、スキルが使えるようになった。 | [公式](https://www.anthropic.com/news/claude-sonnet-4-6) |
+| 2026-02-05 | Claude | モデル | モデルの Claude Opus 4.6 を公開した。Claude Code には、複数のエージェントで作業を進める機能（研究プレビュー）が加わった。 | [公式](https://www.anthropic.com/news/claude-opus-4-6) |
 
 <a id="google"></a>
 
@@ -94,8 +125,19 @@
 
 | 日付 | 製品 | 種類 | 内容 | 出どころ |
 |---|---|---|---|---|
+| 2026-11-17 | Gemini | モデル | 新しいモデル Gemini 4 Hydrogen で動く Gemini Task を、日本を含む 6 か国で無料で提供した。 ※買い物や電話の代行などの機能は、主に米国と英語が対象。 | [公式](https://gemini.google/release-notes/) |
+| 2026-10-13 | Gemini | モデル | Gemini 4 Argon を、Google AI Pro と Ultra の契約者向けに提供した。 | [公式](https://gemini.google/release-notes/) |
+| 2026-09-30 | Gemini | 機能 | チャットの「スキル」の提供を世界で順に始めた。これまでの Gems はスキルに置き換わる予定で、廃止のときに自動で移される。 ※Gems を廃止する日は未確認。 | [公式](https://gemini.google/release-notes/) |
+| 2026-09-10 | Gemini | 機能 | Windows 向けの Gemini のデスクトップアプリを公開した。 | [公式](https://gemini.google/release-notes/) |
 | 2026-07 | Gemini Notebook | 改名・統合 | NotebookLM が Gemini Notebook に改名した。 | [公式](https://notebook.google/) |
+| 2026-07-21 | Gemini | モデル | Gemini 3.6 Flash を、すべての利用者がモデルの選択から使えるようにした。 | [公式](https://gemini.google/release-notes/) |
 | 2026-06-18 | Gemini CLI | 提供の終了 | Gemini CLI の個人向けの提供が終了し、Antigravity CLI に移行した。企業向けは続く。 | [公式](https://developers.googleblog.com/an-important-update-transitioning-gemini-cli-to-antigravity-cli/) |
+| 2026-05-19 | Gemini | 料金 | 月額 100 ドルの Google AI Ultra のプランを新しく作った。最上位の Ultra は月額 250 ドルから 200 ドルに下がった。 ※金額は米国での発表のもの。200 ドルへの値下げが適用された日は未確認。 | [公式](https://blog.google/products-and-platforms/products/google-one/google-ai-subscriptions/) |
+| 2026-05-19 | Gemini | モデル | Gemini 3.5 Flash をすべての利用者に公開した。動画の生成と編集ができる Gemini Omni を、有料の契約者向けに公開した。 | [公式](https://gemini.google/release-notes/) |
+| 2026-04-15 | Gemini | 機能 | Mac 向けの Gemini のデスクトップアプリを無料で公開した。 | [公式](https://gemini.google/release-notes/) |
+| 2026-03-26 | Gemini | 機能 | ほかの AI アプリからメモリとチャットの履歴を取り込む道具を足し、「過去のチャット」を「メモリ」に改名した。 ※提供は数週間かけて順に行う。 | [公式](https://gemini.google/release-notes/) |
+| 2026-02-19 | Gemini | モデル | Gemini 3.1 Pro の提供を世界で順に始め、Google AI Pro と Ultra の利用の上限を上げた。 | [公式](https://gemini.google/release-notes/) |
+| 2026-02-12 | Gemini | モデル | Gemini 3 Deep Think を大きく強化し、Google AI Ultra の契約者向けに提供した。 | [公式](https://gemini.google/release-notes/) |
 
 <a id="microsoft"></a>
 
@@ -108,24 +150,32 @@
 - 確かめた日と範囲: 2026-12-11、日本語の個人向けの料金ページ
 - 注意: 個人向けと法人向けでアプリの名前が同じ（Microsoft Copilot）になった。Microsoft の資料どうしで、法人向けの名前の書き方がそろっていない。
 
-更新の記録は、まだありません。
+| 日付 | 製品 | 種類 | 内容 | 出どころ |
+|---|---|---|---|---|
+| 2026-12-01 | Microsoft Copilot | 仕様 | 米国とカナダの Microsoft 365 Premium と Pro で、Copilot の Cowork と Code に週ごとの利用の上限が付いた。Personal と Family では、この 2 つは使えない。 ※プランごとの違いは公式のページで確認。12 月 1 日からという日付は報道による。日本での扱いは未確認。 | [報道](https://support.microsoft.com/microsoft-365-copilot/ai-credits-and-limits-for-microsoft-365-subscriptions) |
+| 2026-09-25 | Microsoft Copilot | 機能 | 新しい Copilot のアプリを発表した。チャットをまとめる Home、文章でアプリや自動化を作る Code、先回りして動く Autopilot が加わった。Code は、年内に個人向けの Microsoft 365 Premium と Pro にもプレビューとして提供する予定とされた。 ※発表は主に法人向けで、提供は一部の利用者から始まる。 | [公式](https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/) |
+| 2026-08 | Microsoft Copilot | 改名・統合 | Microsoft 365 のアプリの名前が「Microsoft Copilot」に変わった。個人のアカウントと仕事用のアカウントを、1 つのアプリで切り替えて使う形になった。 ※新しい名前は公式のサポートのページで確認。改名の時期は公式のページに記載がなく、8 月中旬から順に切り替わったという第三者の記事による。 | [報道](https://support.microsoft.com/article/22eac811-08d6-4df3-92dd-77f193e354a5) |
 
 <a id="xai"></a>
 
-### xAI
+### xAI（現 SpaceX Super Intelligence）
 
 - **[Grok](https://grok.com/)**（汎用の対話）: xAI の対話 AI。X と連携し、画像と動画の生成もできる。
 - **[Grok Build（旧 Cursor）](https://cursor.com/)**（コーディング）: AI コーディング用のエディタとエージェント。
 
 - 課金の型: 個人は Plus・Premium・Super・Ultra の月額。1 つの契約に Grok、Grok Build、X の特典が入る。動画の生成は Premium 以上。Grok Build で他社のモデルを使う分は別料金。チーム向けと Enterprise がある。 [公式の料金ページ](https://grok.com/pricing)
 - 追う範囲: Grok と Grok Build のモデル、機能、プラン、提供の終了。
-- 確かめた日と範囲: 2026-12-11、料金ページ（英語、ドル建て）、cursor.com の掲示
-- 注意: 料金ページは、自動の取得では開けず、ブラウザで開いて確かめた。発表のページ（x.ai）は未確認。
+- 確かめた日と範囲: 2026-12-11、料金ページ（英語、ドル建て）、cursor.com の掲示、発表の一覧のページ
+- 注意: 料金ページは、自動の取得では開けず、ブラウザで開いて確かめた。発表のページ（x.ai）は spacexsi.com に転送され、運営の名義は SpaceX Super Intelligence になっている。名義が変わった日は未確認。
 
 | 日付 | 製品 | 種類 | 内容 | 出どころ |
 |---|---|---|---|---|
 | 2026-11-30 | Grok Build | 改名・統合 | Cursor が Grok Build に改名した。料金は Grok の契約に統合された。 ※改名は cursor.com の掲示で確認。日付は第三者の記事による。 | [公式](https://cursor.com/) |
+| 2026-09-21 | Grok | モデル | モデルの Grok 4.7 が発表された。 ※日付と題名は発表の一覧のページで確認。 | [公式](https://spacexsi.com/news/grok-4-7) |
 | 2026-08-14 | Grok Build | その他 | Cursor が SpaceX の傘下に入った。 | [公式](https://cursor.com/) |
+| 2026-08-12 | Grok | モデル | モデルの Grok 4.6 が発表された。 ※日付と題名は発表の一覧のページで確認。 | [公式](https://spacexsi.com/news/grok-4-6) |
+| 2026-07-16 | Grok | モデル | モデルの Grok 4.5 が発表された。 ※日付と題名は発表の一覧のページで確認。 | [公式](https://spacexsi.com/news/grok-4-5) |
+| 2026-02-02 | Grok | その他 | xAI が SpaceX に加わった。 ※日付と題名は発表の一覧のページで確認。 | [公式](https://spacexsi.com/news/xai-joins-spacex) |
 
 <a id="whisper"></a>
 
@@ -152,4 +202,8 @@
 - 確かめた日と範囲: 2026-12-11、日本語の製品ページ
 - 注意: ページの記載では、現行はバージョン 21。
 
-更新の記録は、まだありません。
+| 日付 | 製品 | 種類 | 内容 | 出どころ |
+|---|---|---|---|---|
+| 2026-09-08 | DaVinci Resolve Studio | 機能 | DaVinci Resolve 21.1 が公開された。Claude や Codex などの AI アシスタントとつないで、会話でプロジェクトの分析、素材の整理、設定の調整、書き出しを頼めるようになった。 ※Studio 限定かどうかは、発表の文には記載がない。 | [公式](https://www.blackmagicdesign.com/media/partial/release/20260908-03) |
+| 2026-06-02 | DaVinci Resolve Studio | 機能 | DaVinci Resolve 21 の正式版が公開された。21 で開いたプロジェクトは、前の版（20.3.2）では開けなくなる。 ※公式の発表のページは見つかっておらず、日付は報道による。 | [報道](https://www.newsshooter.com/2026/06/02/davinci-resolve-21-final-release/) |
+| 2026-04-13 | DaVinci Resolve Studio | 機能 | DaVinci Resolve 21 を発表し、公開ベータを始めた。AI の機能として、素材を探す IntelliSearch、ピントを変える CineFocus、音声を作る Speech Generator などが加わった。 ※どの機能が Studio 限定かは、発表の文には記載がない。 | [公式](https://www.blackmagicdesign.com/media/partial/release/20260414-01) |
