@@ -1,6 +1,6 @@
 // data/ の中の JSON から README.md を作る。追加の部品は使わない。
 // 使い方: node scripts/build.mjs
-import { readdirSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -109,6 +109,18 @@ out.push("## 最近の更新", "");
 out.push("| 日付 | 項目 | 製品 | 種類 | 内容 | 出どころ |", "|---|---|---|---|---|---|");
 for (const e of events.slice(0, 20)) out.push(eventRow(e, true));
 out.push("");
+
+// snapshots/ にある日付付きの全体一覧（YYYY-MM-DD.md）を、新しい順に並べる。
+const snapDir = join(root, "snapshots");
+const snaps = existsSync(snapDir)
+  ? readdirSync(snapDir).filter((f) => /^\d{4}-\d{2}-\d{2}\.md$/.test(f)).sort().reverse()
+  : [];
+if (snaps.length) {
+  out.push("## 全体一覧（日付付き）", "");
+  out.push("上の一覧に載せていないサービスも含めて、分類ごとに見渡す資料です。その日の時点の内容で、あとから更新はしません。", "");
+  for (const f of snaps) out.push(`- [${f.replace(".md", "")} 時点の全体一覧](snapshots/${f})`);
+  out.push("");
+}
 
 out.push("## 項目ごとの詳しい内容", "");
 for (const [key] of SECTIONS) {

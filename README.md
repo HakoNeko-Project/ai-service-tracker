@@ -41,6 +41,12 @@
 | 2026-05-12 | OpenAI | ChatGPT | 提供の終了 | 画像生成の DALL-E 2 と 3 の API が終了した。 | [公式](https://developers.openai.com/api/docs/deprecations) |
 | 2026-04-26 | OpenAI | Sora | 提供の終了 | 動画生成の Sora の Web とアプリが終了した。 | [公式](https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation) |
 
+## 全体一覧（日付付き）
+
+上の一覧に載せていないサービスも含めて、分類ごとに見渡す資料です。その日の時点の内容で、あとから更新はしません。
+
+- [2026-12-11 時点の全体一覧](snapshots/2026-12-11.md)
+
 ## 項目ごとの詳しい内容
 
 <a id="openai"></a>
