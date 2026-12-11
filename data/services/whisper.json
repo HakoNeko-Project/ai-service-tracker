@@ -1,0 +1,27 @@
+{
+  "id": "whisper",
+  "name": "Whisper",
+  "section": "tools",
+  "order": 1,
+  "products": [
+    {
+      "id": "whisper",
+      "name": "Whisper（公開版）",
+      "category": "音声",
+      "summary": "音声を文字にする OpenAI のモデル。手元の PC で動かせる。",
+      "url": "https://github.com/openai/whisper"
+    }
+  ],
+  "billing": {
+    "free_tier": true,
+    "model": "free",
+    "note": "公開版は無料（MIT ライセンス）で、自分の PC で動かす。OpenAI の API 版は従量で、2027-02-26 に終了の予定。",
+    "pricing_url": ""
+  },
+  "tracking": "公開版のモデルの追加、対応する環境、ライセンスの変更。API 版は終了に関わる変更だけ載せる。",
+  "checked": {
+    "date": "2026-12-11",
+    "scope": "GitHub のリポジトリ、OpenAI の開発者向けの廃止予定のページ",
+    "note": ""
+  }
+}

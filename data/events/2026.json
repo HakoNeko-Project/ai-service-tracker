@@ -1,0 +1,113 @@
+[
+  {
+    "date": "2026-12",
+    "service": "openai",
+    "product": "Codex",
+    "kind": "spec",
+    "summary": "ChatGPT と Codex で、利用の上限を共有する形になった。",
+    "source_url": "https://openai.com/api/pricing/",
+    "source_type": "official",
+    "note": "日付は「12 月から」という記載のみ。"
+  },
+  {
+    "date": "2026-11-30",
+    "service": "xai",
+    "product": "Grok Build",
+    "kind": "rename",
+    "summary": "Cursor が Grok Build に改名した。料金は Grok の契約に統合された。",
+    "source_url": "https://cursor.com/",
+    "source_type": "official",
+    "note": "改名は cursor.com の掲示で確認。日付は第三者の記事による。"
+  },
+  {
+    "date": "2026-09-24",
+    "service": "openai",
+    "product": "Sora",
+    "kind": "end",
+    "summary": "動画生成の Sora の API が終了した。Web とアプリは 2026-04-26 に終了済み。",
+    "source_url": "https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation",
+    "source_type": "official",
+    "note": ""
+  },
+  {
+    "date": "2026-09-08",
+    "service": "openai",
+    "product": "ChatGPT",
+    "kind": "feature",
+    "summary": "画像生成の ChatGPT Images 2.5 が公開された。",
+    "source_url": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+    "source_type": "official",
+    "note": ""
+  },
+  {
+    "date": "2026-08-26",
+    "service": "whisper",
+    "product": "Whisper（API 版）",
+    "kind": "end",
+    "summary": "API 版（whisper-1）の廃止が通知された。公開版は続く。",
+    "source_url": "https://developers.openai.com/api/docs/deprecations",
+    "source_type": "official",
+    "effective_date": "2027-02-26",
+    "note": ""
+  },
+  {
+    "date": "2026-08-14",
+    "service": "xai",
+    "product": "Grok Build",
+    "kind": "other",
+    "summary": "Cursor が SpaceX の傘下に入った。",
+    "source_url": "https://cursor.com/",
+    "source_type": "official",
+    "note": ""
+  },
+  {
+    "date": "2026-08-09",
+    "service": "openai",
+    "product": "ChatGPT Atlas",
+    "kind": "end",
+    "summary": "AI ブラウザの ChatGPT Atlas が終了した。機能は ChatGPT と Codex に引き継がれる。",
+    "source_url": "https://help.openai.com/en/articles/20001371-evolving-atlas-into-chatgpt-for-browser-based-agentic-work",
+    "source_type": "official",
+    "note": "終了は公式ヘルプで確認。日付は報道による。"
+  },
+  {
+    "date": "2026-07",
+    "service": "google",
+    "product": "Gemini Notebook",
+    "kind": "rename",
+    "summary": "NotebookLM が Gemini Notebook に改名した。",
+    "source_url": "https://notebook.google/",
+    "source_type": "official",
+    "note": ""
+  },
+  {
+    "date": "2026-06-18",
+    "service": "google",
+    "product": "Gemini CLI",
+    "kind": "end",
+    "summary": "Gemini CLI の個人向けの提供が終了し、Antigravity CLI に移行した。企業向けは続く。",
+    "source_url": "https://developers.googleblog.com/an-important-update-transitioning-gemini-cli-to-antigravity-cli/",
+    "source_type": "official",
+    "note": ""
+  },
+  {
+    "date": "2026-05-12",
+    "service": "openai",
+    "product": "ChatGPT",
+    "kind": "end",
+    "summary": "画像生成の DALL-E 2 と 3 の API が終了した。",
+    "source_url": "https://developers.openai.com/api/docs/deprecations",
+    "source_type": "official",
+    "note": ""
+  },
+  {
+    "date": "2026-04-26",
+    "service": "openai",
+    "product": "Sora",
+    "kind": "end",
+    "summary": "動画生成の Sora の Web とアプリが終了した。",
+    "source_url": "https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation",
+    "source_type": "official",
+    "note": ""
+  }
+]

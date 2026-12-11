@@ -1,0 +1,27 @@
+{
+  "id": "davinci-resolve",
+  "name": "DaVinci Resolve Studio",
+  "section": "tools",
+  "order": 2,
+  "products": [
+    {
+      "id": "davinci-resolve-studio",
+      "name": "DaVinci Resolve Studio",
+      "category": "動画編集",
+      "summary": "動画編集ソフト。文字起こしからの編集や被写体の切り抜きなど、AI の機能は有料版の Studio に多い。",
+      "url": "https://www.blackmagicdesign.com/jp/products/davinciresolve"
+    }
+  ],
+  "billing": {
+    "free_tier": true,
+    "model": "one_time",
+    "note": "無料版がある。Studio は買い切り。",
+    "pricing_url": "https://www.blackmagicdesign.com/jp/products/davinciresolve"
+  },
+  "tracking": "AI の機能の追加と廃止、Studio 限定の条件、必要な環境。ふつうの編集機能の更新は載せない。",
+  "checked": {
+    "date": "2026-12-11",
+    "scope": "日本語の製品ページ",
+    "note": "ページの記載では、現行はバージョン 21。"
+  }
+}

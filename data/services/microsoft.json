@@ -1,0 +1,27 @@
+{
+  "id": "microsoft",
+  "name": "Microsoft",
+  "section": "major",
+  "order": 4,
+  "products": [
+    {
+      "id": "copilot",
+      "name": "Microsoft Copilot",
+      "category": "汎用の対話",
+      "summary": "Microsoft の個人向け AI アシスタント。Office のアプリにも入る。",
+      "url": "https://www.microsoft.com/ja-jp/microsoft-365-copilot/pricing/individuals"
+    }
+  ],
+  "billing": {
+    "free_tier": true,
+    "model": "subscription",
+    "note": "無料で使える。Office のアプリとの連携は Microsoft 365 の個人向けの契約に含まれ、AI の使用量に上限がある。法人向けは別の製品（Microsoft 365 Copilot）。",
+    "pricing_url": "https://www.microsoft.com/ja-jp/microsoft-365-copilot/pricing/individuals"
+  },
+  "tracking": "個人向けの Microsoft Copilot の機能、プラン、名前の変更。法人向けの Microsoft 365 Copilot は、個人向けに関わる変更だけ載せる。",
+  "checked": {
+    "date": "2026-12-11",
+    "scope": "日本語の個人向けの料金ページ",
+    "note": "個人向けと法人向けでアプリの名前が同じ（Microsoft Copilot）になった。Microsoft の資料どうしで、法人向けの名前の書き方がそろっていない。"
+  }
+}

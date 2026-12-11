@@ -1,0 +1,27 @@
+{
+  "id": "google",
+  "name": "Google",
+  "section": "major",
+  "order": 3,
+  "products": [
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "category": "汎用の対話",
+      "summary": "Google の対話 AI。Google のサービスと連携する。",
+      "url": "https://gemini.google/"
+    }
+  ],
+  "billing": {
+    "free_tier": true,
+    "model": "subscription",
+    "note": "個人は Google AI Plus・Pro・Ultra の月額。法人は Google Workspace のプランに含まれる。",
+    "pricing_url": "https://gemini.google/jp/subscriptions/?hl=ja-JP"
+  },
+  "tracking": "Gemini のアプリのモデル、機能、プラン、提供の終了。Gemini の名前が付く関連の製品（Gemini Notebook、開発者向けの道具）は、改名と終了だけ載せる。",
+  "checked": {
+    "date": "2026-12-11",
+    "scope": "日本向けのプランのページ",
+    "note": ""
+  }
+}
