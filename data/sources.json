@@ -1,32 +1,32 @@
 {
-  "note": "更新の候補を探すときに見る、公式のページの一覧。fetch が browser のページは、自動の取得では開けないので、ブラウザで開く。",
+  "note": "更新の候補を探すときに見る、公式のページの一覧。fetch が browser のページは、自動の取得では開けないので、ブラウザで開く。when が weekly のページは、週に 1 回だけ見る。それ以外は毎日見る。",
   "services": {
     "openai": [
       { "name": "ChatGPT のリリースノート", "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes" },
       { "name": "Codex の変更履歴", "url": "https://learn.chatgpt.com/docs/changelog" },
       { "name": "廃止の予定", "url": "https://developers.openai.com/api/docs/deprecations" },
-      { "name": "料金（日本語）", "url": "https://chatgpt.com/ja-JP/pricing" }
+      { "name": "料金（日本語）", "url": "https://chatgpt.com/ja-JP/pricing", "when": "weekly" }
     ],
     "anthropic": [
       { "name": "発表", "url": "https://www.anthropic.com/news" },
       { "name": "Claude の変更履歴", "url": "https://claude.com/changelog" },
       { "name": "Claude Code の変更履歴", "url": "https://code.claude.com/docs/en/changelog" },
       { "name": "Claude Code の週ごとのまとめ", "url": "https://code.claude.com/docs/en/whats-new" },
-      { "name": "料金（日本語）", "url": "https://claude.com/ja-jp/pricing" }
+      { "name": "料金（日本語）", "url": "https://claude.com/ja-jp/pricing", "when": "weekly" }
     ],
     "google": [
       { "name": "Gemini アプリのリリースノート", "url": "https://gemini.google/release-notes/" },
       { "name": "Google の日本向けのブログ", "url": "https://blog.google/intl/ja-jp/" },
-      { "name": "プラン（日本向け）", "url": "https://gemini.google/jp/subscriptions/?hl=ja-JP" }
+      { "name": "プラン（日本向け）", "url": "https://gemini.google/jp/subscriptions/?hl=ja-JP", "when": "weekly" }
     ],
     "microsoft": [
       { "name": "Microsoft の公式ブログ", "url": "https://blogs.microsoft.com/" },
       { "name": "個人向けのプランと AI の利用の上限", "url": "https://support.microsoft.com/microsoft-365-copilot/ai-credits-and-limits-for-microsoft-365-subscriptions" },
-      { "name": "料金（個人向け、日本語）", "url": "https://www.microsoft.com/ja-jp/microsoft-365-copilot/pricing/individuals" }
+      { "name": "料金（個人向け、日本語）", "url": "https://www.microsoft.com/ja-jp/microsoft-365-copilot/pricing/individuals", "when": "weekly" }
     ],
     "xai": [
       { "name": "発表", "url": "https://spacexsi.com/news", "fetch": "browser" },
-      { "name": "料金", "url": "https://grok.com/pricing", "fetch": "browser" },
+      { "name": "料金", "url": "https://grok.com/pricing", "fetch": "browser", "when": "weekly" },
       { "name": "Grok Build（旧 Cursor）", "url": "https://cursor.com/" }
     ],
     "whisper": [
@@ -35,7 +35,19 @@
     ],
     "davinci-resolve": [
       { "name": "Blackmagic Design の発表", "url": "https://www.blackmagicdesign.com/jp/media" },
-      { "name": "製品ページ", "url": "https://www.blackmagicdesign.com/jp/products/davinciresolve" }
+      { "name": "製品ページ", "url": "https://www.blackmagicdesign.com/jp/products/davinciresolve", "when": "weekly" }
+    ]
+  },
+  "topics": {
+    "mcp": [
+      { "name": "MCP の公式ブログ", "url": "https://blog.modelcontextprotocol.io/" },
+      { "name": "版の一覧", "url": "https://modelcontextprotocol.io/specification/versioning", "when": "weekly" }
+    ],
+    "agent-skills": [
+      { "name": "公式サイト", "url": "https://agentskills.io", "when": "weekly" }
+    ],
+    "context-engineering": [
+      { "name": "Anthropic の技術ブログ", "url": "https://www.anthropic.com/engineering", "when": "weekly" }
     ]
   }
 }

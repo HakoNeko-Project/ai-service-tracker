@@ -1,0 +1,102 @@
+[
+  {
+    "date": "2025-12-18",
+    "topic": "agent-skills",
+    "product": "Anthropic",
+    "kind": "spec",
+    "summary": "Agent Skills を、ほかの AI 製品でも使えるオープンな標準として公開した。",
+    "source_url": "https://claude.com/blog/organization-skills-and-directory",
+    "source_type": "official",
+    "note": ""
+  },
+  {
+    "date": "2025-12-11",
+    "topic": "mcp",
+    "product": "Google",
+    "kind": "adoption",
+    "summary": "Google と Google Cloud のサービスについて、MCP の公式対応を発表した。最初は Maps、BigQuery などを対象にした。",
+    "source_url": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-official-mcp-support-for-google-services",
+    "source_type": "official",
+    "note": ""
+  },
+  {
+    "date": "2025-12-09",
+    "topic": "mcp",
+    "product": "Linux Foundation",
+    "kind": "other",
+    "summary": "Agentic AI Foundation（AAIF）の設立を発表した。Anthropic が寄贈した MCP、Block の goose、OpenAI の AGENTS.md が最初のプロジェクトになった。",
+    "source_url": "https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation",
+    "source_type": "official",
+    "note": ""
+  },
+  {
+    "date": "2025-12-04",
+    "topic": "context-engineering",
+    "product": "Google",
+    "kind": "adoption",
+    "summary": "開発者向けのブログで、コンテキストエンジニアリングを「新しい分野」と呼び、文脈を独立した仕組みとして設計する考え方を示した。",
+    "source_url": "https://developers.googleblog.com/architecting-efficient-context-aware-multi-agent-framework-for-production/",
+    "source_type": "official",
+    "note": ""
+  },
+  {
+    "date": "2025-11-25",
+    "topic": "mcp",
+    "product": "MCP の運営",
+    "kind": "spec",
+    "summary": "仕様 2025-11-25 を公開した。試験的な機能として、時間のかかる作業を扱う tasks などを加えた。",
+    "source_url": "https://modelcontextprotocol.io/specification/2025-11-25/changelog",
+    "source_type": "official",
+    "note": "公開日は版の名前による。"
+  },
+  {
+    "date": "2025-10-16",
+    "topic": "agent-skills",
+    "product": "Anthropic",
+    "kind": "spec",
+    "summary": "Agent Skills を発表した。指示、スクリプト、資料をまとめたフォルダを、必要なときだけ Claude が読み込む。Claude のアプリ、API、Claude Code で使えるようにした。",
+    "source_url": "https://claude.com/blog/skills",
+    "source_type": "official",
+    "note": ""
+  },
+  {
+    "date": "2025-09-29",
+    "topic": "context-engineering",
+    "product": "Anthropic",
+    "kind": "spec",
+    "summary": "技術ブログで、コンテキストエンジニアリングをプロンプトエンジニアリングの次の段階として解説した。AI に渡す情報を絞って整える方法を示した。",
+    "source_url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+    "source_type": "official",
+    "note": ""
+  },
+  {
+    "date": "2025-06",
+    "topic": "context-engineering",
+    "product": "Tobi Lütke、Andrej Karpathy",
+    "kind": "other",
+    "summary": "「プロンプトエンジニアリング」より「コンテキストエンジニアリング」という言い方がよいと発信し、言葉が広まった。",
+    "source_url": "https://simonwillison.net/2025/jun/27/context-engineering/",
+    "source_type": "secondary",
+    "note": "2 人の元の投稿は確かめておらず、Simon Willison の 2025-06-27 の記事による。"
+  },
+  {
+    "date": "2025-05-29",
+    "topic": "mcp",
+    "product": "Microsoft",
+    "kind": "adoption",
+    "summary": "Copilot Studio で、MCP との連携が一般提供になった。",
+    "source_url": "https://www.microsoft.com/en-us/microsoft-copilot/blog/copilot-studio/model-context-protocol-mcp-is-now-generally-available-in-microsoft-copilot-studio",
+    "source_type": "official",
+    "note": ""
+  },
+  {
+    "date": "2025-05-21",
+    "topic": "mcp",
+    "product": "OpenAI",
+    "kind": "adoption",
+    "summary": "開発者向けの Responses API が、遠隔の MCP サーバーに対応した。MCP の運営委員会にも加わった。",
+    "source_url": "https://openai.com/index/new-tools-and-features-in-the-responses-api/",
+    "source_type": "official",
+    "note": ""
+  }
+]

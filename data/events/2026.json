@@ -81,6 +81,16 @@
     "note": "金額は発表の時点のドル建て。"
   },
   {
+    "date": "2026-10-22",
+    "topic": "agent-skills",
+    "product": "Anthropic",
+    "kind": "other",
+    "summary": "Agent Skills の標準を、名前や公式サイトとあわせて Agentic AI Foundation（AAIF）へ寄贈した。70 を超えるエージェント製品が対応していると述べた。",
+    "source_url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
+    "source_type": "official",
+    "note": "対応の数は Anthropic の発表による。"
+  },
+  {
     "date": "2026-10-13",
     "service": "google",
     "product": "Gemini",
@@ -201,6 +211,26 @@
     "note": "Studio 限定かどうかは、発表の文には記載がない。"
   },
   {
+    "date": "2026-09-02",
+    "topic": "context-engineering",
+    "product": "Microsoft",
+    "kind": "adoption",
+    "summary": "Azure のブログで、コンテキストエンジニアリングを、エージェントが何を知り、何を使い、何を覚えるかを管理することと説明し、費用との関係を論じた。",
+    "source_url": "https://azure.microsoft.com/en-us/blog/the-economics-of-agent-optimization-context-engineering-for-enterprise-ai-agents/",
+    "source_type": "official",
+    "note": ""
+  },
+  {
+    "date": "2026-09-02",
+    "topic": "agent-skills",
+    "product": "Microsoft",
+    "kind": "adoption",
+    "summary": "Copilot Studio の公式ブログで、GitHub Copilot を土台にしたエージェントのスキルを紹介した。",
+    "source_url": "https://www.microsoft.com/microsoft-copilot/blog/copilot-studio/new-and-improved-github-copilot-harness-agent-skills-and-richer-context/",
+    "source_type": "official",
+    "note": "ページの日付の表示は「September 2」だけで、年は画像の場所からの判断。"
+  },
+  {
     "date": "2026-08",
     "service": "microsoft",
     "product": "Microsoft Copilot",
@@ -258,6 +288,16 @@
     "kind": "rename",
     "summary": "NotebookLM が Gemini Notebook に改名した。",
     "source_url": "https://notebook.google/",
+    "source_type": "official",
+    "note": ""
+  },
+  {
+    "date": "2026-07-28",
+    "topic": "mcp",
+    "product": "MCP の運営",
+    "kind": "spec",
+    "summary": "仕様 2026-07-28 を公開した。接続のはじめの手順とセッションをなくし、状態を持たない形にした。Roots、Sampling、Logging は非推奨にした。",
+    "source_url": "https://blog.modelcontextprotocol.io/posts/2026-07-28/",
     "source_type": "official",
     "note": ""
   },

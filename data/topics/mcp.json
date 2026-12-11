@@ -1,0 +1,26 @@
+{
+  "id": "mcp",
+  "name": "MCP（Model Context Protocol）",
+  "type": "standard",
+  "order": 1,
+  "summary": "AI のアプリと、外部の道具やデータをつなぐための共通の規格です。道具やデータを出す側が一度この規格に対応すれば、対応している AI アプリのどれからも同じ形でつなげることを目指しています。",
+  "status": "2024 年 11 月に Anthropic が公開し、2025 年 12 月に Linux Foundation の Agentic AI Foundation（AAIF）へ寄贈されました。今の版は 2026-07-28 です。",
+  "links": [
+    { "name": "仕様", "url": "https://modelcontextprotocol.io/specification/latest" },
+    { "name": "版の一覧", "url": "https://modelcontextprotocol.io/specification/versioning" },
+    { "name": "2026-07-28 版の発表", "url": "https://blog.modelcontextprotocol.io/posts/2026-07-28/" },
+    { "name": "AAIF への寄贈の発表（Anthropic）", "url": "https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation" }
+  ],
+  "adoption": [
+    { "service": "openai", "state": "adopted", "note": "ChatGPT は開発者モードで対応。開発者向けの API も 2025-05-21 に対応した。ChatGPT と Codex が対応を始めた日は未確認。", "source_url": "https://developers.openai.com/api/docs/guides/developer-mode" },
+    { "service": "anthropic", "state": "adopted", "note": "規格を作った会社。2024-11-25 から Claude のデスクトップアプリが対応している。", "source_url": "https://www.anthropic.com/news/model-context-protocol" },
+    { "service": "google", "state": "adopted", "note": "2025-12-11 に Google のサービスの公式対応を発表した。Gemini アプリ本体が対応を始めた日は未確認。", "source_url": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-official-mcp-support-for-google-services" },
+    { "service": "microsoft", "state": "adopted", "note": "Copilot Studio で 2025-05-29 に一般提供になった。Microsoft 365 Copilot 本体は未確認。", "source_url": "https://www.microsoft.com/en-us/microsoft-copilot/blog/copilot-studio/model-context-protocol-mcp-is-now-generally-available-in-microsoft-copilot-studio" },
+    { "service": "xai", "state": "adopted", "note": "開発者向けの API と Grok Build が対応している。始めた日と、Grok のチャット画面の対応は未確認。", "source_url": "https://docs.grok.com/developers/tools/remote-mcp" }
+  ],
+  "checked": {
+    "date": "2026-12-11",
+    "scope": "規格の公式サイトと、各社の公式の発表・文書",
+    "note": "「採用」は、その会社の製品のどれかが対応していることを指す。すべての製品が対応しているとは限らない。"
+  }
+}

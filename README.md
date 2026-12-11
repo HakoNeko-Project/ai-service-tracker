@@ -1,6 +1,6 @@
 # AI サービスの一覧と更新履歴
 
-主要な AI サービスと、運営者が使っている道具について、概要、課金の型、更新の履歴をまとめています。
+主要な AI サービスと、運営者が使っている道具について、概要、課金の型、更新の履歴をまとめています。サービスをまたぐ仕組みや考え方の動きも、別の枠で追っています。
 
 - 最後に確かめた日: 2026-12-11
 - 金額は載せていません。最新の金額は、各サービスの公式の料金ページを見てください。
@@ -25,9 +25,19 @@
 | [Whisper](#whisper) | Whisper（公開版） | 音声 | あり | 無料 | 2026-12-11 |
 | [DaVinci Resolve Studio](#davinci-resolve) | DaVinci Resolve Studio | 動画編集 | あり | 買い切り | 2026-12-11 |
 
+### 仕組み・考え方
+
+1 つのサービスに収まらない、規格や考え方の動きです。
+
+| 題材 | 種類 | 採り入れている主要 AI | 確かめた日 |
+|---|---|---|---|
+| [MCP（Model Context Protocol）](#mcp) | 仕組み（規格） | OpenAI、Anthropic、Google、Microsoft、xAI | 2026-12-11 |
+| [エージェントのスキル（Agent Skills）](#agent-skills) | 仕組み（規格） | OpenAI、Anthropic、Google、Microsoft | 2026-12-11 |
+| [コンテキストエンジニアリング](#context-engineering) | 考え方 | OpenAI、Anthropic、Google、Microsoft | 2026-12-11 |
+
 ## 最近の更新
 
-| 日付 | 項目 | 製品 | 種類 | 内容 | 出どころ |
+| 日付 | 項目 | 製品・だれの動きか | 種類 | 内容 | 出どころ |
 |---|---|---|---|---|---|
 | 2026-12 | OpenAI | Codex | 仕様 | ChatGPT と Codex で、利用の上限を共有する形になった。 ※対象は Plus、Pro、Business。開始は「12 月」という記載のみで、日付は未確認。 | [公式](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage) |
 | 2026-12-10 | Anthropic | Claude Code | 料金 | 契約者が Claude Code の高速モードを使った分は、利用クレジットから引かれるようになった。 ※対象のプランの細かい範囲は記載がない。 | [公式](https://code.claude.com/docs/en/changelog) |
@@ -37,6 +47,7 @@
 | 2026-11-17 | Google | Gemini | モデル | 新しいモデル Gemini 4 Hydrogen で動く Gemini Task を、日本を含む 6 か国で無料で提供した。 ※買い物や電話の代行などの機能は、主に米国と英語が対象。 | [公式](https://gemini.google/release-notes/) |
 | 2026-11-10 | OpenAI | ChatGPT | 提供の終了 | 音声の会話の機能（Advanced voice と Standard voice）を終了すると予告した。（適用は 2026-12-11） ※実際に終了したかは未確認。 | [公式](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) |
 | 2026-10-30 | Anthropic | Claude | 改名・統合 | 個人向けの月額 200 ドルのプラン Max 20x の名前が Ultra に変わった。料金は変わらず、契約中の人は自動で移った。月額 100 ドルのプランは Max の名前で続く。 ※金額は発表の時点のドル建て。 | [公式](https://claude.com/changelog/ultra-plan) |
+| 2026-10-22 | エージェントのスキル（Agent Skills） | Anthropic | その他 | Agent Skills の標準を、名前や公式サイトとあわせて Agentic AI Foundation（AAIF）へ寄贈した。70 を超えるエージェント製品が対応していると述べた。 ※対応の数は Anthropic の発表による。 | [公式](https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation) |
 | 2026-10-13 | Google | Gemini | モデル | Gemini 4 Argon を、Google AI Pro と Ultra の契約者向けに提供した。 | [公式](https://gemini.google/release-notes/) |
 | 2026-10-07 | OpenAI | ChatGPT | モデル | GPT-6 を公開した。Free と Go は GPT-6 Luna、Plus 以上は GPT-6 Sol を使う。 ※Free と Go への提供は 10 月 8 日から。 | [公式](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) |
 | 2026-09-30 | Google | Gemini | 機能 | チャットの「スキル」の提供を世界で順に始めた。これまでの Gems はスキルに置き換わる予定で、廃止のときに自動で移される。 ※Gems を廃止する日は未確認。 | [公式](https://gemini.google/release-notes/) |
@@ -48,7 +59,6 @@
 | 2026-09-16 | Anthropic | Claude | 機能 | チャットと Cowork（作業を任せる機能）を 1 つにまとめた。文書とスライドを作る機能（ベータ）も加わり、有料の個人向けのプランから順に提供を始めた。 | [公式](https://claude.com/resources/articles/cowork-is-now-claude) |
 | 2026-09-10 | Google | Gemini | 機能 | Windows 向けの Gemini のデスクトップアプリを公開した。 | [公式](https://gemini.google/release-notes/) |
 | 2026-09-08 | OpenAI | ChatGPT | 機能 | 画像生成の ChatGPT Images 2.5 が公開された。 | [公式](https://openai.com/index/introducing-chatgpt-images-2-5/) |
-| 2026-09-08 | DaVinci Resolve Studio | DaVinci Resolve Studio | 機能 | DaVinci Resolve 21.1 が公開された。Claude や Codex などの AI アシスタントとつないで、会話でプロジェクトの分析、素材の整理、設定の調整、書き出しを頼めるようになった。 ※Studio 限定かどうかは、発表の文には記載がない。 | [公式](https://www.blackmagicdesign.com/media/partial/release/20260908-03) |
 
 ## 全体一覧（日付付き）
 
@@ -207,3 +217,89 @@
 | 2026-09-08 | DaVinci Resolve Studio | 機能 | DaVinci Resolve 21.1 が公開された。Claude や Codex などの AI アシスタントとつないで、会話でプロジェクトの分析、素材の整理、設定の調整、書き出しを頼めるようになった。 ※Studio 限定かどうかは、発表の文には記載がない。 | [公式](https://www.blackmagicdesign.com/media/partial/release/20260908-03) |
 | 2026-06-02 | DaVinci Resolve Studio | 機能 | DaVinci Resolve 21 の正式版が公開された。21 で開いたプロジェクトは、前の版（20.3.2）では開けなくなる。 ※公式の発表のページは見つかっておらず、日付は報道による。 | [報道](https://www.newsshooter.com/2026/06/02/davinci-resolve-21-final-release/) |
 | 2026-04-13 | DaVinci Resolve Studio | 機能 | DaVinci Resolve 21 を発表し、公開ベータを始めた。AI の機能として、素材を探す IntelliSearch、ピントを変える CineFocus、音声を作る Speech Generator などが加わった。 ※どの機能が Studio 限定かは、発表の文には記載がない。 | [公式](https://www.blackmagicdesign.com/media/partial/release/20260414-01) |
+
+## 仕組み・考え方の詳しい内容
+
+<a id="mcp"></a>
+
+### MCP（Model Context Protocol）
+
+AI のアプリと、外部の道具やデータをつなぐための共通の規格です。道具やデータを出す側が一度この規格に対応すれば、対応している AI アプリのどれからも同じ形でつなげることを目指しています。
+
+- 種類: 仕組み（規格）
+- 今の状況: 2024 年 11 月に Anthropic が公開し、2025 年 12 月に Linux Foundation の Agentic AI Foundation（AAIF）へ寄贈されました。今の版は 2026-07-28 です。
+- 公式の資料: [仕様](https://modelcontextprotocol.io/specification/latest)、[版の一覧](https://modelcontextprotocol.io/specification/versioning)、[2026-07-28 版の発表](https://blog.modelcontextprotocol.io/posts/2026-07-28/)、[AAIF への寄贈の発表（Anthropic）](https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation)
+- 確かめた日と範囲: 2026-12-11、規格の公式サイトと、各社の公式の発表・文書
+- 注意: 「採用」は、その会社の製品のどれかが対応していることを指す。すべての製品が対応しているとは限らない。
+
+| 主要 AI | 状況 | 補足 |
+|---|---|---|
+| OpenAI | 採用 | ChatGPT は開発者モードで対応。開発者向けの API も 2025-05-21 に対応した。ChatGPT と Codex が対応を始めた日は未確認。 [出どころ](https://developers.openai.com/api/docs/guides/developer-mode) |
+| Anthropic | 採用 | 規格を作った会社。2024-11-25 から Claude のデスクトップアプリが対応している。 [出どころ](https://www.anthropic.com/news/model-context-protocol) |
+| Google | 採用 | 2025-12-11 に Google のサービスの公式対応を発表した。Gemini アプリ本体が対応を始めた日は未確認。 [出どころ](https://cloud.google.com/blog/products/ai-machine-learning/announcing-official-mcp-support-for-google-services) |
+| Microsoft | 採用 | Copilot Studio で 2025-05-29 に一般提供になった。Microsoft 365 Copilot 本体は未確認。 [出どころ](https://www.microsoft.com/en-us/microsoft-copilot/blog/copilot-studio/model-context-protocol-mcp-is-now-generally-available-in-microsoft-copilot-studio) |
+| xAI（現 SpaceX Super Intelligence） | 採用 | 開発者向けの API と Grok Build が対応している。始めた日と、Grok のチャット画面の対応は未確認。 [出どころ](https://docs.grok.com/developers/tools/remote-mcp) |
+
+| 日付 | だれの動きか | 種類 | 内容 | 出どころ |
+|---|---|---|---|---|
+| 2026-07-28 | MCP の運営 | 仕様 | 仕様 2026-07-28 を公開した。接続のはじめの手順とセッションをなくし、状態を持たない形にした。Roots、Sampling、Logging は非推奨にした。 | [公式](https://blog.modelcontextprotocol.io/posts/2026-07-28/) |
+| 2025-12-11 | Google | 採用 | Google と Google Cloud のサービスについて、MCP の公式対応を発表した。最初は Maps、BigQuery などを対象にした。 | [公式](https://cloud.google.com/blog/products/ai-machine-learning/announcing-official-mcp-support-for-google-services) |
+| 2025-12-09 | Linux Foundation | その他 | Agentic AI Foundation（AAIF）の設立を発表した。Anthropic が寄贈した MCP、Block の goose、OpenAI の AGENTS.md が最初のプロジェクトになった。 | [公式](https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation) |
+| 2025-11-25 | MCP の運営 | 仕様 | 仕様 2025-11-25 を公開した。試験的な機能として、時間のかかる作業を扱う tasks などを加えた。 ※公開日は版の名前による。 | [公式](https://modelcontextprotocol.io/specification/2025-11-25/changelog) |
+| 2025-05-29 | Microsoft | 採用 | Copilot Studio で、MCP との連携が一般提供になった。 | [公式](https://www.microsoft.com/en-us/microsoft-copilot/blog/copilot-studio/model-context-protocol-mcp-is-now-generally-available-in-microsoft-copilot-studio) |
+| 2025-05-21 | OpenAI | 採用 | 開発者向けの Responses API が、遠隔の MCP サーバーに対応した。MCP の運営委員会にも加わった。 | [公式](https://openai.com/index/new-tools-and-features-in-the-responses-api/) |
+| 2024-11-25 | Anthropic | 仕様 | MCP の仕様と開発キットを、だれでも使える形で公開した。Claude のデスクトップアプリが、手元の MCP サーバーに対応した。 | [公式](https://www.anthropic.com/news/model-context-protocol) |
+
+<a id="agent-skills"></a>
+
+### エージェントのスキル（Agent Skills）
+
+仕事の手順や知識をフォルダにまとめて、AI エージェントに持たせる仕組みです。フォルダの中心は SKILL.md というファイルで、名前、説明、手順を書きます。エージェントはふだん名前と説明だけを読み、仕事に合うときだけ本文を読み込みます。
+
+- 種類: 仕組み（規格）
+- 今の状況: Anthropic が 2025 年 10 月に発表し、同年 12 月にほかの製品でも使える標準として公開しました。2026 年 10 月に Linux Foundation の Agentic AI Foundation（AAIF）へ寄贈されました。仕様の版の番号は、まだ付いていません。
+- 公式の資料: [公式サイト](https://agentskills.io)、[仕様](https://agentskills.io/specification.md)、[最初の発表（Anthropic）](https://claude.com/blog/skills)、[AAIF への寄贈の発表（Anthropic）](https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation)
+- 確かめた日と範囲: 2026-12-11、標準の公式サイトと、各社の公式の発表・文書
+- 注意: 「採用」は、その会社の製品のどれかが対応していることを指す。すべての製品が対応しているとは限らない。
+
+| 主要 AI | 状況 | 補足 |
+|---|---|---|
+| OpenAI | 採用 | Codex が対応している。始めた日と、ChatGPT の対応は未確認。 [出どころ](https://learn.chatgpt.com/docs/build-skills) |
+| Anthropic | 採用 | 仕組みを作った会社。2025-10-16 から Claude と Claude Code で使える。 [出どころ](https://claude.com/blog/skills) |
+| Google | 採用 | Gemini CLI（今は Antigravity CLI に置き換わっている）の文書に、この標準に基づくとある。Gemini アプリ本体は未確認。 [出どころ](https://geminicli.com/docs/cli/skills/) |
+| Microsoft | 採用 | VS Code と CLI の GitHub Copilot で使える。始めた日と、Microsoft 365 Copilot 本体は未確認。 [出どころ](https://code.visualstudio.com/docs/agent-customization/agent-skills) |
+| xAI（現 SpaceX Super Intelligence） | 未確認 | Grok Build の文書に「Skills」の記載はあるが、この標準に沿っているかは公式の資料で確かめられていない。 [出どころ](https://docs.grok.com/build/overview) |
+
+| 日付 | だれの動きか | 種類 | 内容 | 出どころ |
+|---|---|---|---|---|
+| 2026-10-22 | Anthropic | その他 | Agent Skills の標準を、名前や公式サイトとあわせて Agentic AI Foundation（AAIF）へ寄贈した。70 を超えるエージェント製品が対応していると述べた。 ※対応の数は Anthropic の発表による。 | [公式](https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation) |
+| 2026-09-02 | Microsoft | 採用 | Copilot Studio の公式ブログで、GitHub Copilot を土台にしたエージェントのスキルを紹介した。 ※ページの日付の表示は「September 2」だけで、年は画像の場所からの判断。 | [公式](https://www.microsoft.com/microsoft-copilot/blog/copilot-studio/new-and-improved-github-copilot-harness-agent-skills-and-richer-context/) |
+| 2025-12-18 | Anthropic | 仕様 | Agent Skills を、ほかの AI 製品でも使えるオープンな標準として公開した。 | [公式](https://claude.com/blog/organization-skills-and-directory) |
+| 2025-10-16 | Anthropic | 仕様 | Agent Skills を発表した。指示、スクリプト、資料をまとめたフォルダを、必要なときだけ Claude が読み込む。Claude のアプリ、API、Claude Code で使えるようにした。 | [公式](https://claude.com/blog/skills) |
+
+<a id="context-engineering"></a>
+
+### コンテキストエンジニアリング
+
+AI に渡す情報（指示、会話の履歴、道具の結果、記憶、参照する資料など）のうち、その場面で何を入れて何を外すかを設計する考え方です。指示の文章を工夫する「プロンプトエンジニアリング」より広く、AI が何度もやり取りしながら作業を進める場面で重要になります。規格ではなく、各社が使う共通の言い方です。
+
+- 種類: 考え方
+- 今の状況: 2025 年 6 月ごろに広まった言葉です。2025 年 9 月以降、Anthropic、Google、OpenAI、Microsoft が公式の文書やブログで使っています。
+- 公式の資料: [Anthropic の解説（2025-09-29）](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents)、[Google の開発者向けブログ（2025-12-04）](https://developers.googleblog.com/architecting-efficient-context-aware-multi-agent-framework-for-production/)、[OpenAI の Cookbook](https://developers.openai.com/cookbook/examples/agents_sdk/context_personalization)、[Microsoft の Azure のブログ（2026-09-02）](https://azure.microsoft.com/en-us/blog/the-economics-of-agent-optimization-context-engineering-for-enterprise-ai-agents/)
+- 確かめた日と範囲: 2026-12-11、各社の公式のブログと開発者向けの文書
+- 注意: 考え方の題材なので、「採用」は、公式の文書やブログでこの言葉を使っていることを指す。
+
+| 主要 AI | 状況 | 補足 |
+|---|---|---|
+| OpenAI | 採用 | 開発者向けの Cookbook の題名に使っている。公開日は未確認。 [出どころ](https://developers.openai.com/cookbook/examples/agents_sdk/context_personalization) |
+| Anthropic | 採用 | プロンプトエンジニアリングの次の段階として解説している。 [出どころ](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) |
+| Google | 採用 | 開発者向けのブログで「新しい分野」と呼んでいる。 [出どころ](https://developers.googleblog.com/architecting-efficient-context-aware-multi-agent-framework-for-production/) |
+| Microsoft | 採用 | Azure のブログで、エージェントの費用との関係を論じている。 [出どころ](https://azure.microsoft.com/en-us/blog/the-economics-of-agent-optimization-context-engineering-for-enterprise-ai-agents/) |
+| xAI（現 SpaceX Super Intelligence） | 未確認 | 公式の文書でこの言葉を使っている例は見つかっていない。 |
+
+| 日付 | だれの動きか | 種類 | 内容 | 出どころ |
+|---|---|---|---|---|
+| 2026-09-02 | Microsoft | 採用 | Azure のブログで、コンテキストエンジニアリングを、エージェントが何を知り、何を使い、何を覚えるかを管理することと説明し、費用との関係を論じた。 | [公式](https://azure.microsoft.com/en-us/blog/the-economics-of-agent-optimization-context-engineering-for-enterprise-ai-agents/) |
+| 2025-12-04 | Google | 採用 | 開発者向けのブログで、コンテキストエンジニアリングを「新しい分野」と呼び、文脈を独立した仕組みとして設計する考え方を示した。 | [公式](https://developers.googleblog.com/architecting-efficient-context-aware-multi-agent-framework-for-production/) |
+| 2025-09-29 | Anthropic | 仕様 | 技術ブログで、コンテキストエンジニアリングをプロンプトエンジニアリングの次の段階として解説した。AI に渡す情報を絞って整える方法を示した。 | [公式](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) |
+| 2025-06 | Tobi Lütke、Andrej Karpathy | その他 | 「プロンプトエンジニアリング」より「コンテキストエンジニアリング」という言い方がよいと発信し、言葉が広まった。 ※2 人の元の投稿は確かめておらず、Simon Willison の 2025-06-27 の記事による。 | [報道](https://simonwillison.net/2025/jun/27/context-engineering/) |

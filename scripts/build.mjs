@@ -55,7 +55,29 @@ for (const s of services) {
   need(s.checked, ["date", "scope"], `${s.id} の checked`);
   for (const p of s.products) need(p, ["id", "name", "category", "summary", "url"], `${s.id} の製品`);
 }
-const eventErrors = events.flatMap((e) => checkEvent(e, ids));
+// 仕組み・考え方の題材（data/topics/）。フォルダがなければ、題材なしとして扱う。
+const TOPIC_TYPES = { standard: "仕組み（規格）", concept: "考え方" };
+const ADOPTION = { adopted: "採用", not_adopted: "未採用", unknown: "未確認" };
+const topicsDir = join(root, "data", "topics");
+const topics = existsSync(topicsDir) ? readJsonDir(topicsDir) : [];
+const topicIds = new Set();
+for (const t of topics) {
+  need(t, ["id", "name", "type", "summary", "status", "links", "checked"], `題材 ${t.id ?? "?"}`);
+  if (topicIds.has(t.id) || ids.has(t.id)) throw new Error(`id が重なっています: ${t.id}`);
+  topicIds.add(t.id);
+  if (!TOPIC_TYPES[t.type]) throw new Error(`${t.id}: type が違います: ${t.type}`);
+  need(t.checked, ["date", "scope"], `${t.id} の checked`);
+  for (const l of t.links) need(l, ["name", "url"], `${t.id} の links`);
+  for (const a of t.adoption ?? []) {
+    need(a, ["service", "state"], `${t.id} の adoption`);
+    if (!ids.has(a.service)) throw new Error(`${t.id}: adoption のサービスがありません: ${a.service}`);
+    if (!ADOPTION[a.state]) throw new Error(`${t.id}: adoption の state が違います: ${a.state}`);
+  }
+}
+topics.sort((a, b) => (a.order ?? 99) - (b.order ?? 99));
+const nameOf = (e) => (e.topic ? topics.find((t) => t.id === e.topic).name : services.find((s) => s.id === e.service).name);
+
+const eventErrors = events.flatMap((e) => checkEvent(e, ids, topicIds));
 if (eventErrors.length) throw new Error(eventErrors.join("\n"));
 
 // 新しい順に並べる。
@@ -65,14 +87,14 @@ const eventRow = (e, withService) => {
   const src = e.source_type === "official" ? "公式" : "報道";
   const eff = e.effective_date ? `（適用は ${e.effective_date}）` : "";
   const note = e.note ? ` ※${e.note}` : "";
-  const svc = withService ? `${cell(services.find((s) => s.id === e.service).name)} | ` : "";
+  const svc = withService ? `${cell(nameOf(e))} | ` : "";
   return `| ${e.date} | ${svc}${cell(e.product)} | ${KINDS[e.kind]} | ${cell(e.summary + eff + note)} | [${src}](${e.source_url}) |`;
 };
 
-const lastChecked = services.map((s) => s.checked.date).sort().at(-1);
+const lastChecked = [...services, ...topics].map((s) => s.checked.date).sort().at(-1);
 const out = [];
 out.push("# AI サービスの一覧と更新履歴", "");
-out.push("主要な AI サービスと、運営者が使っている道具について、概要、課金の型、更新の履歴をまとめています。", "");
+out.push("主要な AI サービスと、運営者が使っている道具について、概要、課金の型、更新の履歴をまとめています。サービスをまたぐ仕組みや考え方の動きも、別の枠で追っています。", "");
 out.push(`- 最後に確かめた日: ${lastChecked}`);
 out.push("- 金額は載せていません。最新の金額は、各サービスの公式の料金ページを見てください。");
 out.push("- このページは data/ の中のデータから自動で作っています。決まりは [SCHEMA.md](SCHEMA.md) にあります。", "");
@@ -92,8 +114,19 @@ for (const [key, title] of SECTIONS) {
   out.push("");
 }
 
+if (topics.length) {
+  out.push("### 仕組み・考え方", "");
+  out.push("1 つのサービスに収まらない、規格や考え方の動きです。", "");
+  out.push("| 題材 | 種類 | 採り入れている主要 AI | 確かめた日 |", "|---|---|---|---|");
+  for (const t of topics) {
+    const adopted = (t.adoption ?? []).filter((a) => a.state === "adopted").map((a) => services.find((s) => s.id === a.service).name.replace(/（.*）$/, ""));
+    out.push(`| [${cell(t.name)}](#${t.id}) | ${TOPIC_TYPES[t.type]} | ${adopted.length ? adopted.join("、") : "—"} | ${t.checked.date} |`);
+  }
+  out.push("");
+}
+
 out.push("## 最近の更新", "");
-out.push("| 日付 | 項目 | 製品 | 種類 | 内容 | 出どころ |", "|---|---|---|---|---|---|");
+out.push("| 日付 | 項目 | 製品・だれの動きか | 種類 | 内容 | 出どころ |", "|---|---|---|---|---|---|");
 for (const e of events.slice(0, 20)) out.push(eventRow(e, true));
 out.push("");
 
@@ -132,5 +165,35 @@ for (const [key] of SECTIONS) {
   }
 }
 
+if (topics.length) {
+  out.push("## 仕組み・考え方の詳しい内容", "");
+  for (const t of topics) {
+    out.push(`<a id="${t.id}"></a>`, "", `### ${t.name}`, "");
+    out.push(t.summary, "");
+    out.push(`- 種類: ${TOPIC_TYPES[t.type]}`);
+    out.push(`- 今の状況: ${t.status}`);
+    out.push(`- 公式の資料: ${t.links.map((l) => `[${l.name}](${l.url})`).join("、")}`);
+    out.push(`- 確かめた日と範囲: ${t.checked.date}、${t.checked.scope}`);
+    if (t.checked.note) out.push(`- 注意: ${t.checked.note}`);
+    out.push("");
+    if (t.adoption?.length) {
+      out.push("| 主要 AI | 状況 | 補足 |", "|---|---|---|");
+      for (const a of t.adoption) {
+        const src = a.source_url ? ` [出どころ](${a.source_url})` : "";
+        out.push(`| ${cell(services.find((s) => s.id === a.service).name)} | ${ADOPTION[a.state]} | ${cell(a.note ?? "")}${src} |`);
+      }
+      out.push("");
+    }
+    const own = events.filter((e) => e.topic === t.id);
+    if (own.length) {
+      out.push("| 日付 | だれの動きか | 種類 | 内容 | 出どころ |", "|---|---|---|---|---|");
+      for (const e of own) out.push(eventRow(e, false));
+    } else {
+      out.push("出来事の記録は、まだありません。");
+    }
+    out.push("");
+  }
+}
+
 writeFileSync(join(root, "README.md"), out.join("\n"), "utf8");
-console.log(`README.md を作りました: サービス ${services.length} 項目、更新 ${events.length} 件`);
+console.log(`README.md を作りました: サービス ${services.length} 項目、題材 ${topics.length} 個、更新 ${events.length} 件`);

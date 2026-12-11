@@ -1,0 +1,12 @@
+[
+  {
+    "date": "2024-11-25",
+    "topic": "mcp",
+    "product": "Anthropic",
+    "kind": "spec",
+    "summary": "MCP の仕様と開発キットを、だれでも使える形で公開した。Claude のデスクトップアプリが、手元の MCP サーバーに対応した。",
+    "source_url": "https://www.anthropic.com/news/model-context-protocol",
+    "source_type": "official",
+    "note": ""
+  }
+]

@@ -23,13 +23,22 @@ const serviceIds = new Set(
     .map((f) => JSON.parse(readFileSync(join(root, "data", "services", f), "utf8")).id),
 );
 
+const topicsDir = join(root, "data", "topics");
+const topicIds = new Set(
+  existsSync(topicsDir)
+    ? readdirSync(topicsDir)
+        .filter((f) => f.endsWith(".json"))
+        .map((f) => JSON.parse(readFileSync(join(topicsDir, f), "utf8")).id)
+    : [],
+);
+
 const eventsDir = join(root, "data", "events");
 const existing = readdirSync(eventsDir)
   .filter((f) => f.endsWith(".json"))
   .flatMap((f) => JSON.parse(readFileSync(join(eventsDir, f), "utf8")));
 const known = new Map(existing.map((e) => [eventKey(e), e]));
 
-const candidates = JSON.parse(readFileSync(file, "utf8").replace(/^﻿/, ""));
+const candidates = JSON.parse(readFileSync(file, "utf8").replace(/^\uFEFF/, ""));
 if (!Array.isArray(candidates)) {
   console.error("候補のファイルは配列にしてください");
   process.exit(2);
@@ -40,7 +49,7 @@ const toAdd = [];
 const skipped = [];
 const warnings = [];
 for (const c of candidates) {
-  const errs = checkEvent(c, serviceIds);
+  const errs = checkEvent(c, serviceIds, topicIds);
   if (errs.length) {
     errors.push(...errs);
     continue;
@@ -50,7 +59,7 @@ for (const c of candidates) {
     skipped.push(`${c.date} ${c.product}（${c.kind}）: 同じ記録がもうあります`);
     continue;
   }
-  const near = existing.find((e) => e.service === c.service && e.source_url === c.source_url && e.date === c.date);
+  const near = existing.find((e) => e.service === c.service && e.topic === c.topic && e.source_url === c.source_url && e.date === c.date);
   if (near) warnings.push(`${c.date} ${c.product}: 同じ日・同じ出どころの記録があります（${near.product}、${near.kind}）。重なっていないか見てください`);
   toAdd.push(c);
 }

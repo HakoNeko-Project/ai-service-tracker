@@ -1,0 +1,26 @@
+{
+  "id": "context-engineering",
+  "name": "コンテキストエンジニアリング",
+  "type": "concept",
+  "order": 3,
+  "summary": "AI に渡す情報（指示、会話の履歴、道具の結果、記憶、参照する資料など）のうち、その場面で何を入れて何を外すかを設計する考え方です。指示の文章を工夫する「プロンプトエンジニアリング」より広く、AI が何度もやり取りしながら作業を進める場面で重要になります。規格ではなく、各社が使う共通の言い方です。",
+  "status": "2025 年 6 月ごろに広まった言葉です。2025 年 9 月以降、Anthropic、Google、OpenAI、Microsoft が公式の文書やブログで使っています。",
+  "links": [
+    { "name": "Anthropic の解説（2025-09-29）", "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents" },
+    { "name": "Google の開発者向けブログ（2025-12-04）", "url": "https://developers.googleblog.com/architecting-efficient-context-aware-multi-agent-framework-for-production/" },
+    { "name": "OpenAI の Cookbook", "url": "https://developers.openai.com/cookbook/examples/agents_sdk/context_personalization" },
+    { "name": "Microsoft の Azure のブログ（2026-09-02）", "url": "https://azure.microsoft.com/en-us/blog/the-economics-of-agent-optimization-context-engineering-for-enterprise-ai-agents/" }
+  ],
+  "adoption": [
+    { "service": "openai", "state": "adopted", "note": "開発者向けの Cookbook の題名に使っている。公開日は未確認。", "source_url": "https://developers.openai.com/cookbook/examples/agents_sdk/context_personalization" },
+    { "service": "anthropic", "state": "adopted", "note": "プロンプトエンジニアリングの次の段階として解説している。", "source_url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents" },
+    { "service": "google", "state": "adopted", "note": "開発者向けのブログで「新しい分野」と呼んでいる。", "source_url": "https://developers.googleblog.com/architecting-efficient-context-aware-multi-agent-framework-for-production/" },
+    { "service": "microsoft", "state": "adopted", "note": "Azure のブログで、エージェントの費用との関係を論じている。", "source_url": "https://azure.microsoft.com/en-us/blog/the-economics-of-agent-optimization-context-engineering-for-enterprise-ai-agents/" },
+    { "service": "xai", "state": "unknown", "note": "公式の文書でこの言葉を使っている例は見つかっていない。" }
+  ],
+  "checked": {
+    "date": "2026-12-11",
+    "scope": "各社の公式のブログと開発者向けの文書",
+    "note": "考え方の題材なので、「採用」は、公式の文書やブログでこの言葉を使っていることを指す。"
+  }
+}
