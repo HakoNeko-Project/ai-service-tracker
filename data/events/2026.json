@@ -112,6 +112,16 @@
     "note": "A（Claude の利用規約）にも当たる。Opus のセッションの 0.006% 未満に影響する見込みとページにある。"
   },
   {
+    "date": "2026-12-08",
+    "category": "safety",
+    "product": "Microsoft",
+    "kind": "policy",
+    "summary": "Brad Smith が公式ブログで、危険な能力の法的な限度、政府による事前の評価と危険なモデルの公開を止める法的な権限など 5 つの提案を示し、2027 年前半に議会が AI 安全の法律を成立させるよう求めた。",
+    "source_url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+    "source_type": "official",
+    "note": "5 つの提案は、危険な能力の限度、安全規制と政府の評価、技術の関係者による悪用の防止、社会の備えと事案への対応、国際協力。"
+  },
+  {
     "date": "2026-12-07",
     "category": "safety",
     "product": "MiniMax",
@@ -140,6 +150,16 @@
     "source_url": "https://github.com/facebookresearch/Mini-Frontier-Lab",
     "source_type": "official",
     "note": "リポジトリの作成は GitHub API で 2026-12-06T03:13:06Z（日本時間 12:13）、最後のコミットは同じ日。ページに日付の表示はない。"
+  },
+  {
+    "date": "2026-12-05",
+    "category": "industry",
+    "product": "Anthropic、OpenAI",
+    "kind": "agreement",
+    "summary": "未公開のモデルの試験で見つけた一部の暗号の弱点について共同の声明を出し、NIST の耐量子暗号の標準には影響せず差し迫った脅威ではないとした。自社の系統を 2027 年前半に耐量子暗号へ移行するとした。",
+    "source_url": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "source_type": "official",
+    "note": "両社の公式のページとも日付は 2026-12-05。OpenAI 側: https://openai.com/index/joint-statement-recent-advances-cryptography"
   },
   {
     "date": "2026-12-04",
@@ -181,6 +201,16 @@
     "note": "safety（B3）にも近い。"
   },
   {
+    "date": "2026-12-03",
+    "category": "safety",
+    "product": "DeepSeek",
+    "kind": "policy",
+    "summary": "リスク管理の方針で、ある危険の領域で最先端の能力に達するモデルは、レッドラインの分析で文書化された安全の余裕が確認されない限り、重みを公開しないとした。",
+    "source_url": "https://www.thestar.com.my/tech/tech-news/2026/12/04/deepseek-may-limit-open-source-releases-citing-safety-issues",
+    "source_type": "secondary",
+    "note": "公式の資料（fe-static.deepseek.com の Systemic Risk Management Policy Summary の PDF）は 403 で開けなかった。日付は報道による（Reuters、TNW が木曜 = 12-03 と報じる。The Star は 12-04 付で「今月公表」とのみ書く）。Reuters のページは取得の道具で拒否された。"
+  },
+  {
     "date": "2026-12-02",
     "service": "openai",
     "product": "ChatGPT（dots）",
@@ -200,6 +230,36 @@
     "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
     "source_type": "official",
     "note": ""
+  },
+  {
+    "date": "2026-12-02",
+    "category": "practice",
+    "product": "Anthropic",
+    "kind": "research",
+    "summary": "ロジックのバグを LLM で見つける方法を比べる研究を公開し、エージェントによるコードの見直しや非公式な正しさの証明が、LLM によるファジングや記号実行より良い結果だったとした。",
+    "source_url": "https://www.anthropic.com/research/finding-logic-bugs",
+    "source_type": "official",
+    "note": "ページの要約では、ヒントなしの条件で、過去のバグ 21 件のうちコードの見直しが 11 件、正しさの証明が 8 件を見つけ、ファジングと記号実行は 0 件。ページ本文の細部は WebFetch の要約による。"
+  },
+  {
+    "date": "2026-12-02",
+    "category": "industry",
+    "product": "Amazon、Anthropic、Apple、Cloudflare、Google、Meta、Microsoft、OpenAI、Oracle",
+    "kind": "agreement",
+    "summary": "共同の声明を出し、NIST の耐量子暗号の標準を採用するよう促す米国政府の手引きを強く支持し、できるだけ早く移行を始めるべきだとした。",
+    "source_url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+    "source_type": "official",
+    "note": "署名企業は公式ページでは 9 社（Meta を含む）。ニュースまとめの 8 社には Meta がない。公式ページに合わせた。"
+  },
+  {
+    "date": "2026-12-02",
+    "category": "safety",
+    "product": "米国家サイバー長官室（ONCD）、国家安全保障局（NSA）、サイバーセキュリティ・インフラストラクチャセキュリティ庁（CISA）",
+    "kind": "other",
+    "summary": "共同の声明で、米国の AI 企業が現在使われている一部の暗号の安全性に影響する発見を開示したと述べ、現時点の評価では暗号に対する差し迫った広範な脅威はないとした。",
+    "source_url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+    "source_type": "official",
+    "note": "CISA の公式ページ（日付 2026-12-02 を確認）と、ホワイトハウスが公開した同じ声明の PDF（https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf、本文を読み日付 December 2, 2026 を確認）の両方で確かめた。声明は企業名を挙げていない。"
   },
   {
     "date": "2026-12-01",
@@ -269,6 +329,16 @@
     "summary": "Sam Altman 氏、Greg Brockman 氏と OpenAI の名で「People must remain in control of the future」を公表し、最初の原則として、超知能の賢さに人との比較で決まる変わっていく上限を設けることを掲げた。",
     "source_url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
     "source_type": "official"
+  },
+  {
+    "date": "2026-11-29",
+    "category": "industry",
+    "product": "Cryptography Incident Review Group（CIRG）",
+    "kind": "agreement",
+    "summary": "大学・研究機関・産業界の暗号の研究者 21 人が、暗号解読の進展を審査し、破れた場合の開示や対応への助言を行う独立のグループ CIRG を立ち上げた。",
+    "source_url": "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/",
+    "source_type": "secondary",
+    "note": "日付は報道（CyberScoop、2026-11-29 付）による。公式サイト cirg.org は開けたが、立ち上げの日の記載はなく、日付があるのは 2026-11-30 付の声明のみ。"
   },
   {
     "date": "2026-11-26",
@@ -576,6 +646,16 @@
     "note": "ページの記載では、Poppy は MCP、OpenAPI、UCP などの既存の標準を土台にしている。最初の設計パートナーは Meta、Genesys、Instinct、NiCE、Rocket、Shopify、Stripe、Walmart。ページに日本時間の記載はなく、日付は 2026-11-13。"
   },
   {
+    "date": "2026-11-13",
+    "category": "safety",
+    "product": "米連邦捜査局（FBI）",
+    "kind": "other",
+    "summary": "警告「FLASH-20261113-001」で、オープンソースの自律型侵入テストの枠組み ARTEX を悪意ある者が少なくとも 2026 年 8 月から攻撃に使っていると明らかにした。",
+    "source_url": "https://www.ic3.gov/CSA/2026/261113.pdf",
+    "source_type": "official",
+    "note": "IC3 の PDF で日付（2026-11-13）と本文を確かめた。"
+  },
+  {
     "date": "2026-11-12",
     "service": "google",
     "product": "Gemini（Gemini 4 Hydrogen）",
@@ -668,6 +748,16 @@
     "source_type": "official"
   },
   {
+    "date": "2026-11-06",
+    "category": "safety",
+    "product": "日本政府（サイバーセキュリティに関する関係閣僚会議）",
+    "kind": "policy",
+    "summary": "「サイバーセキュリティ緊急対策パッケージ」を会議で決定した。4 つの柱の 1 つを「AI も活用した基本的な対策の徹底」とし、AI の進展で対策の不備が短時間かつ大規模に突かれうることを前提に置いた。",
+    "source_url": "https://www.cas.go.jp/jp/seisaku/cybersecurity_kakuryokaigi/index.html",
+    "source_type": "official",
+    "note": "内閣官房のページの「会議決定（令和８年１１月６日）」と、概要の 1 ページ目を確かめた。本文の全部は読んでいない。"
+  },
+  {
     "date": "2026-11-05",
     "service": "anthropic",
     "product": "Claude（Personal Finance）",
@@ -676,6 +766,25 @@
     "source_url": "https://claude.com/blog/introducing-personal-finance-in-claude",
     "source_type": "official",
     "note": ""
+  },
+  {
+    "date": "2026-11-05",
+    "service": "google",
+    "product": "Gemini（Gemini Omni 1.2 Flash）",
+    "kind": "model",
+    "summary": "動画を作るモデル Gemini Omni 1.2 Flash を公開した。Gemini アプリでは、15 秒の動画を作る機能を Google AI Ultra の契約者に順に出す。",
+    "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/",
+    "source_type": "official"
+  },
+  {
+    "date": "2026-11-05",
+    "category": "safety",
+    "product": "METR",
+    "kind": "research",
+    "summary": "METR が、Anthropic のベンチマークの伸びは 2025 年 10 月より前の約 1.9 倍の速さ（95% 信頼区間 1.5〜2.8 倍）と推定し、現在の加速の大半（おそらく約 80%）は AI の活用によると評価した。",
+    "source_url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
+    "source_type": "official",
+    "note": "ページでは、加速は学習計算量の増加の速まりによるものではないとも述べている。"
   },
   {
     "date": "2026-11-04",
@@ -953,6 +1062,15 @@
     "note": "官報の通知は 2026-10-19 提出、2026-10-20 掲載予定（FR Doc. 2026-21447、Docket DHS-2026-0628）。命令そのもの（付録、画像）の署名日は読めなかった。報道は食い違う：CyberScoop は 6 月 26 日、CRS の報告と Haynes Boone の解説は 7 月 24 日。命令はすでに数か月前に出ていた可能性が高く、10-19 は通知の提出日。"
   },
   {
+    "date": "2026-10-19",
+    "category": "practice",
+    "product": "OpenAI",
+    "kind": "research",
+    "summary": "OpenAI が、COBOL など資料の少ないプログラミング言語についての 2 つの評価（MultiLangBench と COBOL の移行の評価）を公開し、新しいモデルでの結果を示した。",
+    "source_url": "https://openai.com/index/low-resource-programming-languages/",
+    "source_type": "official"
+  },
+  {
     "date": "2026-10-16",
     "service": "openai",
     "product": "ChatGPT（GPT-6 Pro）",
@@ -981,16 +1099,6 @@
     "source_url": "https://safeguards.anthropic.com/2026/self-assessment/",
     "source_type": "official",
     "note": "公式のブログの日付は 2026-10-16。ニュースまとめの 10-29 は X での公表の日で、X の投稿は開かず未確認。"
-  },
-  {
-    "date": "2026-10-16",
-    "category": "safety",
-    "product": "Apple",
-    "kind": "policy",
-    "summary": "Apple が App Review Guidelines の 1.2 を改め、AI で作る本人の同意のない性的な画像を、アプリが事前に防ぎ、削除することを求めた。対応しない開発者は App Store から外されるおそれがあるとした。",
-    "source_url": "https://developer.apple.com/news/?id=vvzx6cul",
-    "source_type": "official",
-    "note": "同じ発表に、審査後に機能を足す行為を扱う 2.5.19 の追加もある。"
   },
   {
     "date": "2026-10-16",
@@ -1042,6 +1150,26 @@
     "summary": "Anthropic が、安全評価団体 METR の 6 人に自社のハードウェア、オフィス、内部ツールなどへの社員並みのアクセスを与えた。METR の分析の公表について Anthropic は拒否権を持たず、あらかじめ決めた種類の情報（機密の知的財産など）の削除だけを求められるとした。",
     "source_url": "https://www.anthropic.com/news/an-update-on-independent-evaluators",
     "source_type": "official"
+  },
+  {
+    "date": "2026-10-15",
+    "category": "industry",
+    "product": "欧州委員会",
+    "kind": "agreement",
+    "summary": "欧州委員会が、企業や財団が研究者に資源・技術・専門知識を自発的に提供する RAISE の協力の枠組み（RAISE Pledging Initiative）を、ダブリンの欧州 AI 科学サミットで始めた。",
+    "source_url": "https://research-and-innovation.ec.europa.eu/strategy/strategy-research-and-innovation/our-digital-future/european-ai-science-strategy/raise-resource-ai-science-europe/raise-pledging-initiative-ai-science-enablers_en",
+    "source_type": "official",
+    "note": "公式ページ自体に発行日の表示はなく、本文の 2026-10-15 の開始（サミットでの開始）の記述による。ニュースまとめにある Mistral と CERN の物理学の大型モデルは、このページでは確認していない（Mistral AI の提供はページにある）。"
+  },
+  {
+    "date": "2026-10-14",
+    "category": "safety",
+    "product": "Anthropic、シンガポール デジタル開発情報省",
+    "kind": "agreement",
+    "summary": "Anthropic がシンガポールに新しい拠点を開き、同国のデジタル開発情報省と、AI の安全性・セキュリティ・モデル評価での協力などを内容とする覚書に署名した。",
+    "source_url": "https://www.anthropic.com/news/singapore-office-opening",
+    "source_type": "official",
+    "note": "覚書の内容は、公式ページでは AI の安全性・セキュリティ・モデル評価、AI 導入の影響の研究、官民での責任ある導入（responsible adoption）の協力。"
   },
   {
     "date": "2026-10-13",
