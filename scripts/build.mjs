@@ -1,6 +1,8 @@
-// data/ の中の JSON から README.md を作る。追加の部品は使わない。
+// data/ の中の JSON から、README.md と docs/ の中のページを作る。追加の部品は使わない。
+// README.md には一覧、最近の更新、これからの予定を置き、記録の表は項目・分類・題材ごとのファイルに分ける
+// （GitHub の画面では、README の 500 KiB を超えた分が表示されないため）。
 // 使い方: node scripts/build.mjs
-import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { CATEGORIES, KINDS, checkEvent, sortKey } from "./validate.mjs";
@@ -103,6 +105,7 @@ out.push("- 金額は載せていません。最新の金額は、各サービ�
 out.push("- このページは data/ の中のデータから自動で作っています。決まりは [SCHEMA.md](SCHEMA.md) にあります。", "");
 
 out.push("## 一覧", "");
+out.push("項目、分類、題材の名前を押すと、詳しい内容と記録のページが開きます。", "");
 for (const [key, title] of SECTIONS) {
   const list = services.filter((s) => s.section === key).sort((a, b) => (a.order ?? 99) - (b.order ?? 99));
   if (!list.length) continue;
@@ -111,7 +114,7 @@ for (const [key, title] of SECTIONS) {
   for (const s of list) {
     const free = s.billing.free_tier === true ? "あり" : s.billing.free_tier === false ? "なし" : "未確認";
     out.push(
-      `| [${cell(s.name)}](#${s.id}) | ${s.products.map((p) => cell(p.name)).join("、")} | ${[...new Set(s.products.map((p) => p.category))].join("、")} | ${free} | ${BILLING[s.billing.model]} | ${s.checked.date} |`,
+      `| [${cell(s.name)}](docs/services/${s.id}.md) | ${s.products.map((p) => cell(p.name)).join("、")} | ${[...new Set(s.products.map((p) => p.category))].join("、")} | ${free} | ${BILLING[s.billing.model]} | ${s.checked.date} |`,
     );
   }
   out.push("");
@@ -121,9 +124,9 @@ out.push("### 仕組み・考え方の動き", "");
 out.push("1 つのサービスに収まらない、業界の仕組みや考え方の動きです。6 つの分類で記録しています。", "");
 out.push("| 分類 | 入るもの | 題材 | 記録 |", "|---|---|---|---|");
 for (const [key, c] of Object.entries(CATEGORIES)) {
-  const own = topics.filter((t) => t.category === key).map((t) => `[${cell(t.name.replace(/（.*）$/, ""))}](#${t.id})`);
+  const own = topics.filter((t) => t.category === key).map((t) => `[${cell(t.name.replace(/（.*）$/, ""))}](docs/topics/${t.id}.md)`);
   const count = events.filter((e) => categoryOf(e) === key).length;
-  out.push(`| [${c.name}](#category-${key}) | ${c.scope} | ${own.length ? own.join("、") : "—"} | ${count ? `${count} 件` : "まだありません"} |`);
+  out.push(`| [${c.name}](docs/movements/${key}.md) | ${c.scope} | ${own.length ? own.join("、") : "—"} | ${count ? `${count} 件` : "まだありません"} |`);
 }
 out.push("");
 
@@ -133,7 +136,7 @@ if (topics.length) {
   out.push("| 題材 | 分類 | 採り入れている主要 AI | 確かめた日 |", "|---|---|---|---|");
   for (const t of topics) {
     const adopted = (t.adoption ?? []).filter((a) => a.state === "adopted").map((a) => services.find((s) => s.id === a.service).name.replace(/（.*）$/, ""));
-    out.push(`| [${cell(t.name)}](#${t.id}) | ${CATEGORIES[t.category].name} | ${adopted.length ? adopted.join("、") : "—"} | ${t.checked.date} |`);
+    out.push(`| [${cell(t.name)}](docs/topics/${t.id}.md) | ${CATEGORIES[t.category].name} | ${adopted.length ? adopted.join("、") : "—"} | ${t.checked.date} |`);
   }
   out.push("");
 }
@@ -171,77 +174,105 @@ if (snaps.length) {
   out.push("");
 }
 
-out.push("## 項目ごとの詳しい内容", "");
-for (const [key] of SECTIONS) {
-  for (const s of services.filter((x) => x.section === key).sort((a, b) => (a.order ?? 99) - (b.order ?? 99))) {
-    out.push(`<a id="${s.id}"></a>`, "", `### ${s.name}`, "");
-    for (const p of s.products) out.push(`- **[${p.name}](${p.url})**（${p.category}）: ${p.summary}`);
-    out.push("");
-    const pricing = s.billing.pricing_url ? `[公式の料金ページ](${s.billing.pricing_url})` : "料金ページなし";
-    out.push(`- 課金の型: ${s.billing.note} ${pricing}`);
-    out.push(`- 追う範囲: ${s.tracking}`);
-    out.push(`- 確かめた日と範囲: ${s.checked.date}、${s.checked.scope}`);
-    if (s.checked.note) out.push(`- 注意: ${s.checked.note}`);
-    out.push("");
-    const own = events.filter((e) => e.service === s.id);
-    if (own.length) {
-      out.push("| 日付 | 製品 | 種類 | 内容 | 出どころ |", "|---|---|---|---|---|");
-      for (const e of own) out.push(eventRow(e, false));
-    } else {
-      out.push("更新の記録は、まだありません。");
-    }
-    out.push("");
+// ここから下は、項目・分類・題材ごとのページ。相対パス → 行の配列。
+const pages = new Map();
+const BACK = "[← 一覧に戻る](../../README.md)";
+const bySection = SECTIONS.flatMap(([key]) => services.filter((x) => x.section === key).sort((a, b) => (a.order ?? 99) - (b.order ?? 99)));
+
+for (const s of bySection) {
+  const p = [`# ${s.name}`, "", BACK, ""];
+  for (const pr of s.products) p.push(`- **[${pr.name}](${pr.url})**（${pr.category}）: ${pr.summary}`);
+  p.push("");
+  const pricing = s.billing.pricing_url ? `[公式の料金ページ](${s.billing.pricing_url})` : "料金ページなし";
+  p.push(`- 課金の型: ${s.billing.note} ${pricing}`);
+  p.push(`- 追う範囲: ${s.tracking}`);
+  p.push(`- 確かめた日と範囲: ${s.checked.date}、${s.checked.scope}`);
+  if (s.checked.note) p.push(`- 注意: ${s.checked.note}`);
+  p.push("", "## 更新の記録", "");
+  const own = events.filter((e) => e.service === s.id);
+  if (own.length) {
+    p.push("| 日付 | 製品 | 種類 | 内容 | 出どころ |", "|---|---|---|---|---|");
+    for (const e of own) p.push(eventRow(e, false));
+  } else {
+    p.push("更新の記録は、まだありません。");
   }
+  p.push("");
+  pages.set(`docs/services/${s.id}.md`, p);
 }
 
-out.push("## 仕組み・考え方の動き", "");
-out.push("分類ごとの記録です。題材に付く記録は、下の「題材ごとの詳しい内容」にも出ます。サービスの更新のうち、仕組みや考え方にも当たるものは、ここにも出ます。", "");
 for (const [key, c] of Object.entries(CATEGORIES)) {
-  out.push(`<a id="category-${key}"></a>`, "", `### ${c.name}`, "");
-  out.push(`${c.scope}。`, "");
+  const p = [`# ${c.name}`, "", BACK, ""];
+  p.push(`仕組み・考え方の動きの分類の 1 つです。${c.scope}。`, "");
+  p.push("題材に付く記録は、題材のページにも出ます。サービスの更新のうち、仕組みや考え方にも当たるものは、ここにも出ます。", "");
+  p.push("## 記録", "");
   const own = events.filter((e) => categoryOf(e) === key);
   if (own.length) {
-    out.push("| 日付 | だれの動きか | 題材 | 種類 | 内容 | 出どころ |", "|---|---|---|---|---|---|");
+    p.push("| 日付 | だれの動きか | 題材 | 種類 | 内容 | 出どころ |", "|---|---|---|---|---|---|");
     for (const e of own) {
       const t = topicOf(e);
-      const about = t ? `[${cell(t.name.replace(/（.*）$/, ""))}](#${t.id})` : e.service ? cell(services.find((s) => s.id === e.service).name.replace(/（.*）$/, "")) : "—";
-      out.push(eventRow(e, false).replace(` | ${KINDS[e.kind]} | `, () => ` | ${about} | ${KINDS[e.kind]} | `));
+      const about = t ? `[${cell(t.name.replace(/（.*）$/, ""))}](../topics/${t.id}.md)` : e.service ? cell(services.find((s) => s.id === e.service).name.replace(/（.*）$/, "")) : "—";
+      p.push(eventRow(e, false).replace(` | ${KINDS[e.kind]} | `, () => ` | ${about} | ${KINDS[e.kind]} | `));
     }
   } else {
-    out.push("記録は、まだありません。");
+    p.push("記録は、まだありません。");
   }
-  out.push("");
+  p.push("");
+  pages.set(`docs/movements/${key}.md`, p);
 }
 
-if (topics.length) {
-  out.push("## 題材ごとの詳しい内容", "");
-  for (const t of topics) {
-    out.push(`<a id="${t.id}"></a>`, "", `### ${t.name}`, "");
-    out.push(t.summary, "");
-    out.push(`- 分類: [${CATEGORIES[t.category].name}](#category-${t.category})`);
-    out.push(`- 今の状況: ${t.status}`);
-    out.push(`- 公式の資料: ${t.links.map((l) => `[${l.name}](${l.url})`).join("、")}`);
-    out.push(`- 確かめた日と範囲: ${t.checked.date}、${t.checked.scope}`);
-    if (t.checked.note) out.push(`- 注意: ${t.checked.note}`);
-    out.push("");
-    if (t.adoption?.length) {
-      out.push("| 主要 AI | 状況 | 補足 |", "|---|---|---|");
-      for (const a of t.adoption) {
-        const src = a.source_url ? ` [出どころ](${a.source_url})` : "";
-        out.push(`| ${cell(services.find((s) => s.id === a.service).name)} | ${ADOPTION[a.state]} | ${cell(a.note ?? "")}${src} |`);
-      }
-      out.push("");
+for (const t of topics) {
+  const p = [`# ${t.name}`, "", BACK, ""];
+  p.push(t.summary, "");
+  p.push(`- 分類: [${CATEGORIES[t.category].name}](../movements/${t.category}.md)`);
+  p.push(`- 今の状況: ${t.status}`);
+  p.push(`- 公式の資料: ${t.links.map((l) => `[${l.name}](${l.url})`).join("、")}`);
+  p.push(`- 確かめた日と範囲: ${t.checked.date}、${t.checked.scope}`);
+  if (t.checked.note) p.push(`- 注意: ${t.checked.note}`);
+  p.push("");
+  if (t.adoption?.length) {
+    p.push("## 主要 AI の採用の状況", "");
+    p.push("| 主要 AI | 状況 | 補足 |", "|---|---|---|");
+    for (const a of t.adoption) {
+      const src = a.source_url ? ` [出どころ](${a.source_url})` : "";
+      p.push(`| ${cell(services.find((s) => s.id === a.service).name)} | ${ADOPTION[a.state]} | ${cell(a.note ?? "")}${src} |`);
     }
-    const own = events.filter((e) => e.topic === t.id);
-    if (own.length) {
-      out.push("| 日付 | だれの動きか | 種類 | 内容 | 出どころ |", "|---|---|---|---|---|");
-      for (const e of own) out.push(eventRow(e, false));
-    } else {
-      out.push("出来事の記録は、まだありません。");
-    }
-    out.push("");
+    p.push("");
+  }
+  p.push("## 出来事の記録", "");
+  const own = events.filter((e) => e.topic === t.id);
+  if (own.length) {
+    p.push("| 日付 | だれの動きか | 種類 | 内容 | 出どころ |", "|---|---|---|---|---|");
+    for (const e of own) p.push(eventRow(e, false));
+  } else {
+    p.push("出来事の記録は、まだありません。");
+  }
+  p.push("");
+  pages.set(`docs/topics/${t.id}.md`, p);
+}
+
+// 作る対象でなくなったページ（消した項目や題材のもの）を片づけてから書く。
+for (const d of ["docs/services", "docs/movements", "docs/topics"]) {
+  const dir = join(root, d);
+  mkdirSync(dir, { recursive: true });
+  for (const f of readdirSync(dir)) {
+    if (f.endsWith(".md") && !pages.has(`${d}/${f}`)) rmSync(join(dir, f));
   }
 }
 
-writeFileSync(join(root, "README.md"), out.join("\n"), "utf8");
-console.log(`README.md を作りました: サービス ${services.length} 項目、題材 ${topics.length} 個、更新 ${events.length} 件`);
+// GitHub の画面では README の 500 KiB を超えた分が表示されないので、350 KiB を超えたファイルを知らせる。
+const WARN_BYTES = 350 * 1024;
+const write = (rel, lines) => {
+  const text = lines.join("\n");
+  writeFileSync(join(root, rel), text, "utf8");
+  const size = Buffer.byteLength(text);
+  if (size > WARN_BYTES) console.warn(`注意: ${rel} が ${Math.round(size / 1024)} KiB です。500 KiB を超える前に、年ごとなどに分けてください。`);
+  return size;
+};
+const readmeSize = write("README.md", out);
+let largest = ["README.md", readmeSize];
+for (const [rel, lines] of pages) {
+  const size = write(rel, lines);
+  if (size > largest[1]) largest = [rel, size];
+}
+console.log(`README.md と docs/ の ${pages.size} ページを作りました: サービス ${services.length} 項目、題材 ${topics.length} 個、更新 ${events.length} 件`);
+console.log(`大きさ: README.md ${Math.round(readmeSize / 1024)} KiB、いちばん大きいファイルは ${largest[0]}（${Math.round(largest[1] / 1024)} KiB）`);

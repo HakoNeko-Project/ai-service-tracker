@@ -1,6 +1,6 @@
 # データの決まり
 
-一覧（README.md）は、data/ の中のファイルから scripts/build.mjs で作ります。README.md は手で直しません。
+一覧（README.md）と、項目・分類・題材ごとのページ（docs/ の中）は、data/ の中のファイルから scripts/build.mjs で作ります。README.md と docs/ の中のファイルは手で直しません。
 
 ## フォルダ
 
@@ -9,7 +9,7 @@
 - data/topics/: 仕組み・考え方の題材。1 題材 1 ファイル。
 - data/sources.json: 更新の候補を探すときに見る、公式のページの一覧。
 - snapshots/: 日付付きの全体一覧。その日の時点の内容で、あとから更新しません。
-- scripts/build.mjs: README.md を作るスクリプト。`node scripts/build.mjs` で動かします。追加の部品は要りません。
+- scripts/build.mjs: README.md と docs/ の中のページを作るスクリプト。README.md には一覧、最近の更新、これからの予定を置き、記録の表は docs/services/（項目ごと）、docs/movements/（分類ごと）、docs/topics/（題材ごと）に分けます。`node scripts/build.mjs` で動かします。追加の部品は要りません。
 - scripts/add-events.mjs: 更新の候補を記録に足すスクリプト。`node scripts/add-events.mjs <候補.json> --check` で点検だけ行い、`--check` を外すと記録に足します。
 
 ## 更新の流れ
